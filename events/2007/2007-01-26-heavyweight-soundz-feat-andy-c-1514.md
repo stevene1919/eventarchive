@@ -1,0 +1,45 @@
+---
+id: 1514
+name: "Heavyweight Soundz feat. Andy C"
+year: 2007
+date: "2007-01-26"
+venues:
+  - "Metro City"
+promoters:
+  - "Loaded Dice"
+data_verified: true
+---
+
+# Heavyweight Soundz feat. Andy C
+
+- **Date:** Friday January 26th 2007 • 21:00 — 06:00 (+1)
+- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003)
+- **Promoters:** Loaded Dice
+- **Links:** [Source](https://web.archive.org/web/20070217213122/http://www.inthemix.com.au/events/reviews/30621/Loaded_Dice_presents_Heavyweight_Soundz_feat_Andy_C_Metro_City_Perth_26012007)
+
+## Event Details
+
+Heavyweight Soundz 
+featuring ANDY C // MC GQ // D BRIDGE // SHIMON // TREI 
+Fri Jan 26th 2007 – Metro City, Perth
+
+## Lineup
+
+### Main Room
+
+- `22:00–00:00` **Shimon**
+- `00:00–01:30` **dBridge**
+- `01:30–03:30` **Andy C** *(MC: MC GQ)*
+- `03:30–05:00` **Trei** B2B **ShockOne**
+
+<details>
+<summary><strong>Legacy Lineup Text</strong></summary>
+
+```text
+10:00 - 12:00 Shimon
+12:00 - 01:30 dBridge
+01:30 - 03:30 Andy C & MC GQ
+03:30 - 05:00 Trei & ShockOne
+```
+
+</details>

@@ -1,0 +1,52 @@
+---
+id: 12058
+name: "Thunderdome 2 - The Possession"
+year: 1996
+date: "1996-04-05"
+event_type: "Warehouse Party"
+data_verified: true
+---
+
+# Thunderdome 2 - The Possession
+
+- **Type:** Warehouse Party
+- **Links:** [Source](https://perthmusic.com/dance?year=1996)
+
+## Event Details
+
+Thunderdome 2 - The Possession — Friday 5 April 1996
+- Source: Teknoscape listing via perthmusic.com.
+
+## Lineup
+
+- **Base D**
+- **Chad D**
+- **Collin Bridges**
+- **Cruise**
+- **DJ Zig-Zag**
+- **Dougie Vee**
+- **Francois**
+- **Highlander**
+- **Jeramy**
+- **Kenny L**
+- **King Mathew**
+- **Kulture**
+- **MC Energizer**
+- **Paul Collins**
+- **Pavo**
+- **Public Domain**
+- **Roger Smart**
+- **Skitz-O**
+
+<details>
+<summary><strong>Legacy Lineup Text</strong></summary>
+
+```text
+--- from perthmusic.com (teknoscape) ---
+Name: Thunderdome 2 - The Possession
+Date: 1996-04-05
+Lineup:
+  Live on stage :- Public Domain, Base D, King Mathew, Pavo, Francois, Jeramy, Dougie Vee, Kenny-L, Skitz-O, Highlander, Paul Collins, Zig Zag, Roger Smart, Collin Bridges, Chad D, Cruise, Kulture, MC Energizer
+```
+
+</details>

@@ -1,0 +1,44 @@
+---
+id: 5
+name: "Transmission"
+year: 2004
+date: "2004-03-26"
+venues:
+  - "Rise Nightclub"
+promoters:
+  - "Rise Niteclub"
+age_restriction: "18+"
+data_verified: true
+---
+
+# Transmission
+
+![Transmission](../../assets/events/5.jpg)
+
+- **Date:** Friday March 26th 2004 • 22:00 — 06:00 (+1)
+- **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
+- **Promoters:** Rise Niteclub
+- **Age Restriction:** 18+
+- **Links:** [Source 1](https://web.archive.org/web/20060913095120/http://www.teknoscape.com.au/eventguide/10267/Transmission.html) · [Source 2](https://web.archive.org/web/20060907003533/http://teknoscape.com.au/events/past.html) · [Source 3](https://perthmusic.com/dance?year=2004) · [Source 4](https://hutchosravepage.com/review2004.htm)
+
+## Event Details
+
+DJ's - Wag (aka Yakooza Germany), Nervous (Syd), Simon Barwood, John Paul.
+Presented by Rise crew. "Mind blowing trance music experience comes to Rise with the return of these two popular DJ/Producers!".
+Venue : Rise Nightclub, 139 James Street, Northbridge 10pm-6am. An 18+ event.
+Tickets : $12 before 11pm, $18 thereafter on the door.
+
+## Lineup
+
+- **John Paul**
+- **Nervous**
+- **Simon Barwood**
+- **Wag**
+
+<details>
+<summary><strong>Additional Flyers & Media (1)</strong></summary>
+
+![Flyer Back](../../assets/events/5_back.jpg)
+*Flyer Back*
+
+</details>
