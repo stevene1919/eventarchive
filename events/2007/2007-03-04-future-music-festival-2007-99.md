@@ -9,6 +9,7 @@ venues:
 promoters:
   - "Future Entertainment"
   - "Mellen Events"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -20,14 +21,15 @@ data_verified: true
 - **Venue:** Supreme Court Gardens (2 Barrack Street, Perth, WA 6000)
 - **Promoters:** Future Entertainment, Mellen Events
 - **Type:** Festival
+- **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20070106205122/http://www.mellenevents.com/current.php) · [Source 2](https://web.archive.org/web/20080331071306/http://www.teknoscape.com.au/eventguide/11753/Future_Music_Festival.html) · [Source 3](https://web.archive.org/web/20070125193631/http://www.inthemix.com.au:80/whatson/event/34880/Future_Music_Festival) · [Source 4](https://www.thatfestivalsite.com/festival/Future%20Music%20Festival?year=2007) · [Source 5](https://web.archive.org/web/20080212192803/http://www.inthemix.com.au/forum/showthread.php?t=137333&page=3)
 
 ## Event Details
 
 The Future of Australian Music Festivals has arrived. You wont believe your ears.
 
-Supreme Court Gardens, Perth
-Labour Day Long Weekend Sunday 04 March
+Supreme Court Gardens, Perth  
+Labour Day Long Weekend Sunday 04 March  
 12 noon to 10pm
 
 Imagine the worlds shiniest electronic music stars, playing across multiple open-air arenas presented by your favourite local and international music brands. Then imagine thousands of happy hedonists, hands in the air for ten hours of non-stop sunshine, beats, bleeps and bass. Now, imagine it all at the one festival right here, in Perth!
@@ -38,28 +40,28 @@ House, Indie/Electro, Trance, Progressive-House, Ambient, Minimal, Breaks, Drum 
 
 Scorching sounds, cool crowds, and an amazing Perth summer, the 2007 Future Music Festival has arrived and theres no turning back. Get set for an experience that will last you a lifetime!
 
-ARTISTS ANNOUNCED! Check this out for size
-FERRY CORSTEN
-FELIX DA HOUSECAT
-NICK WARREN (WAY OUT WEST)
-X-PRESS 2
-LTJ BUKEM & MC CONRAD
-TOM NOVY
-FEDDE LE GRAND
-DJ FALCON (DAFT CREW)
-JOSH WINK
-PRINCESS SUPERSTAR
-THE EGG (LIVE)
-REX THE DOG (LIVE)
-CHRIS LAKE
-SERGE SANTIAGO
-SEBASTIEN LEGER
-OLIVER HUNTEMANN (H-MAN)& XENIA BELIAYEVA (LIVE)
-JDS
-ALI B
-RIOT IN BELGIUM
-JOHN COURSE
-BANG GANG DJS
+ARTISTS ANNOUNCED! Check this out for size  
+FERRY CORSTEN  
+FELIX DA HOUSECAT  
+NICK WARREN (WAY OUT WEST)  
+X-PRESS 2  
+LTJ BUKEM & MC CONRAD  
+TOM NOVY  
+FEDDE LE GRAND  
+DJ FALCON (DAFT CREW)  
+JOSH WINK  
+PRINCESS SUPERSTAR  
+THE EGG (LIVE)  
+REX THE DOG (LIVE)  
+CHRIS LAKE  
+SERGE SANTIAGO  
+SEBASTIEN LEGER  
+OLIVER HUNTEMANN (H-MAN)& XENIA BELIAYEVA (LIVE)  
+JDS  
+ALI B  
+RIOT IN BELGIUM  
+JOHN COURSE  
+BANG GANG DJS  
 Plus Perths finest
 
 TICKETS ON SALE NOW

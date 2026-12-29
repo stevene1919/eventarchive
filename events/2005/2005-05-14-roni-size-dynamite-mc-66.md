@@ -3,6 +3,7 @@ id: 66
 name: "Roni Size & Dynamite MC"
 year: 2005
 date: "2005-05-14"
+event_type: "Club Night"
 venues:
   - "Heat Nightclub"
 promoters:
@@ -19,6 +20,7 @@ data_verified: true
 - **Date:** Saturday May 14th 2005 • 22:00 — 06:00 (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Base 101, Loaded Dice
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20060914150447/http://www.teknoscape.com.au/eventguide/11229/Roni_Size_+_MC_Dynamite_-_14_May.html)
 
@@ -32,12 +34,12 @@ MC DYNAMITE (UK)
 
 FULL CYCLE/V RECORDS/TALKIN' LOUD/STRONG
 
-MAY 14th '05 @ HEAT for TRAFIK
+MAY 14th '05 @ HEAT for TRAFIK  
 187 Stirling St Perth
 
 The sounds of modern Drum&Bass are so diverse today as a result of the many influences and styles of the international scenes key players, each having a hand in shaping the very form of this wonderful musical genre, the scenes fathers have passed on a legacy of collective ideas sporned from each individual background, upbringing and history. One of the most Influencial DJ/Producers in the world has been envolved since very early in the act, having himself shaped his very own niche within the scene, creating his own sound and continuing to reinvent himself almost weekly...
 
-This man is Bristols favourite son Mr Roni Size.
+This man is Bristols favourite son Mr Roni Size.  
 Ronis colourful background sees his roots firmly planted in Urban culture, a passion for graffiti and skate culture and a drive for the sounds of dance music, particularly breakbeat.
 
 Starting his first label in '93 Dope Dragon and then formed his strongest and still running label Full Cycle. In 94 close friend of Roni, Brian Gee formed brother label V Records.
@@ -62,10 +64,10 @@ Join him and Roni and get on the dancefloor, this will be one of the most influe
 
 Alongside Perths Best Breakbeat Artist...
 
-FRANTIK
-RUFKUT
-MK1 (TRAFIK CRU MASHUP SET)
-RINTEL
+FRANTIK  
+RUFKUT  
+MK1 (TRAFIK CRU MASHUP SET)  
+RINTEL  
 ARMEE
 
 DAZZ K (Breaks)
@@ -82,18 +84,16 @@ Tickets will sell out early.
 
 $42 + Bfee from..
 
-Planet Video
-DJ Factory
-Narcicist
-Bocs
-Mills
+Planet Video  
+DJ Factory  
+Narcicist  
+Bocs  
+Mills  
 Heat Nightclub(during buisness hrs)
 
 ## Lineup
 
 ### Main Room
-
-*Hosted by: X-Sessiv, MC Assassin, Jay Rippa*
 
 - `22:00–23:00` **Dazz K**
 - `23:00–00:00` **Fdel** B2B **Armee** [VS]

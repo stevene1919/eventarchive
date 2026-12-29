@@ -25,8 +25,8 @@ data_verified: true
 
 Electronic music event presented by EMAS at Perth City Farm featuring JayD, Justin, Mr. Whippy, Mumbles, Ondy, Shmoo, Squidgy, Stealth, and live PAs by CSU and Jase From Outta Space.
 
-- Date: Saturday, 13 September 1997
-- Venue: Perth City Farm, 184 Brown Street, East Perth
+- Date: Saturday, 13 September 1997  
+- Venue: Perth City Farm, 184 Brown Street, East Perth  
 - Presented by: EMAS
 
 ## Lineup

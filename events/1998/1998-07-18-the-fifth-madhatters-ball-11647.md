@@ -6,6 +6,7 @@ date: "1998-07-18"
 event_type: "Club Night"
 venues:
   - "Gravity Nightclub"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -14,15 +15,16 @@ data_verified: true
 ![The Fifth Madhatters Ball](../../assets/events/11647.jpg)
 
 - **Date:** Saturday July 18th 1998
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Club Night at Gravity Nightclub featuring Echoic, Saxon, Greg Packer, Size, Hutcho, Rob Fender, and 6 more artists.
 
-- Date: Saturday, 18 July 1998
+- Date: Saturday, 18 July 1998  
 - Venue: Gravity Nightclub, 105 Francis Street, Northbridge
 
 ## Lineup

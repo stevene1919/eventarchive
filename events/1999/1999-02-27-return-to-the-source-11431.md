@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night at Awarehouse featuring Mark Allen, JayD, Choice, Joel, Zorbman, Dave Jackson, Puff, and Mr. Whippy.
 
-- Date: Saturday, 27 February 1999
-- Venue: Awarehouse, 80 High Street, Fremantle, WA 6160
+- Date: Saturday, 27 February 1999  
+- Venue: Awarehouse, 80 High Street, Fremantle, WA 6160  
 - Age: 18+
 
 ## Lineup

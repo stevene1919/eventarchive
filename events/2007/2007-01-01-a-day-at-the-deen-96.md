@@ -3,8 +3,10 @@ id: 96
 name: "A Day At The Deen"
 year: 2007
 date: "2007-01-01"
+event_type: "Festival"
 venues:
   - "The Deen"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -12,17 +14,19 @@ data_verified: false
 
 - **Date:** Monday January 1st 2007 • 14:00 — 02:00 (+1)
 - **Venue:** The Deen (90 Aberdeen Street, Northbridge, WA 6003)
+- **Type:** Festival
+- **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20070103235123/http://www.inthemix.com.au:80/whatson/event/34509/A_Day_At_The_Deen_NYD_2007) · [Source 2](https://web.archive.org/web/20080212192758/http://www.inthemix.com.au/forum/showthread.php?t=137333&page=2) · [Source 3](https://web.archive.org/web/20081120151236/http://www.teknoscape.com.au/eventguide/11705/Day_At_The_Deen.html)
 
 ## Event Details
 
-A Day At The Deen
+A Day At The Deen  
 Jan 1st 2007
 
 DJ MARKY (BRAZIL)  
-STAMINA MC (UK)
-SHIMON (UK)
-KENNY KEN (UK)
+STAMINA MC (UK)  
+SHIMON (UK)  
+KENNY KEN (UK)  
 GROOVE DIGGERZ (UK)
 
 ## Lineup

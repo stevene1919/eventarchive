@@ -3,6 +3,7 @@ id: 320
 name: "INFECTED MUSHROOM LIVE"
 year: 2015
 date: "2015-02-20"
+event_type: "Tour"
 venues:
   - "Metro City"
 promoters:
@@ -16,43 +17,34 @@ data_verified: true
 ![INFECTED MUSHROOM LIVE](../../assets/events/320.jpg)
 
 - **Date:** Friday February 20th 2015 • 21:00 — 05:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Earthcore
+- **Type:** Tour
 - **Age Restriction:** 18+
 - **Links:** [Facebook](https://www.facebook.com/events/1589556014612746/) · [Source](https://www.facebook.com/events/1589556014612746/)
 
 ## Event Details
 
-earthcore and red sand present
-the undisputed kings of the global trance movement
-INFECTED MUSHROOM LIVE
-friends on mushrooms album tour
+earthcore and red sand present  
+the undisputed kings of the global trance movement  
+INFECTED MUSHROOM LIVE  
+friends on mushrooms album tour  
 with support from
 
 DJ MagickFox | Damien Blaze | Jason Duffin | Jeevan | Mattiecee | King Owl | Daniel Sun | Acidic X Alkaline | Marshall | Miss Behavior | Stevo Red Can | Space Case (Live) | Powder Monkey (Live) | Fractal Nature (Live) | Compost Mantis
 
-Infected mushroom is the world's biggest psytrance act creating absolute mayhem with their legendary high impact live shows across the globe.
-Performing 150 shows yearly and with 9 albums under their belt expect nothing but one of the best electronic live music shows ever !
-Don't kid yourself. This show will sell out !
-Tickets
-$59 + bf early
-$69 + bf late
-$79 + bf last chance
-TICKETS ON SALE NOW @ www.earthcore.com.au
-Limited capacity show
+Infected mushroom is the world's biggest psytrance act creating absolute mayhem with their legendary high impact live shows across the globe.  
+Performing 150 shows yearly and with 9 albums under their belt expect nothing but one of the best electronic live music shows ever !  
+Don't kid yourself. This show will sell out !  
+Tickets  
+$59 + bf early  
+$69 + bf late  
+$79 + bf last chance  
+TICKETS ON SALE NOW @ www.earthcore.com.au  
+Limited capacity show  
 Doors 9 pm See less
 
 ## Lineup
-
-### Main Room
-
-- `21:00–22:30` **DJ MagickFox** B2B **Jason Duffin** [VS]
-- `22:30–23:30` **Damien Blaze**
-- `23:30–00:30` **Jeevan**
-- `00:30–01:30` **Mattiecee**
-- `01:30–03:10` **Infected Mushroom** [LIVE]
-- `03:10–04:00` **King Owl**
-- `04:00–05:00` **Daniel Sun**
 
 ### Side Room
 
@@ -64,6 +56,16 @@ Doors 9 pm See less
 - `02:00–03:00` **Powder Monkey** [LIVE]
 - `03:00–04:00` **Fractal Nature** [LIVE]
 - `04:00–05:00` **Compost Mantis**
+
+### Main Room
+
+- `21:00–22:30` **DJ MagickFox** B2B **Jason Duffin** [VS]
+- `22:30–23:30` **Damien Blaze**
+- `23:30–00:30` **Jeevan**
+- `00:30–01:30` **Mattiecee**
+- `01:30–03:10` **Infected Mushroom** [LIVE]
+- `03:10–04:00` **King Owl**
+- `04:00–05:00` **Daniel Sun**
 
 <details>
 <summary><strong>Legacy Lineup Text</strong></summary>

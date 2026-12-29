@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night at Fuel Bar & Cafe featuring Eddie Flashin' Fowlkes, John Tejada, Rhys Evans, Declan, Mike Bishop, Matty P, and 5 more artists.
 
-- Date: Saturday, 31 July 1999
-- Venue: Fuel Bar & Cafe, 51 James Street, Northbridge, WA 6003
+- Date: Saturday, 31 July 1999  
+- Venue: Fuel Bar & Cafe, 51 James Street, Northbridge, WA 6003  
 - Age: 18+
 
 ## Lineup

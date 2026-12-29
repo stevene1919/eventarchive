@@ -22,9 +22,9 @@ data_verified: true
 
 Trade 97 World Club Tour Wednesday night session at DC's Nightclub featuring Malcolm Duffy, Steve Thomas, Brett Nickisson (UK), and Dirty Den.
 
-- Date: Wednesday, 19 November 1997
-- Venue: DC's Nightclub, 105 Francis Street, Northbridge
-- Entry: $20
+- Date: Wednesday, 19 November 1997  
+- Venue: DC's Nightclub, 105 Francis Street, Northbridge  
+- Entry: $20  
 - Age: 18+
 
 ## Lineup

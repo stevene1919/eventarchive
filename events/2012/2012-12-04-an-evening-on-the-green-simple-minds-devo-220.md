@@ -3,6 +3,7 @@ id: 220
 name: "An Evening On The Green - Simple Minds & DEVO"
 year: 2012
 date: "2012-12-04"
+event_type: "Concert"
 venues:
   - "Kings Park & Botanic Garden"
 age_restriction: "18+"
@@ -15,6 +16,7 @@ data_verified: true
 
 - **Date:** Tuesday December 4th 2012 • 17:00 — 22:00
 - **Venue:** Kings Park & Botanic Garden (Fraser Avenue, Perth, WA 6005)
+- **Type:** Concert
 - **Age Restriction:** 18+
 - **Links:** [Official](https://www.adayonthegreen.com.au/past-tours/2012/simple-minds-devo/kings-park-botanic-garden-perth-wa-105)
 

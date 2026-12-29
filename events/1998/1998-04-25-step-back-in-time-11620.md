@@ -6,21 +6,23 @@ date: "1998-04-25"
 event_type: "Club Night"
 venues:
   - "Gravity Nightclub"
+age_restriction: "18+"
 data_verified: true
 ---
 
 # Step Back In Time
 
 - **Date:** Saturday April 25th 1998
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Club Night at Gravity Nightclub featuring Greg Packer, Rob Fender, Hutcho, Menis, Scrappa, Splink-E, Rewind, and Corruption.
 
-- Date: Saturday, 25 April 1998
+- Date: Saturday, 25 April 1998  
 - Venue: Gravity Nightclub, 105 Francis Street, Northbridge
 
 ## Lineup

@@ -18,7 +18,7 @@ data_verified: true
 ![Hardcore Heaven](../../assets/events/12011.jpg)
 
 - **Date:** Friday October 3rd 1997 • 22:00
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** TeKnoLoGy CoRpS, Vermin Crew
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -28,11 +28,11 @@ data_verified: true
 
 Vermin Crew and TeKnoLoGy CoRpS hardcore night at Gravity Nightclub featuring Greg Packer, Kevin, Rob Fender, Hutcho, Leroy, and Dutchy.
 
-- Date: Friday, 3 October 1997
-- Time: 10:00 PM – late
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
-- Presented by: Vermin Crew & TeKnoLoGy CoRpS
-- Age: 18+
+- Date: Friday, 3 October 1997  
+- Time: 10:00 PM – late  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
+- Presented by: Vermin Crew & TeKnoLoGy CoRpS  
+- Age: 18+  
 - Entry: $6
 
 ## Lineup

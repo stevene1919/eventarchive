@@ -17,7 +17,7 @@ data_verified: true
 ![DJ Aphrodite - Gravity](../../assets/events/11981.jpg)
 
 - **Date:** Saturday April 12th 1997
-- **Venue:** Hellenic Club of WA (Stirling Street, Perth, WA 6000)
+- **Venue:** Hellenic Club of WA (75 Stirling Street, Perth, WA 6000)
 - **Promoters:** Light, Sound, Dance Productions, Universal Vision
 - **Type:** Club Night
 - **Links:** [Source](http://hutchosravepage.com/review97.htm)
@@ -26,8 +26,8 @@ data_verified: true
 
 Jungle and jump-up event relocated from Gravity to the Hellenic Centre, featuring Greg Packer, Style, Brian Gee, Zig Zag, Sample, Splink-E, Menis, and Internatty.
 
-- Date: Saturday, 12 April 1997
-- Venue: Hellenic Club of WA, Stirling Street, Perth
+- Date: Saturday, 12 April 1997  
+- Venue: Hellenic Club of WA, Stirling Street, Perth  
 - Presented by: Universal Vision & Light, Sound, Dance Productions
 
 ## Lineup

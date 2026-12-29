@@ -20,7 +20,7 @@ data_verified: true
 
 Club Night at Awarehouse featuring Skank and Sam the Tipi Man.
 
-- Date: Wednesday, 13 May 1998
+- Date: Wednesday, 13 May 1998  
 - Venue: Awarehouse, 80 High Street, Fremantle, WA 6160
 
 ## Lineup

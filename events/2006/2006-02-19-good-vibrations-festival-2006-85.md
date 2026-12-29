@@ -25,31 +25,31 @@ data_verified: true
 
 ## Event Details
 
-Good Vibrations Festival 2006 | Perth
-Date / Time
+Good Vibrations Festival 2006 | Perth  
+Date / Time  
 Sunday, 19 February 2006
 
-Gates Open: 12:00 PM
+Gates Open: 12:00 PM  
 Event Ends: 10:00 PM
 
-Location
-Belvoir Amphitheatre
+Location  
+Belvoir Amphitheatre  
 1177 Great Northern Highway, Upper Swan, Western Australia.
 
-Full Intro
+Full Intro  
 The 2006 edition of Good Vibrations is widely regarded as the festival's definitive year, cemented by the legendary appearance of James Brown in one of his final Australian performances. Held at the iconic Belvoir Amphitheatre, the event catered to a "boutique" audience, moving away from the rock-heavy lineups of contemporary festivals like Big Day Out in favor of a curated blend of funk, soul, hip-hop, and cutting-edge electronic music.
 
 The day was characterized by the high-energy "pit" atmosphere of the limestone bowl and the sophisticated, party-focused vibe that became the festival’s trademark. For Perth, this event acted as a bridge between the international touring circuit and the local club culture, providing a high-production platform for both global icons and local legends.
 
-Full Lineup
+Full Lineup  
 International Artists
 
 James Brown (The Godfather of Soul)  
-Snoop Dogg
-Groove Armada (Live)
-Soulwax (Nite Versions)
-Damian "Jr. Gong" Marley
-DJ Shadow
+Snoop Dogg  
+Groove Armada (Live)  
+Soulwax (Nite Versions)  
+Damian "Jr. Gong" Marley  
+DJ Shadow  
 Talib Kweli  
 The Cuban Brothers (10-piece band)  
 DJ Marky & Stamina MC  
@@ -58,19 +58,19 @@ Lady Kier (Deee-Lite)
 Datarock  
 Estelle  
 Norman Jay (MBE)  
-Kid Koala
+Kid Koala  
 The Nextmen  
 Bahamadia  
 Malente  
-Switch
-Dusted London  
+Switch  
+Dusted London
 
 Australian Touring Artists
 
 Katalyst  
-Ru C.L.
-Mark Dynamix
-Sneaky Sound System (Live)
+Ru C.L.  
+Mark Dynamix  
+Sneaky Sound System (Live)  
 Groove Terminator  
 John Course
 
@@ -112,7 +112,7 @@ Note: Local support typically included residents from iconic Perth venues like A
 ### Laundry Stage
 
 - `12:00–13:00` **Adam Kytka**
-- `13:00–14:30` **Kriece**
+- `13:00–14:30` **Kriece** B2B **Mr. Whippy**
 - `14:30–15:30` **Diamond D**
 - `15:30–17:00` **Shaun Ryder** B2B **Kav**
 - `17:00–18:00` **Switch**
@@ -140,7 +140,6 @@ Note: Local support typically included residents from iconic Perth venues like A
 - **John Course**
 - **Jurassic 5**
 - **Mark Dynamix**
-- **Mr. Whippy**
 
 <details>
 <summary><strong>Legacy Lineup Text</strong></summary>

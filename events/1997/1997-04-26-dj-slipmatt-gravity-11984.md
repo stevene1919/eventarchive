@@ -18,7 +18,7 @@ data_verified: true
 ![DJ Slipmatt - Gravity](../../assets/events/11984.jpg)
 
 - **Date:** Saturday April 26th 1997
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** Gravity, RaggaBone
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -28,9 +28,9 @@ data_verified: true
 
 Masters of HaRdCoRe Volume I at Gravity Nightclub featuring DJ Slipmatt (UK) playing an old school set alongside Greg Packer, Kevin, Leroy, Corruption, and Freestyle.
 
-- Date: Saturday, 26 April 1997
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
-- Series: Masters of HaRdCoRe Volume I
+- Date: Saturday, 26 April 1997  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
+- Series: Masters of HaRdCoRe Volume I  
 - Age: 18+
 
 ## Lineup

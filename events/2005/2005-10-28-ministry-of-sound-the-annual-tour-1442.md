@@ -3,10 +3,16 @@ id: 1442
 name: "Ministry of Sound The Annual Tour"
 year: 2005
 date: "2005-10-28"
+event_type: "Tour"
 venues:
   - "Metro City"
   - "Old Berlin"
   - "Rise Nightclub"
+promoters:
+  - "Loaded Dice"
+  - "Ministry of Sound"
+  - "Subculture"
+  - "inthemix.com.au"
 age_restriction: "18+"
 data_verified: true
 ---
@@ -16,7 +22,9 @@ data_verified: true
 ![Ministry of Sound The Annual Tour](../../assets/events/1442.jpg)
 
 - **Date:** Friday October 28th 2005 • 21:00 — 06:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003); Old Berlin (Corner of Roe Street & Milligan Street, Northbridge WA 6003); Rise Nightclub (139 James Street, Northbridge WA 6003)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003); Old Berlin (Corner of Roe Street & Milligan Street, Northbridge WA 6003); Rise Nightclub (139 James Street, Northbridge WA 6003)
+- **Promoters:** Loaded Dice, Ministry of Sound, Subculture, inthemix.com.au
+- **Type:** Tour
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060107132454/http://www.teknoscape.com.au:80/eventguide/11344/Ministry_of_Sound_Annual.html) · [Source 2](https://web.archive.org/web/20080211120844/http://www.inthemix.com.au/forum/showthread.php?t=137333)
 
@@ -24,34 +32,34 @@ data_verified: true
 
 Ministry of Sound Annual
 
-Its that time of year again as Ministry of Sound jets into town with a huge contingent in tow.
+Its that time of year again as Ministry of Sound jets into town with a huge contingent in tow.  
 Gracing our presence for the first time in 6 years is one of the worlds greatest DJ’s, John Digweed for an inspired 3 hour set … joined by Germany’s Tom Novy and Australias own Mark Dynamix.
 
 In her very own arena, the first lady of hard-beats Lisa Lashes unleashes alongside Sydney’s Jason Midro … and a special breaks and dnb room featuring Kid kenobi and MC Shureshock and the belated return to Perth of the UK’s dnb maestro mampi Swift and IC3. A huge night, spread out over 3 venues.
 
-sub-culture in conjunction with loaded dice and inthemix.com.au present
-MoS – The Annual
-Friday October 28 – 9pm til late
+sub-culture in conjunction with loaded dice and inthemix.com.au present  
+MoS – The Annual  
+Friday October 28 – 9pm til late  
 Metro City/Old Berlin/Rise
 
-Inthemix.com.au presents the MoS Annual Arena
-JOHN DIGWEED
-TOM NOVY
+Inthemix.com.au presents the MoS Annual Arena  
+JOHN DIGWEED  
+TOM NOVY  
 MARK DYNAMIX
 
-Lashed Arena
-LISA LASHES
+Lashed Arena  
+LISA LASHES  
 JASON MIDRO
 
-Loaded Dice Arena
-KID KENOBI and MC SHURESHOCK
+Loaded Dice Arena  
+KID KENOBI and MC SHURESHOCK  
 MAMPI SWIFT and IC3
 
-Tickets :
-Earlybird tickets $49 + bf up to and including Friday October 7; thereafter $65 + bf
-Limited dicount websaaver tickets available online at www.sub-culture.com.au
-Limited Student Priced Tickets from Murdoch Guild and Curtin Guild
-Strictly limited Double Pax containing 1 Ticket to MoS Sessions and 1 Ticket to Subculture Festival $100 + bf from Planet Video and Mills Records.
+Tickets :  
+Earlybird tickets $49 + bf up to and including Friday October 7; thereafter $65 + bf  
+Limited dicount websaaver tickets available online at www.sub-culture.com.au  
+Limited Student Priced Tickets from Murdoch Guild and Curtin Guild  
+Strictly limited Double Pax containing 1 Ticket to MoS Sessions and 1 Ticket to Subculture Festival $100 + bf from Planet Video and Mills Records.  
 THIS IS AN OVER 18's EVENT ONLY. ROAR.
 
 ## Lineup

@@ -27,9 +27,9 @@ data_verified: false
 
 Club Night at O2 Nightclub featuring Derrick May, Nick Law, Dan The Man, Dave Jackson, and Martin L.
 
-- Date: Saturday, 10 April 1999
-- Venue: O2 Nightclub, 139 James Street, Northbridge, WA 6003
-- Presented by: Delirium
+- Date: Saturday, 10 April 1999  
+- Venue: O2 Nightclub, 139 James Street, Northbridge, WA 6003  
+- Presented by: Delirium  
 - Age: 18+
 
 ## Lineup

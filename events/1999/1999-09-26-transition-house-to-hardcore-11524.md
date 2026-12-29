@@ -22,8 +22,8 @@ data_verified: false
 
 Club Night at Fire & Ice Nightclub featuring Greg Packer, Leroy, Kevin, Dazz K, Hutcho, Flex, Freestyle, and Scrappa.
 
-- Date: Sunday, 26 September 1999
-- Venue: Fire & Ice Nightclub, 234 William Street, Northbridge, WA 6003
+- Date: Sunday, 26 September 1999  
+- Venue: Fire & Ice Nightclub, 234 William Street, Northbridge, WA 6003  
 - Age: 18+
 
 ## Lineup

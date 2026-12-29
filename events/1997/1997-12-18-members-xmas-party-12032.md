@@ -18,7 +18,7 @@ data_verified: true
 ![Members Xmas Party](../../assets/events/12032.jpg)
 
 - **Date:** Thursday December 18th 1997
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge); DC's Nightclub (105 Francis Street, Northbridge, WA 6003)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003); DC's Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** Gravity
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -28,9 +28,9 @@ data_verified: true
 
 Thursday night Members Xmas Party across DC's and Gravity Nightclub featuring Big Mac, Lilly, Dirty Den, Steve Mason, Echoic, Q-Ball, Leroy, Kevin, Hutcho, Rob Fender, Dutchy, and D'Sire.
 
-- Date: Thursday, 18 December 1997
-- Venue: Gravity Nightclub & DC's Nightclub, 105 Francis Street, Northbridge
-- Arenas: DC's, Gravity
+- Date: Thursday, 18 December 1997  
+- Venue: Gravity Nightclub & DC's Nightclub, 105 Francis Street, Northbridge  
+- Arenas: DC's, Gravity  
 - Age: 18+
 
 ## Lineup

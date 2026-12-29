@@ -22,8 +22,8 @@ data_verified: false
 
 Club Show at Redheads Nightclub featuring Sonic Animation, Echoic, JayD, and Choice.
 
-- Date: Friday, 24 September 1999
-- Venue: Redheads Nightclub, 44 Lake Street, Northbridge, WA 6003
+- Date: Friday, 24 September 1999  
+- Venue: Redheads Nightclub, 44 Lake Street, Northbridge, WA 6003  
 - Age: 18+
 
 ## Lineup

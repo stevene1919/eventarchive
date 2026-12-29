@@ -27,9 +27,9 @@ data_verified: false
 
 Club Night at Scallywags Bar featuring Skelly, Greg Packer, Kevin, and Hutcho.
 
-- Date: Sunday, 12 December 1999
-- Venue: Scallywags Bar, Unit 13, 115 Grand Boulevard, Joondalup, WA 6027
-- Presented by: HaRdbOiLeD Crew, Resin Crew, TeKnoLoGy CoRpS
+- Date: Sunday, 12 December 1999  
+- Venue: Scallywags Bar, Unit 13, 115 Grand Boulevard, Joondalup, WA 6027  
+- Presented by: HaRdbOiLeD Crew, Resin Crew, TeKnoLoGy CoRpS  
 - Age: 18+
 
 ## Lineup

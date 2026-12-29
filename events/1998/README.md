@@ -7,7 +7,7 @@ Total events: **128**
 | Sat 17 Jan 1998 | [Serious House and Garage](./1998-01-17-serious-house-and-garage-11591.md) | Club 418 | Club Night |
 | Sat 17 Jan 1998 | [Slipmatt](./1998-01-17-slipmatt-11592.md) | Gravity Nightclub | Club Night |
 | Sat 24 Jan 1998 | [Yummy II](./1998-01-24-yummy-ii-11593.md) | Players Nightclub | Club Night |
-| Mon 26 Jan 1998 | [Krackerjack 98](./1998-01-26-krackerjack-98-11594.md) | Kings Park & Botanic Garden | Club Night |
+| Mon 26 Jan 1998 | [Krackerjack 98](./1998-01-26-krackerjack-98-11594.md) | Kings Park & Botanic Garden | Other |
 | Mon 26 Jan 1998 | [The Crystal Method](./1998-01-26-the-crystal-method-11595.md) | Players Nightclub | Club Night |
 | Wed 28 Jan 1998 | [Judge Jules](./1998-01-28-judge-jules-11596.md) | Gravity Nightclub | Club Night |
 | Fri 30 Jan 1998 | [Choice II](./1998-01-30-choice-ii-11597.md) | Club 418 | Club Night |
@@ -68,7 +68,7 @@ Total events: **128**
 | Sat 25 Jul 1998 | [MESH](./1998-07-25-mesh-11651.md) | Players Nightclub | Club Night |
 | Thu 30 Jul 1998 | [Claude Young](./1998-07-30-claude-young-12083.md) | Greenwich Bar | Club Night |
 | Fri 31 Jul 1998 | [Covurt Operation #2 - Invurt Netmix](./1998-07-31-covurt-operation-2-invurt-netmix-11652.md) | The Jackal Nightclub | Club Night |
-| Sat 1 Aug 1998 | [Lauren & Davin's Hassle-Free Party](./1998-08-01-lauren-davin-s-hassle-free-party-11653.md) | Perth Horse & Pony Club | Club Night |
+| Sat 1 Aug 1998 | [Lauren & Davin's Hassle-Free Party](./1998-08-01-lauren-davin-s-hassle-free-party-11653.md) | Perth Horse & Pony Club | All Ages (AA) |
 | Sat 1 Aug 1998 | [Nexus Record Label Launch](./1998-08-01-nexus-record-label-launch-11654.md) | Players Nightclub | Launch |
 | Sat 1 Aug 1998 | [Under The Influence](./1998-08-01-under-the-influence-11655.md) | Regal Theatre | Club Night |
 | Fri 7 Aug 1998 | [Zero@Gravity](./1998-08-07-zero-gravity-11656.md) | Gravity Nightclub | Launch |

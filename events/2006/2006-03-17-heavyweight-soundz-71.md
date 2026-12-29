@@ -3,10 +3,12 @@ id: 71
 name: "Heavyweight Soundz"
 year: 2006
 date: "2006-03-17"
+event_type: "Club Night"
 venues:
   - "Capitol"
 promoters:
   - "Loaded Dice"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -15,13 +17,15 @@ data_verified: false
 - **Date:** Friday March 17th 2006 • 22:00 — 05:00 (+1)
 - **Venue:** Capitol (393 Murray Street, Perth WA 6000)
 - **Promoters:** Loaded Dice
+- **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20090107025608/http://www.teknoscape.com.au/eventguide/11454/Heavyweight_Soundz.html) · [Source 2](https://web.archive.org/web/20060918020344/http://www.teknoscape.com.au/?action=expand&id=119)
 
 ## Event Details
 
-DJ's :- LTJ Bukem (UK) & MC Conard (UK), DJ Friction (Next Level 3 deck tour), SP MC, Tayo (breaks).
-Loaded Dice & InTheMix.com.au present this big lineup D'n'B/Breaks event, celebrating 13yrs of Good Looking Records.
-Venue : Capitol Perth 10pm-late. An 18+ event.
+DJ's :- LTJ Bukem (UK) & MC Conard (UK), DJ Friction (Next Level 3 deck tour), SP MC, Tayo (breaks).  
+Loaded Dice & InTheMix.com.au present this big lineup D'n'B/Breaks event, celebrating 13yrs of Good Looking Records.  
+Venue : Capitol Perth 10pm-late. An 18+ event.  
 Tickets : $55+bf from Mills, Planet Video, Heat Nightclub, Dj Factory, Narcissist Clothing.
 
 ## Lineup

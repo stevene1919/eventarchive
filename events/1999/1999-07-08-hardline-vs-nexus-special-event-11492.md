@@ -26,9 +26,9 @@ data_verified: false
 
 Club Night at The Red Sea Nightclub featuring Mr. Whippy, Puff, Blackout, Izrael, John T, Skeptik, Chaotic Kid, and Ken O'The Ford.
 
-- Date: Thursday, 8 July 1999
-- Venue: The Red Sea Nightclub, 438 Hay Street, Subiaco, WA 6008
-- Presented by: Hardline Rekordingz, Nexus
+- Date: Thursday, 8 July 1999  
+- Venue: The Red Sea Nightclub, 438 Hay Street, Subiaco, WA 6008  
+- Presented by: Hardline Rekordingz, Nexus  
 - Age: 18+
 
 ## Lineup

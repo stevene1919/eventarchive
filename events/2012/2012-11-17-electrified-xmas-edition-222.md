@@ -3,8 +3,12 @@ id: 222
 name: "Electrified - Xmas Edition"
 year: 2012
 date: "2012-11-17"
+event_type: "Club Night"
 venues:
   - "Gilkisons Dance Studio"
+promoters:
+  - "Electrified"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -12,6 +16,9 @@ data_verified: true
 
 - **Date:** Saturday November 17th 2012 • 21:00 — 04:00 (+1)
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
+- **Promoters:** Electrified
+- **Type:** Club Night
+- **Age Restriction:** 18+
 
 ## Event Details
 

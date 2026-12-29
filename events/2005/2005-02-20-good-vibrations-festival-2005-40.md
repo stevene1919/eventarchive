@@ -25,8 +25,8 @@ data_verified: true
 
 ## Event Details
 
-Good Vibrations Festival 2005
-Sunday 20 February
+Good Vibrations Festival 2005  
+Sunday 20 February  
 Belvoir Amphitheatre & Parklands
 
 The countdown to Good Vibrations 2005 has begun. Once again it promises the very cream of electronic music in lush green surroundings of Belvoir Amphitheatre & Parklands and with a true festival atmosphere like no other.
@@ -63,31 +63,31 @@ After his track ‘Happy' had lingered in the record boxes of the likes of Gille
 
 At the reggae end of the Good Vibrations musical spectrum, dancehall legend Rankin' Joe will be joining his old friends Blood and Fire Sound System. The Blood & Fire record label is perhaps the most respected re-issuer of classic 70's reggae, whilst Joe is famed for his fast style on the mic. Together they have packed venues and dancefloors the world over.
 
-Live-
-Scissor Sisters
-Mylo
-Arrested Development
-Handsome Boy Modeling School (feat dan the automator and prince paul)
-Bent
-Amp Fiddler
-Lyrics Born
-Dj Format and Abdominal MC
+Live-  
+Scissor Sisters  
+Mylo  
+Arrested Development  
+Handsome Boy Modeling School (feat dan the automator and prince paul)  
+Bent  
+Amp Fiddler  
+Lyrics Born  
+Dj Format and Abdominal MC  
 Downsyde
 
-DJ's-
-Layo & Bushwacka!
-Jacques Lu Cont
-Ben Watt (everything but the girl)
-Bugz in the attic vs Jazzanova
-Dj Patife & Cleveland Watkiss
-Rob Da Bank
-Max Sedgley
-Lazy Boy Sound System
-Blood and Fire Sound System (feat rankin joe)
+DJ's-  
+Layo & Bushwacka!  
+Jacques Lu Cont  
+Ben Watt (everything but the girl)  
+Bugz in the attic vs Jazzanova  
+Dj Patife & Cleveland Watkiss  
+Rob Da Bank  
+Max Sedgley  
+Lazy Boy Sound System  
+Blood and Fire Sound System (feat rankin joe)  
 Tayo
 
-Tickets available from:
-inthemix.com.au, Ticketmaster7, + usual outlets.
+Tickets available from:  
+inthemix.com.au, Ticketmaster7, + usual outlets.  
 Limited early bird tickets $69 + bf ( then $89+bf ). Tickets on sale Friday 3 Dec. STRICTLY OVER 18s ONLY!
 
 More information http://www.goodvibrationsfestival.com.au/

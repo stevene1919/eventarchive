@@ -3,39 +3,43 @@ id: 93
 name: "Summer Breaks"
 year: 2006
 date: "2006-11-24"
+event_type: "Club Night"
 venues:
   - "Metro City"
 promoters:
   - "Trafik"
+age_restriction: "18+"
 data_verified: false
 ---
 
 # Summer Breaks
 
 - **Date:** Friday November 24th 2006 • 21:00 — 06:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Trafik
-- **Links:** [Source 1](https://web.archive.org/web/20090220172215/http://www.inthemix.com.au/events/reviews/29727/Summer_Breaks_feat_Killa_Kela_Trip_Skeletrik_John_B_Deekline_Wizard_Metro_Perth_241106) · [Source 2](https://web.archive.org/web/20070829111137/http://www.trafikinternational.com.au/main.php?pg=10059)
+- **Type:** Club Night
+- **Age Restriction:** 18+
+- **Links:** [Source 1](https://web.archive.org/web/20090220172215/http://www.inthemix.com.au/events/reviews/29727/Summer_Breaks_feat_Killa_Kela_Trip_Skeletrik_John_B_Deekline_Wizard_Metro_Perth_241106) · [Source 2](https://web.archive.org/web/20070829111137/http://www.trafikinternational.com.au/main.php?pg=10059) · [Source 3](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11666/Summer_Break.html)
 
 ## Event Details
 
-Summer Break 
-FRIDAY NOVEMBER 24TH 
-METRO CITY 
-TRAFIK INTERNATIONAL PRESENTS........ 
-‘SUMMER BREAK’ 
-FEATURING.. 
-KILLA KELA 
-TRIP + DJ SKELETRIK 
-DEEKLINE & WIZARD 
-JOHN B 
-FUTURE DOGS 
-RINTEL 
-ARMEE 
-SIGNAL DRIVERS 
-NYQUIST FREAKS 
-MYSTIQUE 
-MULLER 
+Summer Break  
+FRIDAY NOVEMBER 24TH  
+METRO CITY  
+TRAFIK INTERNATIONAL PRESENTS........  
+‘SUMMER BREAK’  
+FEATURING..  
+KILLA KELA  
+TRIP + DJ SKELETRIK  
+DEEKLINE & WIZARD  
+JOHN B  
+FUTURE DOGS  
+RINTEL  
+ARMEE  
+SIGNAL DRIVERS  
+NYQUIST FREAKS  
+MYSTIQUE  
+MULLER  
 ROMMEL
 
 ## Lineup

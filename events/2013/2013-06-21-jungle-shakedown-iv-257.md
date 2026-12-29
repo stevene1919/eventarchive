@@ -3,6 +3,7 @@ id: 257
 name: "Jungle Shakedown IV"
 year: 2013
 date: "2013-06-21"
+event_type: "Club Night"
 venues:
   - "Ambar"
 promoters:
@@ -18,15 +19,16 @@ data_verified: true
 - **Date:** Friday June 21st 2013 • 22:00 — 05:00 (+1)
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Bran & Zimmers
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Facebook](https://www.facebook.com/events/544119175632016/)
 
 ## Event Details
 
-Bran & Zimmers present the fourth installment of this classic club event - "It's time for one final night of down and dirty ruffneck jungle bizzniss at the (original) Home of the Underground!This Amazonian collection of crew is set to deliver a night of old skool breakbeats and jungle techno at Ambar. As well as a few older faces you'll remember from the heyday of Perth jungle and drum n bass scene, we've decided to hand over the reins to a few of Perth's younger gen of DJs to see what they can deliver! Ambar will be decked out to the jungle-fullest and ready to rock as only jungle shakedown knows how. Get ready. Tell the world. Invite your friends. Don't say we didnt warn you!"
-It's gonna be a night of madness as always what a nice way to say goodbye to that club...random shouts to a certain MC's mum, utter nutcase basslines, crazy beats being chopped more than Charlie Sheen's breakfast, Devo (and probably Dart) up to no good in the DJ booth corner, Assassin nicking Greg's (& mine) drink cards, Mental getting thrown out for 'sparkin one too many baseballs in the wrong place', Gracie & Sis goin overboard to prove 'the young uns can overdo it as well', Menis & Blend found blaggin massages in the laneway & Ekko & SideTrack...well let's just say I don't want to spoil what they got in store & me? Well PDMA weekend stylee - see you there!!
-Event Facebook Page here
-Venue : Ambar (downstairs in laneway) at 104 Murray St Perth 10pm-late. An 18+ event.
+Bran & Zimmers present the fourth installment of this classic club event - "It's time for one final night of down and dirty ruffneck jungle bizzniss at the (original) Home of the Underground!This Amazonian collection of crew is set to deliver a night of old skool breakbeats and jungle techno at Ambar. As well as a few older faces you'll remember from the heyday of Perth jungle and drum n bass scene, we've decided to hand over the reins to a few of Perth's younger gen of DJs to see what they can deliver! Ambar will be decked out to the jungle-fullest and ready to rock as only jungle shakedown knows how. Get ready. Tell the world. Invite your friends. Don't say we didnt warn you!"  
+It's gonna be a night of madness as always what a nice way to say goodbye to that club...random shouts to a certain MC's mum, utter nutcase basslines, crazy beats being chopped more than Charlie Sheen's breakfast, Devo (and probably Dart) up to no good in the DJ booth corner, Assassin nicking Greg's (& mine) drink cards, Mental getting thrown out for 'sparkin one too many baseballs in the wrong place', Gracie & Sis goin overboard to prove 'the young uns can overdo it as well', Menis & Blend found blaggin massages in the laneway & Ekko & SideTrack...well let's just say I don't want to spoil what they got in store & me? Well PDMA weekend stylee - see you there!!  
+Event Facebook Page here  
+Venue : Ambar (downstairs in laneway) at 104 Murray St Perth 10pm-late. An 18+ event.  
 Door sales: $15 (LIMITED $10 presales from www.boomtick.com.au
 
 ## Lineup

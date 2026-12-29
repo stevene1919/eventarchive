@@ -3,11 +3,12 @@ id: 141
 name: "Pendulum LIVE (AA)"
 year: 2008
 date: "2008-04-19"
+event_type: "All Ages (AA)"
 venues:
   - "Skate International"
 promoters:
   - "F.O.R.C.E"
-age_restriction: "AA"
+age_restriction: "All Ages"
 data_verified: false
 ---
 
@@ -16,13 +17,15 @@ data_verified: false
 - **Date:** Saturday April 19th 2008 • 22:00 — 06:00 (+1)
 - **Venue:** Skate International (202 Winton Road, Joondalup, WA 6027)
 - **Promoters:** F.O.R.C.E
-- **Age Restriction:** AA
+- **Type:** All Ages (AA)
+- **Age Restriction:** All Ages
+- **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12382/Pendulum_-_In_Silico_Tour.html)
 
 ## Event Details
 
-F.O.R.C.E presents this special official all ages after party for the Claremont Showgrounds Pendulum concert - only a five minute walk from the Joondalup train station. Hard Breaks & Drum n Bass cranking out for the rest of the night for those wanting to party on past the main show - This is a full scale production event, 28K Sound System, Full Colour Lasers, Intelligent Lighting, the Massive LED Screen, Free giveaways...see you there.
-Check the website for more info webpage here
-Venue : Skate International, 202 Winton Ave, Joondalup 10pm-6am. An All Ages event.
+F.O.R.C.E presents this special official all ages after party for the Claremont Showgrounds Pendulum concert - only a five minute walk from the Joondalup train station. Hard Breaks & Drum n Bass cranking out for the rest of the night for those wanting to party on past the main show - This is a full scale production event, 28K Sound System, Full Colour Lasers, Intelligent Lighting, the Massive LED Screen, Free giveaways...see you there.  
+Check the website for more info webpage here  
+Venue : Skate International, 202 Winton Ave, Joondalup 10pm-6am. An All Ages event.  
 Tickets : $20+bf from Next Level, DJ Factory, Industry sellers.
 
 ## Lineup

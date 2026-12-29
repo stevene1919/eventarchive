@@ -26,35 +26,35 @@ data_verified: true
 
 ## Event Details
 
-Name:Future Music Festival 08
-Date:Sunday 02 Mar 2008
-Featuring:The Chemical Brothers (Live)
-Venue:Wellington Square, Perth
+Name:Future Music Festival 08  
+Date:Sunday 02 Mar 2008  
+Featuring:The Chemical Brothers (Live)  
+Venue:Wellington Square, Perth  
 Price:Early Bird Tickets $95 + bf / Full Price $115 + bf
 
 It’s been rumoured… now it’s official. The Chemical Brothers are set to headline the biggest dance music festival lineup ever seen in Australia, at the…
 
-WELLINGTON SQUARE – THE HEART OF THE CITY
+WELLINGTON SQUARE – THE HEART OF THE CITY  
 Sunday 2 MARCH 2008
 
 The Future of dance music festivals in Australia is alive and well with the announcement that The Chemical Brothers will headline the second annual Future Music Festival in March to a strictly capacity audience at Wellington Square in the heart of the city.
 
 Add to this legends John Digweed (one half of Sasha & Digweed, perhaps the most celebrated dance duo of all time) and Sven Vath, M.I.A. mastermind Diplo, hip hop’s MC of the moment Aesop Rock, S-man Roger Sanchez, Ninja Tune turntablist Kid Koala, a host of others, and what you have is an excitingly contemporary perspective on the Future of international electronic music.
 
-Lineup
+Lineup  
 The Chemical Brothers (Live) | John Digweed | Diplo | Sven Vath | Roger Sanchez | Aesop Rock | D.I.M | DJ Yoda | Eddie Halliwell | Elite Force | James Holroyd | Kid Koala | Laidback Luke | Mark Knight | Markus Schulz | Robbie Rivera | Silent Disco | The Black Ghosts | The Shapeshifters | Who Made Who (Live)
 
 The Silent Disco, a festival favourite at Glastonbury, Reading, Leeds, Bennicassim, Global Gathering, Edinburgh Fringe and many more, also makes its very quiet debut at the Future Music Festival this year to add to the existing world class entertainment. The Silent Disco earned its name because an outsider walking in would see a tent full of people dancing, yet hear no music, hence silent disco. Featuring a 2 channel headset system, expect the unexpected with performances by some of the festival’s headline acts on one channel with the crazy Dutch 433fm.com DJ’s mixing up tracks from long-lost eras with current dance floor killers. In other words: it’s a complete radio broadcast, but most certainly one where nothing is fixed and everything is possible! Experience the Future silently for the very first time!
 
 DON’T MISS YOUR CHANCE TO SEE THE MOST CUTTING EDGE FESTIVAL OF THE AUSTRALIAN SUMMER – TICKETS ON SALE MONDAY 10 DECEMBER 2007
 
-Limited Release Early Bird Tickets $95 + bf and service charges to 20 January 2007 or until sold out.
+Limited Release Early Bird Tickets $95 + bf and service charges to 20 January 2007 or until sold out.  
 Thereafter, Full Price Tickets $115 plus booking fees and service charges. More at the door if available.
 
-Available through [www.ticketmaster.com](https://www.ticketmaster.com).au (136 100), [www.inthemix.com](https://www.inthemix.com).au and the following retail outlets:
+Available through [www.ticketmaster.com](https://www.ticketmaster.com).au (136 100), [www.inthemix.com](https://www.inthemix.com).au and the following retail outlets:  
 78 Records, DJ Factory, Live Clothing, Mills Records, Planet Video and Rockeby Records.
 
-Presented by Mellen Events and Future Entertainment
+Presented by Mellen Events and Future Entertainment  
 Visit [www.futureentertainment.com](https://www.futureentertainment.com).au [www.mellenevents.com](https://www.mellenevents.com) for more information.
 
 ## Lineup

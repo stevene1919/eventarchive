@@ -7,6 +7,8 @@ event_type: "Club Show"
 venues:
   - "Metro City"
   - "Monkey Bar"
+promoters:
+  - "Ministry of Sound"
 age_restriction: "18+"
 data_verified: true
 ---
@@ -16,48 +18,49 @@ data_verified: true
 ![Ministry Of Sound Sessions](../../assets/events/63.jpg)
 
 - **Date:** Sunday June 5th 2005 • 21:00 — 06:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003); Monkey Bar (383 Murray Street, Perth WA 6000)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003); Monkey Bar (383 Murray Street, Perth WA 6000)
+- **Promoters:** Ministry of Sound
 - **Type:** Club Show
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20060914142506/http://www.teknoscape.com.au/eventguide/11248/Ministry_of_Sound_%C2%91Sessions%C2%92_-_5_Jun.html)
 
 ## Event Details
 
-Ministry of Sound ‘Sessions’
-Sunday June 5 (Foundation Day Long Weekend)
+Ministry of Sound ‘Sessions’  
+Sunday June 5 (Foundation Day Long Weekend)  
 Metro City + Monkey Bar/Amplifier
 
-DEEP DISH
-Danny Howells
-Fergie
-Matrix
-Dirty Vegas
-Goldtrix
-Ewan Pearson
-John Course
-State of Mind
-Klaus ‘Heavyweight’ Hill
+DEEP DISH  
+Danny Howells  
+Fergie  
+Matrix  
+Dirty Vegas  
+Goldtrix  
+Ewan Pearson  
+John Course  
+State of Mind  
+Klaus ‘Heavyweight’ Hill  
 Nubreed Live
 
-plus Kriece, Terry Waites, James A, Tamar, Lee Wilson, Adam Kelly, Anton, Chad D
-Greg Packer, TCee, Signal Drivers, Fractured Beats and MC Assassin and MC X-sessiv;
+plus Kriece, Terry Waites, James A, Tamar, Lee Wilson, Adam Kelly, Anton, Chad D  
+Greg Packer, TCee, Signal Drivers, Fractured Beats and MC Assassin and MC X-sessiv;  
 Adam Kytka, Boy, Warren 10
 
-Tickets :
-Earlybird tickets $49 + bf up to and including Sunday May 15; thereafter $65 + bf
-Limited Student Priced Tickets from Murdoch Guild and Curtin Guild
-Strictly limited DnB Double Pax containing 1 Ticket to MoS Sessions and 1 Ticket to Grooverider $67 + bf from Planet Video and Mills Records.
+Tickets :  
+Earlybird tickets $49 + bf up to and including Sunday May 15; thereafter $65 + bf  
+Limited Student Priced Tickets from Murdoch Guild and Curtin Guild  
+Strictly limited DnB Double Pax containing 1 Ticket to MoS Sessions and 1 Ticket to Grooverider $67 + bf from Planet Video and Mills Records.  
 THIS IS AN OVER 18's EVENT ONLY. ROAR.
 
-Ticket Outlets :
-Ticketmaster7 (For credit card purchases) – 136100
-Live Stores - Perth; Carousel; Booragoon; Claremont; Whitfords; Morley; Karrinyup
-Planet Video – Mt Lawley – 9328 7464
-Mills Records - Adelaide Street; Fremantle - 9335 1945
-The DJ Factory - James Street; Northbridge - 9228 1911
-78's - Hay Street; Perth - 9322 6384
-Atlas Clothing – Leederville and Fremantle
-Jumbo Entertainment - Canning Hwy, Bicton - 9339 3244
+Ticket Outlets :  
+Ticketmaster7 (For credit card purchases) – 136100  
+Live Stores - Perth; Carousel; Booragoon; Claremont; Whitfords; Morley; Karrinyup  
+Planet Video – Mt Lawley – 9328 7464  
+Mills Records - Adelaide Street; Fremantle - 9335 1945  
+The DJ Factory - James Street; Northbridge - 9228 1911  
+78's - Hay Street; Perth - 9322 6384  
+Atlas Clothing – Leederville and Fremantle  
+Jumbo Entertainment - Canning Hwy, Bicton - 9339 3244  
 Galaxy Entertainment - Hobbs Ave, Como - 9474 1066
 
 ## Lineup

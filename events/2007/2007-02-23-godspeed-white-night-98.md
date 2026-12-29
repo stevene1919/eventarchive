@@ -3,6 +3,7 @@ id: 98
 name: "Godspeed : White Night"
 year: 2007
 date: "2007-02-23"
+event_type: "All Ages (AA)"
 venues:
   - "Skate International"
   - "Maxx Nightclub"
@@ -10,7 +11,7 @@ promoters:
   - "Drum Media"
   - "F.O.R.C.E"
   - "The DJ Factory"
-age_restriction: "AA"
+age_restriction: "All Ages"
 data_verified: true
 ---
 
@@ -19,14 +20,15 @@ data_verified: true
 - **Date:** Friday February 23rd 2007 • 21:00 — 06:00 (+1)
 - **Venue:** Skate International (202 Winton Road, Joondalup, WA 6027); Maxx Nightclub (49 Boas Avenue, Joondalup, WA 6027)
 - **Promoters:** Drum Media, F.O.R.C.E, The DJ Factory
-- **Age Restriction:** AA
+- **Type:** All Ages (AA)
+- **Age Restriction:** All Ages
 - **Links:** [Source 1](https://web.archive.org/web/20070214014504/http://www.teknoscape.com.au:80/eventguide/11766/Godspeed_2007.html) · [Source 2](https://web.archive.org/web/20080212192803/http://www.inthemix.com.au/forum/showthread.php?t=137333&page=3) · [Source 3](https://web.archive.org/web/20100303041916/http://www.forcewa.com:80/past_events.html)
 
 ## Event Details
 
-Strap yourself in and prepare to launch yourself full throttle into 
+Strap yourself in and prepare to launch yourself full throttle into
 
-Godspeed:White Night - Friday 23rd February 
+Godspeed:White Night - Friday 23rd February
 
 An absolutely massive open age dance event proudly presented to you by Drum Media, F.O.R.C.E Entertainment, The DJ Factory & Perthraving.com
 
@@ -34,29 +36,29 @@ Godspeed:White night will be the most memorable all ages dance event of 2007. Le
 
 SUPPORTED BY LOCAL ARTISTS
 
-Traffic Tunes showcase ft DR WILLIS (MELB)
-Dos or Die Records showcase ft KENNY L
-The Nine showcase ft SHOCK ONE
-Ebb 'n' Flow showcase ft DUB ALLEY
-Bionic Recordings showcase ft SCYTHE
-Loaded Dice showcase ft DIAMOND D & MC ASSASSIN
+Traffic Tunes showcase ft DR WILLIS (MELB)  
+Dos or Die Records showcase ft KENNY L  
+The Nine showcase ft SHOCK ONE  
+Ebb 'n' Flow showcase ft DUB ALLEY  
+Bionic Recordings showcase ft SCYTHE  
+Loaded Dice showcase ft DIAMOND D & MC ASSASSIN  
 Dreamsounds showcase ft JOHN PAUL
 
 plus...
 
-MENIS
-DAIR
-WEAVY & BAM BAM
-CLINT SCOTT
-MATTY STOVOLD
-CLINT SCOTT
-DAZE & PACE
-HUTCHO & GOOCH
-TECHEN
-LETHAL & LUMINATE
-J NITROUS
-LINE THEORY
-SCOLLOP & ELPHA
+MENIS  
+DAIR  
+WEAVY & BAM BAM  
+CLINT SCOTT  
+MATTY STOVOLD  
+CLINT SCOTT  
+DAZE & PACE  
+HUTCHO & GOOCH  
+TECHEN  
+LETHAL & LUMINATE  
+J NITROUS  
+LINE THEORY  
+SCOLLOP & ELPHA  
 RANDOMOSITY & CAIDE
 
 over 3 rooms with a separate 18+ Licensed Bar

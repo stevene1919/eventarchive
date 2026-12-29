@@ -6,7 +6,7 @@ date: "2004-05-14"
 event_type: "Club Show"
 venues:
   - "Rosemount Hotel"
-age_restriction: "AA"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday May 14th 2004 • 22:00 — 06:00 (+1)
 - **Venue:** Rosemount Hotel (459 Fitzgerald Street, North Perth, WA 6006)
 - **Type:** Club Show
-- **Age Restriction:** AA
+- **Age Restriction:** 18+
 
 ## Event Details
 

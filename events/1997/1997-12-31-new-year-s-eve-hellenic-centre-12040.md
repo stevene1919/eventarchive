@@ -17,7 +17,7 @@ data_verified: true
 ![New Year's Eve (Hellenic Centre)](../../assets/events/12040.jpg)
 
 - **Date:** Wednesday December 31st 1997 • 21:00 — 06:00 (+1)
-- **Venue:** Hellenic Club of WA (Stirling Street, Perth, WA 6000)
+- **Venue:** Hellenic Club of WA (75 Stirling Street, Perth, WA 6000)
 - **Promoters:** Universal Vision
 - **Type:** All Ages (AA)
 - **Age Restriction:** All Ages
@@ -27,10 +27,10 @@ data_verified: true
 
 All-ages New Year's Eve 97/98 rave at Stirling Street Hellenic Centre featuring Sample, Brian Gee, Kevin, Hutcho, Zig Zag, and Splink-E.
 
-- Date: Wednesday, 31 December 1997 (NYE 97/98)
-- Venue: Hellenic Club of WA, Stirling Street, Perth
-- Age: All Ages
-- Time: 9:00 PM – 6:00 AM
+- Date: Wednesday, 31 December 1997 (NYE 97/98)  
+- Venue: Hellenic Club of WA, Stirling Street, Perth  
+- Age: All Ages  
+- Time: 9:00 PM – 6:00 AM  
 - Presented by: Universal Vision
 
 ## Lineup

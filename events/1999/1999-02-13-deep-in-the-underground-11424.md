@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night in Perth featuring Leroy, Menis, Dair, Sniper, Splink-E, Internatty, and 3 more artists.
 
-- Date: Saturday, 13 February 1999
-- Presented by: Aurora Productions
+- Date: Saturday, 13 February 1999  
+- Presented by: Aurora Productions  
 - Age: 18+
 
 ## Lineup

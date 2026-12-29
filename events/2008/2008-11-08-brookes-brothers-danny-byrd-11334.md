@@ -3,6 +3,7 @@ id: 11334
 name: "Brookes Brothers & Danny Byrd"
 year: 2008
 date: "2008-11-08"
+event_type: "Club Night"
 venues:
   - "Rise Nightclub"
 age_restriction: "18+"
@@ -13,6 +14,7 @@ data_verified: false
 
 - **Date:** Saturday November 8th 2008 • 21:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20081226113859/http://www.inthemix.com.au/events/reviews/40510/Brookes_Brothers_Danny_Byrd_Rise_Perth_081108)
 

@@ -3,24 +3,26 @@ id: 11653
 name: "Lauren & Davin's Hassle-Free Party"
 year: 1998
 date: "1998-08-01"
-event_type: "Club Night"
+event_type: "All Ages (AA)"
 venues:
   - "Perth Horse & Pony Club"
+age_restriction: "All Ages"
 data_verified: true
 ---
 
 # Lauren & Davin's Hassle-Free Party
 
 - **Date:** Saturday August 1st 1998
-- **Venue:** Perth Horse & Pony Club (Jon Sanders Drive, Osborne Park, WA 6017)
-- **Type:** Club Night
+- **Venue:** Perth Horse & Pony Club (171 Jon Sanders Drive, Osborne Park, WA 6017)
+- **Type:** All Ages (AA)
+- **Age Restriction:** All Ages
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Club Night at Perth Horse & Pony Club featuring Kevin, Hutcho, Rob Fender, Myke B, and Bobbie D.
 
-- Date: Saturday, 1 August 1998
+- Date: Saturday, 1 August 1998  
 - Venue: Perth Horse & Pony Club, Jon Sanders Drive, Osborne Park, WA 6017
 
 ## Lineup

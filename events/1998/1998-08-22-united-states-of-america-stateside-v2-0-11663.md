@@ -19,7 +19,7 @@ data_verified: true
 ![United States Of America - Stateside v2.0](../../assets/events/11663.jpg)
 
 - **Date:** Saturday August 22nd 1998 • 21:00
-- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth)
+- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
 - **Promoters:** Delirium, Red Ant, Spiral Promotions
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -29,9 +29,9 @@ data_verified: true
 
 Club Night at Players Nightclub featuring Mark Farina, Nick Law, Jon Hardy, Dan The Man, Dave Jackson, and Martin L.
 
-- Date: Saturday, 22 August 1998
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth
-- Presented by: Delirium, Red Ant, Spiral Promotions
+- Date: Saturday, 22 August 1998  
+- Venue: Players Nightclub, 207 Adelaide Terrace, Perth  
+- Presented by: Delirium, Red Ant, Spiral Promotions  
 - Age: 18+
 
 ## Lineup

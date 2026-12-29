@@ -3,11 +3,12 @@ id: 167
 name: "Double Trouble 2"
 year: 2009
 date: "2009-09-27"
+event_type: "All Ages (AA)"
 venues:
   - "Revolution Club"
 promoters:
   - "F.O.R.C.E"
-age_restriction: "18+"
+age_restriction: "All Ages"
 data_verified: false
 ---
 
@@ -16,13 +17,14 @@ data_verified: false
 - **Date:** Sunday September 27th 2009 • 21:00 — 06:00 (+1)
 - **Venue:** Revolution Club (361 Newcastle Street, Northbridge, WA 6003)
 - **Promoters:** F.O.R.C.E
-- **Age Restriction:** 18+
+- **Type:** All Ages (AA)
+- **Age Restriction:** All Ages
 - **Links:** [Source](https://hutchosravepage.com/review2009.htm)
 
 ## Event Details
 
-FORCE Entertainment & F.U.Dan present this special long weekend two-night all ages event - some people (including crew) are off to the Earthdance - for those that are left & those that can't go we've come up with a special two nights of varied styles to keep you busy - this night features HaRdCoRe, Drum'n'Bass, Electro, Hard Dance - we can stay open when all the clubs & licenced venues have to close due to Queen's Birthday Long Weekend licencing - so see you there!
-Venue : Revolution Club (old Rock), 361 Newcastle St, Perth 9pm-6am. An all ages event.
+FORCE Entertainment & F.U.Dan present this special long weekend two-night all ages event - some people (including crew) are off to the Earthdance - for those that are left & those that can't go we've come up with a special two nights of varied styles to keep you busy - this night features HaRdCoRe, Drum'n'Bass, Electro, Hard Dance - we can stay open when all the clubs & licenced venues have to close due to Queen's Birthday Long Weekend licencing - so see you there!  
+Venue : Revolution Club (old Rock), 361 Newcastle St, Perth 9pm-6am. An all ages event.  
 Tickets : $10 on the door.
 
 ## Lineup

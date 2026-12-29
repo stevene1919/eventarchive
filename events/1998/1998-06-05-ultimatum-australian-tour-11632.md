@@ -24,8 +24,8 @@ data_verified: true
 
 Tour at The Jackal Nightclub featuring Trevor Rockliffe, Puff, and Mr. Whippy.
 
-- Date: Friday, 5 June 1998
-- Venue: The Jackal Nightclub, 230 William Street, Northbridge, WA 6003
+- Date: Friday, 5 June 1998  
+- Venue: The Jackal Nightclub, 230 William Street, Northbridge, WA 6003  
 - Age: 18+
 
 ## Lineup

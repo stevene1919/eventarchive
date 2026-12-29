@@ -22,8 +22,8 @@ data_verified: false
 
 Club Night at Taipan Room featuring Puff, Troy, Mike Bishop, Mr. Whippy, Declan, Daniel Stinton, Matty P, and Martin L.
 
-- Date: Sunday, 6 June 1999
-- Venue: Taipan Room, Northbridge, WA 6003
+- Date: Sunday, 6 June 1999  
+- Venue: Taipan Room, Northbridge, WA 6003  
 - Age: 18+
 
 ## Lineup

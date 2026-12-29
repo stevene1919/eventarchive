@@ -3,6 +3,7 @@ id: 15
 name: "Ministry of Sound: Annual 2004"
 year: 2004
 date: "2004-10-29"
+event_type: "Tour"
 venues:
   - "Metro City"
 promoters:
@@ -17,48 +18,49 @@ data_verified: true
 ![Ministry of Sound: Annual 2004](../../assets/events/15.jpg)
 
 - **Date:** Friday October 29th 2004 • 21:00 — 06:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Delirium, Loaded Dice
+- **Type:** Tour
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060913095219/http://www.teknoscape.com.au/eventguide/10177/Global_Underground-MoS_Annual.html) · [Source 2](https://perthmusic.com/dance?year=2004) · [Source 3](https://hutchosravepage.com/review2004.htm) · [Source 4](https://web.archive.org/web/20050716220612/http://www.teknoscape.com.au/forums/archive/index.php/t-15988.html)
 
 ## Event Details
 
-Heineken Music; Global Underground; Future Entertainment and Ministry of Sound present
-The Annual Tour 2005
-Friday October 29 : 9pm til late
+Heineken Music; Global Underground; Future Entertainment and Ministry of Sound present  
+The Annual Tour 2005  
+Friday October 29 : 9pm til late  
 Metro City and Monkey Bar
 
-SASHA 'INVOLVER' ARENA (Metro City)
-SASHA (4 Hour Set)
-LUKE CHABLE
-JOHN COURSE
-KRIECE (Dex'n'Fx)
+SASHA 'INVOLVER' ARENA (Metro City)  
+SASHA (4 Hour Set)  
+LUKE CHABLE  
+JOHN COURSE  
+KRIECE (Dex'n'Fx)  
 plus Chad D
 
-MOS ANNUAL ARENA (Metro City Skybar)
-JOHN COURSE
+MOS ANNUAL ARENA (Metro City Skybar)  
+JOHN COURSE  
 plus Warren 10; Adam Kelly; Terry Waites; Adam Kytka
 
-LOADED DICE ARENA (Monkey Bar)
-APHRODITE
-MICKY FINN
-plus Rintell; Daemos; Diamond D
+LOADED DICE ARENA (Monkey Bar)  
+APHRODITE  
+MICKY FINN  
+plus Rintell; Daemos; Diamond D  
 and MC's Assassin; J Rippa; X-sessiv
 
-GRAND CENTRAL ARENA (Amplifier/Courtyard)
-MARK RAE LIVE feat. PETE SIMPSON
-KID KENOBI feat. MC SHURESHOCK
+GRAND CENTRAL ARENA (Amplifier/Courtyard)  
+MARK RAE LIVE feat. PETE SIMPSON  
+KID KENOBI feat. MC SHURESHOCK  
 plus Dazz K; Buex; Signal Drivers
 
-Tickets :
-Limited earlybird tickets on sale NOW for the discount price of $49 + BF until sold out. Thereafter tickets $60 + BF.
-Strictly limited Student-Priced tickets from Murdoch Guild and Curtin Uni Sports Store.
-Double Pax including a ticket also to Science Fiction $100 from Planet Video; Mills Records; Live City Store; DJ Factory.
-DnB Double Pax : Special limited edition double pax available from Planet Video for $55 that contain 1 ticket to Ministry of Sound Annual featuring Aphrodite and Micky Finn on Friday October 29 and 1 ticket to Nu:Tone on Sat November 6.
+Tickets :  
+Limited earlybird tickets on sale NOW for the discount price of $49 + BF until sold out. Thereafter tickets $60 + BF.  
+Strictly limited Student-Priced tickets from Murdoch Guild and Curtin Uni Sports Store.  
+Double Pax including a ticket also to Science Fiction $100 from Planet Video; Mills Records; Live City Store; DJ Factory.  
+DnB Double Pax : Special limited edition double pax available from Planet Video for $55 that contain 1 ticket to Ministry of Sound Annual featuring Aphrodite and Micky Finn on Friday October 29 and 1 ticket to Nu:Tone on Sat November 6.  
 THIS IS AN OVER 18's EVENT ONLY. ROAR.
 
-Ticket Outlets :
+Ticket Outlets :  
 Planet Video; Ticketmaster/Seven; Live Stores; Mills Records; DJ Factory
 
 ## Lineup

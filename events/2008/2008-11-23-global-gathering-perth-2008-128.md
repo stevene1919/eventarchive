@@ -6,6 +6,10 @@ date: "2008-11-23"
 event_type: "Festival"
 venues:
   - "Esplanade Reserve"
+promoters:
+  - "Future Entertainment"
+  - "Mellen Events"
+  - "Ministry of Sound"
 age_restriction: "18+"
 data_verified: true
 ---
@@ -16,6 +20,7 @@ data_verified: true
 
 - **Date:** Sunday November 23rd 2008 • 12:00 — 22:00
 - **Venue:** Esplanade Reserve (5 The Esplanade, Perth WA 6000)
+- **Promoters:** Future Entertainment, Mellen Events, Ministry of Sound
 - **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Official](australia.global-gathering.com) · [Facebook](https://www.facebook.com/events/10155438662770447/) · [Source 1](https://web.archive.org/web/20090803152124/http://www.mellenevents.com/myevent/global_gathering_2008) · [Source 2](https://web.archive.org/web/20110319013322/http://www.teknoscape.com.au/forums/showthread.php?40163-Global-Gathering&p=1761555)
@@ -24,7 +29,7 @@ data_verified: true
 
 GLOBAL GATHERING 2008
 
-Global Gathering - the World’s only truly Global Electronic Music Festival...
+Global Gathering - the World’s only truly Global Electronic Music Festival...  
 SET TO BE THE BEST DAY OF 2008, WITHOUT A DOUBT ! LETS PARTY !
 
 LINEUP
@@ -41,7 +46,7 @@ Headliners Kanye West, Moby and Mark Ronson nailed their live sets leaving the e
 
 This is a landmark union between Australia’s largest festival promoter and international touring agent, Perth’s biggest promoter of outdoor events, Australia’s most recognised dance music brand and record label, and the UK’s most successful dance festival promoters. Future Entertainment, Mellen Events, Ministry of Sound Australia and The Angel Music Group are respectively leaders in their fields and collectively present what may well be the biggest venture of its kind in Australia to date.
 
-TICKETING & INFORMATION
+TICKETING & INFORMATION  
 TICKETS ON SALE NOW FROM http://www.ticketmaster.com.au or 136 100
 
 Stay tuned to: www.global-gathering.com

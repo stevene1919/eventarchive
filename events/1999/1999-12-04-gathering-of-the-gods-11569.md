@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night at Redheads Nightclub featuring Colin Dale, DJ Influence, Funkee Junkee, DJ Double J, Mr. Whippy, Greg Packer, and 8 more artists.
 
-- Date: Saturday, 4 December 1999
-- Venue: Redheads Nightclub, 44 Lake Street, Northbridge, WA 6003
+- Date: Saturday, 4 December 1999  
+- Venue: Redheads Nightclub, 44 Lake Street, Northbridge, WA 6003  
 - Age: 18+
 
 ## Lineup

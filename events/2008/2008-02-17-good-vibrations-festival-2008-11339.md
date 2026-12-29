@@ -19,31 +19,31 @@ data_verified: true
 - **Promoters:** Jam Music
 - **Type:** Festival
 - **Age Restriction:** 18+
-- **Links:** [Source](https://ra.co/events/35560)
+- **Links:** [Source 1](https://ra.co/events/35560) · [Source 2](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12298/Good_Vibrations_Festival.html)
 
 ## Event Details
 
-̸
-Lineup
-Kanye West (Melbourne, Sydney + Perth only) 
-Cypress Hill
-Calvin Harris
-The Rapture
-Thievery Corporation
-James Zabiela
-Pharoahe Monch
-A-Trak & Kid Sister
-Sinden 
-Katalyst
-K-OS
-High Contrast Feat. MC Wrec
-Pigeon John
-Surkin
-16 Bit Lolitas
-The Bag Raiders
-Radioclit
-Beat Vandals
-The Stafford Brothers
+̸  
+Lineup  
+Kanye West (Melbourne, Sydney + Perth only)  
+Cypress Hill  
+Calvin Harris  
+The Rapture  
+Thievery Corporation  
+James Zabiela  
+Pharoahe Monch  
+A-Trak & Kid Sister  
+Sinden  
+Katalyst  
+K-OS  
+High Contrast Feat. MC Wrec  
+Pigeon John  
+Surkin  
+16 Bit Lolitas  
+The Bag Raiders  
+Radioclit  
+Beat Vandals  
+The Stafford Brothers  
 Share
 
 Good Vibrations Festival 2008 is Harder, Better, Faster & Stronger!
@@ -74,17 +74,18 @@ Rounding up the internationals are Sinden, K-OS, High Contrast Feat. MC Wrec, Pi
 
 For further information on artists please see below.
 
-Good Vibrations Festival 2008 will be Podcasting!
+Good Vibrations Festival 2008 will be Podcasting!  
 This year, you can get your first taste of the Festival from the Good Vibrations website by subscribing to our Podcast! Download regular GVF shows that include exclusive interviews, mixes and tracks from this year’s line up. Click on the GVF Podcast button on the festival website or subscribe via iTunes.
 
-Good Vibrations Festival 2008 E-Guide!
+Good Vibrations Festival 2008 E-Guide!  
 Your complete guide to this year’s line-up is available in an online magazine which you can download from the Festival website. Artist info, audio samples, video clips, web links and more are all included in this nifty little mag; the perfect way to find out everything you need to know about this years Festival!
 
-Tickets on sale NATIONALLY 9 NOVEMBER 2007 from:
-www.goodvibrationsfestival.com.au (All shows)
-www.moshtix.com.au (QLD, NSW, WA)
-www.ticketmaster.com.au (VIC)
+Tickets on sale NATIONALLY 9 NOVEMBER 2007 from:  
+www.goodvibrationsfestival.com.au (All shows)  
+www.moshtix.com.au (QLD, NSW, WA)  
+www.ticketmaster.com.au (VIC)  
 NSW, VIC, WA - $120.00 and QLD - $99.00
+
 * Subject to Council approval
 
 ## Lineup

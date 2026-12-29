@@ -3,8 +3,12 @@ id: 100
 name: "Chameleon featuring Ed Rush & Optical"
 year: 2007
 date: "2007-03-04"
+event_type: "Club Night"
 venues:
   - "The Deen"
+promoters:
+  - "Loaded Dice"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -14,48 +18,51 @@ data_verified: false
 
 - **Date:** Sunday March 4th 2007 • 18:00 — 02:00 (+1)
 - **Venue:** The Deen (90 Aberdeen Street, Northbridge, WA 6003)
+- **Promoters:** Loaded Dice
+- **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20070228000449/http://www.teknoscape.com.au:80/eventguide/11801/Chameleon.html)
 
 ## Event Details
 
 Chameleon
 
-ED RUSH & OPTICAL 
+ED RUSH & OPTICAL  
 One of the most heavyweight production teams in drum and bass is back after a lengthy silence to reclaim their status as ground-breaking, genre-defining producers. Veterans Ed Rush and Optical are returning to promote "Chameleon" and have been joined by Matrix, MC Ryme Tyme, Louis Smith & Darrison to create this hybrid monster of an album.
 
 Partly inspired by Optical's recent venture in rock production for his friend, vocalist Louis Smith, 'Chameleon' is a brilliant mixture of punishing rhythms, heavy guitars and raw vocals that will widen their musical horizons dramatically.
 
 The Virus producers might not be the first drum and bass heads to incorporate rock elements in their music, but they have achieved over 12 tracks a true Chameleon of an album, where drum and bass anthems mutate into heavy rock grooves.
 
-SUNDAY MARCH 04TH 2007 ( LONG WEEKEND)
-THE ABERDEEN HOTEL
-6PM – 2AM
+SUNDAY MARCH 04TH 2007 ( LONG WEEKEND)  
+THE ABERDEEN HOTEL  
+6PM – 2AM  
 $35+BF
 
-ZONE 2
-DRUM AND BASS
-Feat ED RUSH & OPTICAL ( VIRUS U.K )
-Local Support DJ MORRY / ALEXIS B / DUB ALLEY / KASH / BASTIAN
+ZONE 2  
+DRUM AND BASS  
+Feat ED RUSH & OPTICAL ( VIRUS U.K )  
+Local Support DJ MORRY / ALEXIS B / DUB ALLEY / KASH / BASTIAN  
 Plus MC’s STYLEE / ASSASSIN / X SESSIV
 
-ZONE 5
-BREAKS
-Feat Tayo ( U.K )
+ZONE 5  
+BREAKS  
+Feat Tayo ( U.K )  
 Local Support TARQUIN / FRACTURED BEATS / PHILLY / BEATSLAPPAZ
 
-ZONE 3
-ROOTS + REGGAE
-Feat MAD PROFESSOR ( U.K )
+ZONE 3  
+ROOTS + REGGAE  
+Feat MAD PROFESSOR ( U.K )  
 Local Support DJ FLEX / ZARM “LIVE” / KWACHALA “LIVE” / SOUND SISTER / EARTHLINK SOUNDSYSTEM
 
 Extra cheap limited tickets @  www.ts-tix.com
 
-TICKETS AVAILABLE FEB 12th $35+bf!!!!
-Mills Records, Freo 9335 1945
-Planet Video, Mt Lawley 9328 7464
-DJ Factory, Northbridge 9228 1911
-Narcissist Clothing, Perth 9221 6864
-Jumbo Video, Bicton 9339 3244
+TICKETS AVAILABLE FEB 12th $35+bf!!!!  
+Mills Records, Freo 9335 1945  
+Planet Video, Mt Lawley 9328 7464  
+DJ Factory, Northbridge 9228 1911  
+Narcissist Clothing, Perth 9221 6864  
+Jumbo Video, Bicton 9339 3244  
 Galaxy Entertainment, Como 9474 1066
 
 ## Lineup

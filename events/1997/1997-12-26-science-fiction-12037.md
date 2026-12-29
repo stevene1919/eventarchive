@@ -28,11 +28,11 @@ data_verified: true
 
 Boxing Day event at The Embassy Ballroom headlined by Carl Cox (UK) and Darren Emerson (UK), with Dave Jackson playing jungle in the side room.
 
-- Date: Friday, 26 December 1997
-- Time: 9:00 PM – late
-- Venue: The Embassy Ballroom, 240 Adelaide Terrace, Perth
-- Age: 18+
-- Presented by: Delirium & Nexus
+- Date: Friday, 26 December 1997  
+- Time: 9:00 PM – late  
+- Venue: The Embassy Ballroom, 240 Adelaide Terrace, Perth  
+- Age: 18+  
+- Presented by: Delirium & Nexus  
 - Entry: $28+BF (before 19 Dec) / $35+BF
 
 ## Lineup

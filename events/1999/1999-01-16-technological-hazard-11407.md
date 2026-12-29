@@ -18,7 +18,7 @@ data_verified: false
 ![Technological Hazard](../../assets/events/11407.jpg)
 
 - **Date:** Saturday January 16th 1999
-- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth)
+- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
 - **Promoters:** Looney Choons, Soiree
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -28,9 +28,9 @@ data_verified: false
 
 Club Night at Players Nightclub featuring Voiteck Anderson, Natural 1, Rhys Evans, Shamus, Declan, Hamishmoo, Dan Stinton, and Mike Bishop.
 
-- Date: Saturday, 16 January 1999
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth
-- Presented by: Looney Choons, Soiree
+- Date: Saturday, 16 January 1999  
+- Venue: Players Nightclub, 207 Adelaide Terrace, Perth  
+- Presented by: Looney Choons, Soiree  
 - Age: 18+
 
 ## Lineup

@@ -27,9 +27,9 @@ data_verified: false
 
 ## Event Details
 
-DJ's :- Mike Callander (Melb), Luke Notley, Leon M, JDubz, The Utting.
-InTheMix.com.au + Electrobiznizz Productions present this special club night, featuring Melbourne's Callander - "In the last two years has cemented a position for himself as one of Australia's most promising young DJs. At the age of only 23 he has taken his unique brand of Tech-Funk across Australia and into south east Asia. In his home town he holds no less than three residencies every week and with tour dates in Asia + Holland later this year things look very bright indeed".
-Venue : The Big Apple, 237 Hay St Perth, 10pm-late. An 18+ event.
+DJ's :- Mike Callander (Melb), Luke Notley, Leon M, JDubz, The Utting.  
+InTheMix.com.au + Electrobiznizz Productions present this special club night, featuring Melbourne's Callander - "In the last two years has cemented a position for himself as one of Australia's most promising young DJs. At the age of only 23 he has taken his unique brand of Tech-Funk across Australia and into south east Asia. In his home town he holds no less than three residencies every week and with tour dates in Asia + Holland later this year things look very bright indeed".  
+Venue : The Big Apple, 237 Hay St Perth, 10pm-late. An 18+ event.  
 Tickets : $12+bf from Central Station + Planet Video, $15 on the door.
 
 ## Lineup

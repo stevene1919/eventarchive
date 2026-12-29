@@ -8,7 +8,7 @@ venues:
   - "Talk of the Town Ballroom"
 promoters:
   - "MFI"
-age_restriction: "AA"
+age_restriction: "All Ages"
 data_verified: true
 ---
 
@@ -20,51 +20,51 @@ data_verified: true
 - **Venue:** Talk of the Town Ballroom (4 Carson Road, Malaga, WA 6090)
 - **Promoters:** MFI
 - **Type:** All Ages (AA)
-- **Age Restriction:** AA
+- **Age Restriction:** All Ages
 - **Links:** [Source 1](https://web.archive.org/web/20040901142359/http://influencez.net:80/eventsearch.php?makesearch=1&searchFor=Uprising&onlyid=109) · [Source 2](https://web.archive.org/web/20100303041916/http://www.forcewa.com:80/past_events.html) · [Source 3](https://perthmusic.com/dance?year=2004) · [Source 4](https://hutchosravepage.com/review2004.htm)
 
 ## Event Details
 
-Uprising: MFI and Intertia
-MFi + Inertia present this underground event.
+Uprising: MFI and Intertia  
+MFi + Inertia present this underground event.  
 Date: Saturday 03/04/04
 
 Featuring:
 
-Drum n Bass Arena:
-Concord Dawn - N2
-Jason - Adelaide
-Frantik V Rintel V Rufkut - Trafik
-Mk1 - Atm
-Mystique - Atm
-Sike
-Static
+Drum n Bass Arena:  
+Concord Dawn - N2  
+Jason - Adelaide  
+Frantik V Rintel V Rufkut - Trafik  
+Mk1 - Atm  
+Mystique - Atm  
+Sike  
+Static  
 Adam B V Weez
 
-Mc's:
-Asassin
-X-Sessiv
-Lurch
+Mc's:  
+Asassin  
+X-Sessiv  
+Lurch  
 Rufkut
 
-Hardcore Arena:
-Rousa
-Leroy
-Hutcho
-Madness - Force Records
-Fanatik - Live Pa - Force Records
-Dair
-Sphere V Daze
+Hardcore Arena:  
+Rousa  
+Leroy  
+Hutcho  
+Madness - Force Records  
+Fanatik - Live Pa - Force Records  
+Dair  
+Sphere V Daze  
 Versetyle V Pace - Ruffknite
 
-Extra Info:
+Extra Info:  
 Attractions include - Digital projection screens, Dancers, Prize giveaways, Free cd's, Guest artists, Lasers, Atmosphere FX.
 
-Venue: Talk Of The Town Ballroom, Carson Rd, Malaga 10pm-6am. An all ages 15+ event.
-Ticket Price: $33+bf ($45 on door)
+Venue: Talk Of The Town Ballroom, Carson Rd, Malaga 10pm-6am. An all ages 15+ event.  
+Ticket Price: $33+bf ($45 on door)  
 Ticket Outlets: Hipnosis Clothing, Planet Video, DJ Factory, Industry Sellers, On the Door, Perth Piercing Clinic
 
-Tickets bought from Dj Factory go in the draw to win a signed Concord Dawn Album
+Tickets bought from Dj Factory go in the draw to win a signed Concord Dawn Album  
 Buses available via the Perth bus station on the night.
 
 ## Lineup

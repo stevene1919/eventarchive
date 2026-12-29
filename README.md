@@ -1,24 +1,24 @@
 # Stevene's Event Archive (1993–2019)
 
-Public Markdown export of **795** archived events from **1993** to **2019**.
+Public Markdown export of **1,159** archived events from **1993** to **2019**.
 
 ## Browse by Year
 
 | Year | Events |
 | :--- | ---: |
 | [1993](./events/1993/README.md) | 2 |
-| [1995](./events/1995/README.md) | 1 |
+| [1995](./events/1995/README.md) | 2 |
 | [1996](./events/1996/README.md) | 17 |
 | [1997](./events/1997/README.md) | 76 |
 | [1998](./events/1998/README.md) | 128 |
 | [1999](./events/1999/README.md) | 191 |
-| [2000](./events/2000/README.md) | 2 |
-| [2001](./events/2001/README.md) | 5 |
-| [2002](./events/2002/README.md) | 7 |
-| [2003](./events/2003/README.md) | 22 |
-| [2004](./events/2004/README.md) | 40 |
-| [2005](./events/2005/README.md) | 41 |
-| [2006](./events/2006/README.md) | 37 |
+| [2000](./events/2000/README.md) | 185 |
+| [2001](./events/2001/README.md) | 32 |
+| [2002](./events/2002/README.md) | 49 |
+| [2003](./events/2003/README.md) | 53 |
+| [2004](./events/2004/README.md) | 69 |
+| [2005](./events/2005/README.md) | 71 |
+| [2006](./events/2006/README.md) | 58 |
 | [2007](./events/2007/README.md) | 30 |
 | [2008](./events/2008/README.md) | 30 |
 | [2009](./events/2009/README.md) | 24 |

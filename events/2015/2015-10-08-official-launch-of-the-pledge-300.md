@@ -3,8 +3,10 @@ id: 300
 name: "Official Launch of The Pledge"
 year: 2015
 date: "2015-10-08"
+event_type: "Launch"
 venues:
   - "Gilkisons Dance Studio"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -12,6 +14,8 @@ data_verified: false
 
 - **Date:** Thursday October 8th 2015 • 22:00 — 06:00 (+1)
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
+- **Type:** Launch
+- **Age Restriction:** 18+
 
 ## Event Details
 
@@ -23,30 +27,30 @@ We bring him to you with the best Dj Support, Stunning visuals, Re-enforced Soun
 
 LINEUP
 
-DJs:
-Jinx (UK 1.5hr set)
-Joust
-Terrance & Phillip
-Samantics
-Weaponess
-Rexop
-Scorpius
-Blend
+DJs:  
+Jinx (UK 1.5hr set)  
+Joust  
+Terrance & Phillip  
+Samantics  
+Weaponess  
+Rexop  
+Scorpius  
+Blend  
 More TBA
 
-MC:
+MC:  
 Assassin
 
 EVENT DETAILS
 
-Venue: Gilkisons Dance Studio, 45 Murray St, Perth
-Time: 9pm–4am
+Venue: Gilkisons Dance Studio, 45 Murray St, Perth  
+Time: 9pm–4am  
 Entry: 18+ event
 
 TICKETING
 
-Early Release: $20 + booking fee (limited to 100 only)
-General Admission: $25 + booking fee
+Early Release: $20 + booking fee (limited to 100 only)  
+General Admission: $25 + booking fee  
 Available via TicketBooth, more on the door.
 
 ## Lineup

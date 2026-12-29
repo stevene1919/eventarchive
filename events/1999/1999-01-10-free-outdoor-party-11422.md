@@ -22,9 +22,9 @@ data_verified: false
 
 Doof at Kings Park & Botanic Garden featuring Welly, Amy, Kaneda, Dazz K, Saul Bliss, Joel Harmen, and 3 more artists.
 
-- Date: Sunday, 10 January 1999
-- Time: 11am – 6pm
-- Venue: Kings Park & Botanic Garden, Fraser Avenue, Perth, WA 6005
+- Date: Sunday, 10 January 1999  
+- Time: 11am – 6pm  
+- Venue: Kings Park & Botanic Garden, Fraser Avenue, Perth, WA 6005  
 - Age: 18+
 
 ## Lineup

@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night at Zanadu Nightclub featuring Rewind, Size, Kevin, Hutcho, Glenn Magor, Steve Mason, and 6 more artists.
 
-- Date: Saturday, 27 November 1999
-- Venue: Zanadu Nightclub, 187 Stirling Street, Perth, WA 6000
+- Date: Saturday, 27 November 1999  
+- Venue: Zanadu Nightclub, 187 Stirling Street, Perth, WA 6000  
 - Age: 18+
 
 ## Lineup

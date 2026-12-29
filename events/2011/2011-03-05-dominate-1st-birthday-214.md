@@ -3,6 +3,7 @@ id: 214
 name: "DOMINATE 1st Birthday"
 year: 2011
 date: "2011-03-05"
+event_type: "Club Night"
 venues:
   - "Gilkisons Dance Studio"
 age_restriction: "18+"
@@ -13,18 +14,19 @@ data_verified: true
 
 - **Date:** Saturday March 5th 2011 • 22:00 — 03:30 (+1)
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source](https://hutchosravepage.com/review2011.htm)
 
 ## Event Details
 
-Unknown & Cyberstruction present this special birthday event - "Well its been a big year for Dominate. We've been lucky enough to have Shock:Force (UK) and Noize Suppressor (IT) play for us as well as a huge amount of Perth's best Hard Dance and underground DJs. From our first night last December while the Rise was still open alot has changed. 
+Unknown & Cyberstruction present this special birthday event - "Well its been a big year for Dominate. We've been lucky enough to have Shock:Force (UK) and Noize Suppressor (IT) play for us as well as a huge amount of Perth's best Hard Dance and underground DJs. From our first night last December while the Rise was still open alot has changed.
 
-We set out to give the DJs more freedom and to try and bring some of the music you don't generally get to hear in clubs to the decks. Now we've become probably the biggest monthly event for a variety of harder underground EDM in Perth, having been nominated for "Best Club Night" in the 2011 Perth Dance Music Awards. Josh and I would like to give a huge thanks to our supporters. 
+We set out to give the DJs more freedom and to try and bring some of the music you don't generally get to hear in clubs to the decks. Now we've become probably the biggest monthly event for a variety of harder underground EDM in Perth, having been nominated for "Best Club Night" in the 2011 Perth Dance Music Awards. Josh and I would like to give a huge thanks to our supporters.
 
 So we thought we'd do we do best: throw a banging party with as many of the DJs we've had throughout the year back behind the decks. We will be opening up 2 levels and we're cutting the entry price for this night in half. As usual there will be beer on tap and absinthe cocktails. This will be a huge night".
 
-Venue : Dominate @ Club Unknown Gilkisons, 45 Murray St Perth 10pm-3.30am. An 18+ event.
+Venue : Dominate @ Club Unknown Gilkisons, 45 Murray St Perth 10pm-3.30am. An 18+ event.  
 Tickets : $5 entry on the door
 
 ## Lineup

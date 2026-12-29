@@ -3,6 +3,7 @@ id: 135
 name: "Air (Live at Kings Park)"
 year: 2008
 date: "2008-03-27"
+event_type: "Concert"
 venues:
   - "Kings Park & Botanic Garden"
 promoters:
@@ -16,8 +17,9 @@ data_verified: false
 - **Date:** Thursday March 27th 2008 • 17:00 — 23:00
 - **Venue:** Kings Park & Botanic Garden (Fraser Avenue, Perth, WA 6005)
 - **Promoters:** Mellen Events
+- **Type:** Concert
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20080218123529/http://www.inthemix.com.au:80/news/aust/36404/Air_to_play_Kings_Park_for_one_special_show)
+- **Links:** [Source 1](https://web.archive.org/web/20080218123529/http://www.inthemix.com.au:80/news/aust/36404/Air_to_play_Kings_Park_for_one_special_show) · [Source 2](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12337/Air.html)
 
 ## Event Details
 

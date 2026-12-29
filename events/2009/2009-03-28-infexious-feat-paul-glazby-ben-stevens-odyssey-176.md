@@ -3,8 +3,12 @@ id: 176
 name: "INFEXIOUS feat. Paul Glazby, Ben Stevens & Odyssey"
 year: 2009
 date: "2009-03-28"
+event_type: "Club Night"
 venues:
   - "Gilkisons Dance Studio"
+promoters:
+  - "F.O.R.C.E"
+  - "The DJ Factory"
 age_restriction: "18+"
 data_verified: true
 ---
@@ -13,6 +17,8 @@ data_verified: true
 
 - **Date:** Saturday March 28th 2009 • 21:00 — 06:00 (+1)
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
+- **Promoters:** F.O.R.C.E, The DJ Factory
+- **Type:** Club Night
 - **Age Restriction:** 18+
 
 ## Event Details

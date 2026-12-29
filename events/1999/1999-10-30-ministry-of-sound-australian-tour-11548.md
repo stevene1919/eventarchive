@@ -19,7 +19,7 @@ data_verified: false
 ![Ministry of Sound Australian Tour](../../assets/events/11548.jpg)
 
 - **Date:** Saturday October 30th 1999 • 21:00
-- **Venue:** Metropolis Concert Club (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Metropolis Concert Club (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Delirium, Kabuki Entertainment, Ministry of Sound
 - **Type:** Tour
 - **Age Restriction:** 18+
@@ -29,9 +29,9 @@ data_verified: false
 
 Tour at Metropolis Concert Club featuring Tall Paul, Chilli HiFly, Puff, Chad D, Kriece, Mr. Whippy, and 7 more artists.
 
-- Date: Saturday, 30 October 1999
-- Venue: Metropolis Concert Club, 146 Roe Street, Northbridge, WA 6003
-- Presented by: Delirium, Kabuki Entertainment, Ministry of Sound
+- Date: Saturday, 30 October 1999  
+- Venue: Metropolis Concert Club, 146 Roe Street, Northbridge, WA 6003  
+- Presented by: Delirium, Kabuki Entertainment, Ministry of Sound  
 - Age: 18+
 
 ## Lineup

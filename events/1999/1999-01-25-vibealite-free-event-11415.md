@@ -22,8 +22,8 @@ data_verified: false
 
 Club Night in Perth featuring Mark EG, M-Zone, Kev, Hutcho, Rob Fender, and Matt Dec.
 
-- Date: Monday, 25 January 1999
-- Presented by: Vibealite
+- Date: Monday, 25 January 1999  
+- Presented by: Vibealite  
 - Age: 18+
 
 ## Lineup

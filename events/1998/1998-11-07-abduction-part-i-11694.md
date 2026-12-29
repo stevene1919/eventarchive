@@ -8,6 +8,7 @@ venues:
   - "Gravity Nightclub"
 promoters:
   - "RaggaBone"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -16,17 +17,18 @@ data_verified: true
 ![Abduction Part I](../../assets/events/11694.jpg)
 
 - **Date:** Saturday November 7th 1998 • 22:00 — 06:00 (+1)
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** RaggaBone
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Club Night at Gravity Nightclub featuring Gary Gorbett, Size, Saxon, QBall, Rosko, Echoic, and Mental.
 
-- Date: Saturday, 7 November 1998
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
+- Date: Saturday, 7 November 1998  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
 - Presented by: RaggaBone
 
 ## Lineup

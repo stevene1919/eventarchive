@@ -26,28 +26,29 @@ data_verified: true
 
 ## Event Details
 
-It's the ‘Day Of The Dead-Set Awesome’ and this year Future Music Festival is set to rock your skulls off! We've been brewing something special, and full of more mind-blowing music than you can poke a cactus at... Future Music Festival 2013 is going to kick harder than a Tijuana donkey on peyote! 
+It's the ‘Day Of The Dead-Set Awesome’ and this year Future Music Festival is set to rock your skulls off! We've been brewing something special, and full of more mind-blowing music than you can poke a cactus at... Future Music Festival 2013 is going to kick harder than a Tijuana donkey on peyote!
 
-Where else would you want to be? Our casa is your casa muchacho!
+Where else would you want to be? Our casa is your casa muchacho!  
 With the most innovative and dynamic line-up to date, Future Entertainment and Mellen Events are bringing you a curated arena and two super-sized main stages jam-packed with the hottest talent the world has on offer.
 
-FUTURE MUSIC FESTIVAL 2013 LINEUP
-THE PRODIGY | THE STONE ROSES | AVICII - CANCELLED
-Special Guest PSY (Gangnam Style)
-Dizzee Rascal | Bloc Party | Azealia Banks |Rita Ora - CANCELLED
-Boys Noize (Live debut) | Hardwell |The Temper Trap |FUN.
-Madeon |Rudimental | Ellie Goulding | Steve Aoki |Dimitri Vegas & Like Mike | Gypsy & The Cat | A-Trak (Live)
-Feed Me (Live) | Zeds Dead |Kill The Noise
-DJ Fresh (Live)|Nervo |Zane Lowe | Borgore
-COCOON HEROES feat Sven Väth | Richie Hawtin
-Ricardo Villalobos |Seth Troxler | Magda
-WAKE YOUR MIND feat Cosmic Gate feat Emma Hewitt
-W&W |tyDi | Andy Moor | Super8 & Tab|Ben Gold
-Australia's finest; The Stafford Brothers & Timmy Trumpet
+FUTURE MUSIC FESTIVAL 2013 LINEUP  
+THE PRODIGY | THE STONE ROSES | AVICII - CANCELLED  
+Special Guest PSY (Gangnam Style)  
+Dizzee Rascal | Bloc Party | Azealia Banks |Rita Ora - CANCELLED  
+Boys Noize (Live debut) | Hardwell |The Temper Trap |FUN.  
+Madeon |Rudimental | Ellie Goulding | Steve Aoki |Dimitri Vegas & Like Mike | Gypsy & The Cat | A-Trak (Live)  
+Feed Me (Live) | Zeds Dead |Kill The Noise  
+DJ Fresh (Live)|Nervo |Zane Lowe | Borgore  
+COCOON HEROES feat Sven Väth | Richie Hawtin  
+Ricardo Villalobos |Seth Troxler | Magda  
+WAKE YOUR MIND feat Cosmic Gate feat Emma Hewitt  
+W&W |tyDi | Andy Moor | Super8 & Tab|Ben Gold  
+Australia's finest; The Stafford Brothers & Timmy Trumpet  
 Tenzin | Bombs Away
+
 + MUCH MORE!!
 
-FOR TICKETS AND INFO HEAD TO: www.futuremusicfestival.com.au & www.mellenevents.com
+FOR TICKETS AND INFO HEAD TO: www.futuremusicfestival.com.au & www.mellenevents.com  
 TICKETS ONSALE: Thursday October 18th
 
 ## Lineup
@@ -65,18 +66,6 @@ TICKETS ONSALE: Thursday October 18th
 - `19:40–21:00` **The Stone Roses** [LIVE]
 - `21:00–22:00` **Bloc Party** [LIVE]
 
-### FutureMusic Stage
-
-- `12:00–13:00` **Stafford Brothers** B2B **Timmy Trumpet** [B2B]
-- `13:00–13:45` **Dimitri Vegas & Like Mike**
-- `13:45–14:30` **NERVO**
-- `15:30–16:30` **Rudimental** [LIVE]
-- `16:30–17:00` **Psy** [LIVE]
-- `17:00–18:00` **Steve Aoki**
-- `18:00–19:00` **Madeon**
-- `19:00–20:00` **Dizzee Rascal**
-- `20:00–22:00` **Hardwell**
-
 ### The Prodigy Pres. Warrior's Dance Arena
 
 - `12:00–13:00` **Junior**
@@ -88,6 +77,16 @@ TICKETS ONSALE: Thursday October 18th
 - `18:15–19:30` **Boys Noize** [LIVE]
 - `19:30–20:45` **Borgore**
 - `20:45–22:00` **The Prodigy** [LIVE]
+
+### Cocoon Heroes
+
+- `12:15–12:45` **Nylon**
+- `12:45–14:00` **Darren J** B2B **Craig Hollywood** [VS]
+- `14:00–15:15` **Magda**
+- `15:15–16:30` **Seth Troxler**
+- `16:30–18:00` **Ricardo Villalobos**
+- `18:00–20:00` **Sven Väth**
+- `20:00–22:00` **Richie Hawtin**
 
 ### Wake Your Mind
 
@@ -111,6 +110,17 @@ TICKETS ONSALE: Thursday October 18th
 - `19:00–20:00` **Lukas Wimmler**
 - `20:00–22:00` **Melotyx** B2B **Boston Switch** [B2B]
 
+### V Energy Green Room
+
+- `12:30–14:00` **Declan**
+- `14:00–15:00` **Kno Agents**
+- `15:00–16:00` **Mind Electric**
+- `16:00–17:00` **Kenny L**
+- `17:00–18:00` **Black & Blunt**
+- `18:00–19:00` **Get More**
+- `19:00–20:00` **JD4D**
+- `20:00–22:00` **Ekko & Sidetrack**
+
 ### Strongbow Summer Foam Party
 
 - `12:00–13:00` **Dan Van Halen**
@@ -123,26 +133,17 @@ TICKETS ONSALE: Thursday October 18th
 - `19:00–20:00` **Wasteland**
 - `20:00–22:00` **Jack Masel**
 
-### Cocoon Heroes
+### FutureMusic Stage
 
-- `12:15–12:45` **Nylon**
-- `12:45–14:00` **Darren J** B2B **Craig Hollywood** [VS]
-- `14:00–15:15` **Magda**
-- `15:15–16:30` **Seth Troxler**
-- `16:30–18:00` **Ricardo Villalobos**
-- `18:00–20:00` **Sven Väth**
-- `20:00–22:00` **Richie Hawtin**
-
-### V Energy Green Room
-
-- `12:30–14:00` **Declan**
-- `14:00–15:00` **Kno Agents**
-- `15:00–16:00` **Mind Electric**
-- `16:00–17:00` **Kenny L**
-- `17:00–18:00` **Black & Blunt**
-- `18:00–19:00` **Get More**
-- `19:00–20:00` **JD4D**
-- `20:00–22:00` **Ekko & Sidetrack**
+- `12:00–13:00` **Stafford Brothers** B2B **Timmy Trumpet** [B2B]
+- `13:00–13:45` **Dimitri Vegas & Like Mike**
+- `13:45–14:30` **NERVO**
+- `15:30–16:30` **Rudimental** [LIVE]
+- `16:30–17:00` **Psy** [LIVE]
+- `17:00–18:00` **Steve Aoki**
+- `18:00–19:00` **Madeon**
+- `19:00–20:00` **Dizzee Rascal**
+- `20:00–22:00` **Hardwell**
 
 ### Additional Artists
 

@@ -3,7 +3,7 @@ id: 11393
 name: "Roller: The LAST Supper"
 year: 2008
 date: "2008-01-10"
-event_type: "club_night"
+event_type: "Club Night"
 venues:
   - "Rosemount Hotel"
 promoters:
@@ -19,7 +19,7 @@ data_verified: true
 - **Date:** Thursday January 10th 2008 • 21:00 — 01:00 (+1)
 - **Venue:** Rosemount Hotel (459 Fitzgerald Street, North Perth, WA 6006)
 - **Promoters:** Roller
-- **Type:** club_night
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20200318173937/http://rave.space.net.au/review2008.htm) · [Source 2](https://web.archive.org/web/20090710082615/http://www.teknoscape.com.au/feature/12814/The_Boys_From_Roller.html)
 

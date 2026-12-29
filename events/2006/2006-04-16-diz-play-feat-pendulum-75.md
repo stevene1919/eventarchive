@@ -3,6 +3,7 @@ id: 75
 name: "Diz'play feat. Pendulum"
 year: 2006
 date: "2006-04-16"
+event_type: "Club Night"
 venues:
   - "Metro City"
 promoters:
@@ -17,20 +18,21 @@ data_verified: true
 ![Diz'play feat. Pendulum](../../assets/events/75.jpg)
 
 - **Date:** Sunday April 16th 2006 • 21:00 — 06:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Base 101, Trafik
+- **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source 1](https://web.archive.org/web/20070214014203/http://www.teknoscape.com.au/eventarchive/2006/index.html) · [Source 2](https://web.archive.org/web/20060822085545/http://www.teknoscape.com.au/?action=expand&id=126) · [Source 3](https://web.archive.org/web/20060820104836/http://www.trafikinternational.com.au/main.php?pg=10017)
+- **Links:** [Source 1](https://web.archive.org/web/20070214014203/http://www.teknoscape.com.au/eventarchive/2006/index.html) · [Source 2](https://web.archive.org/web/20060822085545/http://www.teknoscape.com.au/?action=expand&id=126) · [Source 3](https://web.archive.org/web/20060820104836/http://www.trafikinternational.com.au/main.php?pg=10017) · [Source 4](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11464/Diz'play.html)
 
 ## Event Details
 
-Diz'play @ Metro City 
-Easter Sunday 16th April 2006 
-TRAFIK ENTERTAINMENT & BASE101 presents 
+Diz'play @ Metro City  
+Easter Sunday 16th April 2006  
+TRAFIK ENTERTAINMENT & BASE101 presents
 
-For this one night only Trafik takes control of Metro City : we switch  the green light on and place the sound of drum&ass into a space where this venue’s true capabilities will be on  full diz’play. This inaugural event  is set to blow the roof clean off as it makes its way to Perth, with an  epic diz’play of broken beat sound,  taking this show... this party... our people to a whole new level! 
+For this one night only Trafik takes control of Metro City : we switch  the green light on and place the sound of drum&ass into a space where this venue’s true capabilities will be on  full diz’play. This inaugural event  is set to blow the roof clean off as it makes its way to Perth, with an  epic diz’play of broken beat sound,  taking this show... this party... our people to a whole new level!
 
-As always, Trafik promises to bring you only the best in epic production.  An absolutely massive lighting, visual and sound diz’play, second to none. So take note... listen  carefully... open your eyes and ears as  Trafik and the legendary ErnestSoundSystem enters the building.  Delivering the drums crisp and bass heavy,  on Sunday 16th April we will test his full force. dis’play’06 @ Metro  City. 
+As always, Trafik promises to bring you only the best in epic production.  An absolutely massive lighting, visual and sound diz’play, second to none. So take note... listen  carefully... open your eyes and ears as  Trafik and the legendary ErnestSoundSystem enters the building.  Delivering the drums crisp and bass heavy,  on Sunday 16th April we will test his full force. dis’play’06 @ Metro  City.  
 diz’play : our vibe. diz’play : our sound. diz’play : our way of life A new wave in event culture begins.
 
 ## Lineup

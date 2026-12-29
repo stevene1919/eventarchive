@@ -22,7 +22,7 @@ data_verified: true
 
 Club Night at Regal Theatre featuring DJ Influence, Internatty, Brian Gee, Greg Packer, DJ Zig-Zag, Splink-E, and Corruption.
 
-- Date: Saturday, 1 August 1998
+- Date: Saturday, 1 August 1998  
 - Venue: Regal Theatre, 474 Hay Street, Subiaco, WA 6008
 
 ## Lineup

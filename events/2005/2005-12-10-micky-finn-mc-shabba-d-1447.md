@@ -3,8 +3,11 @@ id: 1447
 name: "MICKY FINN & MC SHABBA D"
 year: 2005
 date: "2005-12-10"
+event_type: "Club Night"
 venues:
   - "Heat Nightclub"
+promoters:
+  - "Trafik"
 age_restriction: "18+"
 data_verified: true
 ---
@@ -15,13 +18,15 @@ data_verified: true
 
 - **Date:** Saturday December 10th 2005 • 22:00 — 06:00 (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
+- **Promoters:** Trafik
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20060914144324/http://www.teknoscape.com.au/eventguide/11402/Micky_Finn__and__MC_Shabba_D.html)
 
 ## Event Details
 
-MICKY FINN & MC SHABBA D 
-Saturday 10th December 2005 
+MICKY FINN & MC SHABBA D  
+Saturday 10th December 2005
 
 Micky started DJing in the late eighties and became known with the advent of South London’s Acid House movement. He was given the name Micky Finn because of his build by mates and friends in the scene. In the early nineties, breakbeat and loose jungle techno was filling his record boxes as he travelled the length and breadth of the UK. Micky’s production talents started off with Biting Back – ‘She’s Breaking Up’ then partnered Gavin (Aphrodite) and Claudio for Urban Shakedown – ‘Some Justice’.
 
@@ -33,23 +38,23 @@ Shabba now focuses much of his attention on the studio after joining forces with
 
 With these two jungle drum&bass dons combined, plus Trafik’s second-to-none production, this event is quite simply a performance not to be missed.
 
-MICKY FINN
-MK1
-RUFKUT
-RINTEL
-FRANTIK
-MULLER
+MICKY FINN  
+MK1  
+RUFKUT  
+RINTEL  
+FRANTIK  
+MULLER  
 DEFIANCE
 
-MC SHABBA D
-MC XSESSIV
-MC ASSASSIN
-MC TENACITY
+MC SHABBA D  
+MC XSESSIV  
+MC ASSASSIN  
+MC TENACITY  
 MC HASTE
 
-MICKY FINN & MC SHABBA D
-Saturday 10th December 2005
-Heat Nightclub
+MICKY FINN & MC SHABBA D  
+Saturday 10th December 2005  
+Heat Nightclub  
 187 Stirling Street, Perth
 
 Tickets: $30 +bf. Outlets: Planet Video, Mount Lawley / DJ Factory, Northbridge / Mills, Fremantle / Narcissist Clothing, Barrack Street, Perth / Heat Nightclub, 187 Stirling Street, Perth / online at heatseeker.com.au
@@ -60,8 +65,6 @@ www.trafikperth.com
 
 ### Main Room
 
-*Hosted by: X-Sessiv, MC Assassin, Jay Rippa*
-
 - `22:00–23:00` **Defiance**
 - `23:00–00:00` **Muller**
 - `00:00–01:00` **Frantik**
@@ -71,9 +74,11 @@ www.trafikperth.com
 
 ### Additional Artists
 
+- **MC Assassin**
 - **MC Haste**
 - **MC Tenacity**
 - **Rintel**
+- **X-Sessiv**
 
 <details>
 <summary><strong>Legacy Lineup Text</strong></summary>

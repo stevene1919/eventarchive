@@ -3,10 +3,12 @@ id: 11353
 name: "Godskitchen: Special Winter Edition"
 year: 2010
 date: "2010-06-11"
+event_type: "Tour"
 venues:
   - "Metro City"
 promoters:
   - "Mellen Events"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -15,19 +17,21 @@ data_verified: true
 ![Godskitchen: Special Winter Edition](../../assets/events/11353.jpg)
 
 - **Date:** Friday June 11th 2010 • 22:00 — 05:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Mellen Events
+- **Type:** Tour
+- **Age Restriction:** 18+
 - **Links:** [Source](Godskitchen Main Stage:  10.00: Jason Creek 11.00: ROGER SHAH 01.00: MARKUS SCHULZ 03.00: GARETH EMERY  Rouge Room:  10.00: Marko La Kucha 11.00: Darren J 12.00: Kenny L 01.00: Sketchism & Jackness 02.00: Jay Vicente 03.00: Nathan Francis 04.00: Jean-Paul)
 
 ## Event Details
 
-GODSKITCHEN
-"Special Winter Edition"
-Metro City, Perth
+GODSKITCHEN  
+"Special Winter Edition"  
+Metro City, Perth  
 Friday 11 June 2010
 
-MARKUS SCHULZ (WORLD #8 DJ)
-GARETH EMERY (WORLD #9 DJ)
+MARKUS SCHULZ (WORLD #8 DJ)  
+GARETH EMERY (WORLD #9 DJ)  
 ROGER SHAH (WORLD #21 DJ)
 
 Final Round Artists Announced!  

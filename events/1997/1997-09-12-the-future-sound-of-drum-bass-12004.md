@@ -17,7 +17,7 @@ data_verified: true
 ![The Future Sound of Drum & Bass](../../assets/events/12004.jpg)
 
 - **Date:** Friday September 12th 1997
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** Gravity
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -27,8 +27,8 @@ data_verified: true
 
 Drum and bass night at Gravity Nightclub headlined by DJ Ellis Dee and MC Fearless (UK), supported by Q-Ball, Rosko, Echoic, B-Jam, and Finesse.
 
-- Date: Friday, 12 September 1997
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
+- Date: Friday, 12 September 1997  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
 - Age: 18+
 
 ## Lineup

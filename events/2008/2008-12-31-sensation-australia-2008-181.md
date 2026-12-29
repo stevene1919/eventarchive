@@ -3,8 +3,12 @@ id: 181
 name: "Sensation Australia 2008"
 year: 2008
 date: "2008-12-31"
+event_type: "Festival"
 venues:
   - "Telstra Dome"
+promoters:
+  - "ID&T"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -14,6 +18,9 @@ data_verified: true
 
 - **Date:** Wednesday December 31st 2008 • 20:00 — 06:00 (+1)
 - **Venue:** Telstra Dome (740 Bourke Street, Docklands, VIC 3008)
+- **Promoters:** ID&T
+- **Type:** Festival
+- **Age Restriction:** 18+
 - **Links:** [Source 1](https://ra.co/events/69523) · [Source 2](https://web.archive.org/web/20091214230127/http://www.sensation.com/index.php/australia/news/last-event-info-australia.html) · [Source 3](https://web.archive.org/web/20081208061841/http://www.inthemix.com.au:80/whatson/event/48690/Sensation_White)
 
 ## Event Details
@@ -34,37 +41,37 @@ And the real star of the night, RELEASE, the SENSATION Megamix - a journey throu
 
 Four rooms will cater to all dance music aficionados, including house, electro, trance, minimal, techno and indie:
 
-SENSATION MAIN
-BEN MORRIS (NSW)
-ERICK MORILLO
-GRANT SMILLIE & JOHN COURSE
-FEDDE LE GRANDE
-'RELEASE'
-MARCO V
+SENSATION MAIN  
+BEN MORRIS (NSW)  
+ERICK MORILLO  
+GRANT SMILLIE & JOHN COURSE  
+FEDDE LE GRANDE  
+'RELEASE'  
+MARCO V  
 TYDI (QLD)
 
-SIDE ROOM
-AHMET ATASEVER
-BEN EVANS
-BABY GEE (QLD) 
-TRENT MCDERMOTT
-BRYAN KEARNEY (IRE)
-PAPA SMURF
+SIDE ROOM  
+AHMET ATASEVER  
+BEN EVANS  
+BABY GEE (QLD)  
+TRENT MCDERMOTT  
+BRYAN KEARNEY (IRE)  
+PAPA SMURF  
 DR WILLIS
 
-DELUXE1
-JAMES ROSALES
-JODIE MCLEOD
-TIMMY TRUMPET (NSW)
-FUNKERMAN (NLD)
+DELUXE1  
+JAMES ROSALES  
+JODIE MCLEOD  
+TIMMY TRUMPET (NSW)  
+FUNKERMAN (NLD)  
 HELENA (UK/IBIZA)
 
-DELUXE2
-BRIGHT WHITE (LIVE)
-THE CUT (NSW)
-CHARDY
-AGENT 86
-IVAN GOUGH
+DELUXE2  
+BRIGHT WHITE (LIVE)  
+THE CUT (NSW)  
+CHARDY  
+AGENT 86  
+IVAN GOUGH  
 ACID JACKS
 
 Testament to SENSATION'S worldwide reputation as the best dance event is the fact that over 18,000 tickets to the Melbourne NYE event have been sold, prior to any line-up announcement.

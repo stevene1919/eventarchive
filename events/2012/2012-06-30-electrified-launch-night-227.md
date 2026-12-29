@@ -3,8 +3,11 @@ id: 227
 name: "Electrified - Launch Night"
 year: 2012
 date: "2012-06-30"
+event_type: "Launch"
 venues:
   - "Gilkisons Dance Studio"
+promoters:
+  - "Electrified"
 age_restriction: "18+"
 data_verified: false
 ---
@@ -13,6 +16,8 @@ data_verified: false
 
 - **Date:** Saturday June 30th 2012 • 21:00 — 04:00 (+1)
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
+- **Promoters:** Electrified
+- **Type:** Launch
 - **Age Restriction:** 18+
 - **Links:** [Source](https://hutchosravepage.com/review2012.htm)
 

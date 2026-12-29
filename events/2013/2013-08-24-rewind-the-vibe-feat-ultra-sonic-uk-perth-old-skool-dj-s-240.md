@@ -3,6 +3,7 @@ id: 240
 name: "REWIND THE VIBE feat. ULTRA-SONIC (UK) & Perth Old Skool DJ's"
 year: 2013
 date: "2013-08-24"
+event_type: "Club Night"
 venues:
   - "Gilkisons Dance Studio"
 promoters:
@@ -18,6 +19,7 @@ data_verified: true
 - **Date:** Saturday August 24th 2013 • 21:00 — 04:00 (+1)
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
 - **Promoters:** Electrified
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Facebook](https://www.facebook.com/events/596563423722117)
 
@@ -25,7 +27,7 @@ data_verified: true
 
 Electrified & Perth Old Skool presents this huge Old Skool club event - "Travel with us back in time to the 90s & a legendary era of Old Skool Hardcore and Jungle. A time when clubs & raves like Gravity, Helter Skelter, Entropy, Fusion, Adrenalin, Thunderdome, Twisted & Vibealite were creating amazing vibes and memories. Were excited to have gathered an all-star local DJ & MC line-up for this show, comprising of the best names that rocked it back then. Theyll be digging through their vinyl collections and pulling out all the killer anthems and gems from years gone by. To top things off we have Mallorca Lee from Hardcore rave legends Ultra-Sonic flying in from Scotland to provide you with an exclusive one off DJ / MC set of all of their classics. Tunes like Obsession, Check Your Head& Annihilating Rhythm to name but a few. Hes been touring the world to celebrate 20 years since the highly acclaimed Tekno Junkies Album was released and reports coming back from these shows have been absolutely massive totally blowing the roof off each venue hes played at! This will be a reunion of all the Old Skool Family, even if you werent there back in the day come and witness what the vibe was all about and hear some amazing music in a fantastic 2 room venue. So grab your best pair of Bloggs Jeans, your white gloves, your whistle and your air horn, as we Rewind The Vibe! Attractions - One of the best Light, Sound & Laser show's in town! 19 of Perth's best DJs & MCs from back in the day, Electrified Dancers & Fire Performers, 2 Arenas with 3 Bars, Glow Merchandise Stall,  Free Xenomorff Photo Booth with crazy Vanessa!"Should very simply be a wicked night with a lot of old faces - See you there!
 
-Venue : Gilkisons Dance Studio, 45 Murray St Perth 9pm-4am. An 18+ event.
+Venue : Gilkisons Dance Studio, 45 Murray St Perth 9pm-4am. An 18+ event.  
 Tickets : $25+bf from Mills Records, Planet Video, 78 Records Perth, www.heatseeker.com.au, more on the door.
 
 ## Lineup

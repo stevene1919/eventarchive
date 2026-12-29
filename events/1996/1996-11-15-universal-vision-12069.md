@@ -12,12 +12,13 @@ data_verified: true
 
 - **Type:** All Ages (AA)
 - **Age Restriction:** All Ages
-- **Links:** [Source](https://perthmusic.com/dance?year=1996)
+- **Links:** [Source 1](https://perthmusic.com/dance?year=1996) · [Source 2](https://web.archive.org/web/20100702063026/http://www.teknoscape.com.au/eventguide/11125/Universal_Vision.html)
 
 ## Event Details
 
 Universal Vision — Friday 15 November 1996
-- Age: All Ages
+
+- Age: All Ages  
 - Notes: Teknoscape lineup notes 'on the 14th Nov'.
 
 ## Lineup

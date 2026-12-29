@@ -6,6 +6,7 @@ date: "1998-05-16"
 event_type: "Tour"
 venues:
   - "The Factory Nightclub"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -14,13 +15,14 @@ data_verified: true
 - **Date:** Saturday May 16th 1998
 - **Venue:** The Factory Nightclub (413-417 Murray Street, Perth, WA 6000)
 - **Type:** Tour
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Tour at The Factory Nightclub featuring DJ SS, MC Warren G, Echoic, Rosko, Finesse, Size, and Mental.
 
-- Date: Saturday, 16 May 1998
+- Date: Saturday, 16 May 1998  
 - Venue: The Factory Nightclub, 413-417 Murray Street, Perth, WA 6000
 
 ## Lineup

@@ -22,8 +22,8 @@ data_verified: false
 
 Festival at Belvoir Amphitheatre featuring Wiseguys, Rae & Christian, FreQ Nasty, Mad Professor, Earl 16, Jose Padilla, and 5 more artists.
 
-- Date: Sunday, 7 February 1999
-- Venue: Belvoir Amphitheatre, 1177 Great Northern Highway, Upper Swan WA 6069
+- Date: Sunday, 7 February 1999  
+- Venue: Belvoir Amphitheatre, 1177 Great Northern Highway, Upper Swan WA 6069  
 - Age: 18+
 
 ## Lineup

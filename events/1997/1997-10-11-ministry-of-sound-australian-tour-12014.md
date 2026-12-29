@@ -27,10 +27,10 @@ data_verified: true
 
 Sold-out Ministry of Sound Australian Tour stop at Planet Nightclub featuring Frankie Foncett and DJ Heaven (UK) with Miggy, Dave Jackson, Puff, Mr. Whippy, Rudy, Nelson, and Squidgy, Rodin & UV in the Ambient Room.
 
-- Date: Saturday, 11 October 1997
-- Time: 9:00 PM – late
-- Venue: Planet Nightclub, 329 Charles Street, North Perth
-- Presented by: Ministry of Sound
+- Date: Saturday, 11 October 1997  
+- Time: 9:00 PM – late  
+- Venue: Planet Nightclub, 329 Charles Street, North Perth  
+- Presented by: Ministry of Sound  
 - Age: 18+
 
 ## Lineup

@@ -15,7 +15,7 @@ data_verified: false
 ![Bush Record Tour](../../assets/events/11490.jpg)
 
 - **Date:** Saturday July 3rd 1999
-- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth)
+- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
 - **Type:** Tour
 - **Age Restriction:** 18+
 - **Links:** [Source](https://hutchosravepage.com/review99.htm)
@@ -24,8 +24,8 @@ data_verified: false
 
 Tour at Players Nightclub featuring DJ Eric Powell, Devilfish, Dan Stinton, Mr. Whippy, Troy, and Sire.
 
-- Date: Saturday, 3 July 1999
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth
+- Date: Saturday, 3 July 1999  
+- Venue: Players Nightclub, 207 Adelaide Terrace, Perth  
 - Age: 18+
 
 ## Lineup

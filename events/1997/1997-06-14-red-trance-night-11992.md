@@ -22,8 +22,8 @@ data_verified: true
 
 Trance night in the basement at 158 William Street featuring Puff, Ondy, JayD, The Cat, and Spanky.
 
-- Date: Saturday, 14 June 1997
-- Venue: 158 William Street (Basement), Perth (flyer lists 33 Irwin Street, Perth)
+- Date: Saturday, 14 June 1997  
+- Venue: 158 William Street (Basement), Perth (flyer lists 33 Irwin Street, Perth)  
 - Time: 9:00 PM – late
 
 ## Lineup

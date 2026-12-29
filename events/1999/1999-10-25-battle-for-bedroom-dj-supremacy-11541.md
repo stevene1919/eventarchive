@@ -16,7 +16,7 @@ data_verified: false
 # Battle For Bedroom DJ Supremacy
 
 - **Date:** Monday October 25th 1999
-- **Venue:** Hyde Park Hotel (Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Hyde Park Hotel (331 Bulwer Street, North Perth, WA 6006)
 - **Promoters:** EcKo, Off The Hook
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -26,9 +26,9 @@ data_verified: false
 
 Club Night at Hyde Park Hotel.
 
-- Date: Monday, 25 October 1999
-- Venue: Hyde Park Hotel, Fitzgerald Street, North Perth, WA 6006
-- Presented by: EcKo, Off The Hook
+- Date: Monday, 25 October 1999  
+- Venue: Hyde Park Hotel, Fitzgerald Street, North Perth, WA 6006  
+- Presented by: EcKo, Off The Hook  
 - Age: 18+
 
 <details>

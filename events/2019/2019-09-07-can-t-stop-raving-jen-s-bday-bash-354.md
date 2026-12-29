@@ -3,6 +3,7 @@ id: 354
 name: "Can't Stop Raving (Jen's Bday Bash)"
 year: 2019
 date: "2019-09-07"
+event_type: "Club Night"
 venues:
   - "Rosemount Hotel"
 age_restriction: "18+"
@@ -15,6 +16,7 @@ data_verified: true
 
 - **Date:** Saturday September 7th 2019 • 19:00 — 01:00 (+1)
 - **Venue:** Rosemount Hotel (459 Fitzgerald Street, North Perth, WA 6006)
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Facebook](https://www.facebook.com/events/444974053025961?locale=es_LA) · [Source](https://www.facebook.com/events/444974053025961?locale=es_LA)
 
@@ -22,14 +24,14 @@ data_verified: true
 
 Can't Stop Raving (Jen's Bday Bash)
 
-Come and take a trip with me
-To a land where love is free
-Follow me into the light
-Everything's gonna be alright!
-Join us for a night of celebration of all things rave, hardcore and PLUR (and of course, Jen's birthday and 20th year of raving).
-By popular demand, we've secured sets from none other than legends of the Perth Rave Scene DJ ROUSA and DJ MENIS!
-Rave On regulars Kev, Dair, Oki Doki and Next Jen will be hitting the decks alongside Darkside, Steve C, Flipside and Some_1else.
-Dress: your best rave gear! Phat pants, whistles, horns, white gloves and kandi are highly encouraged!
+Come and take a trip with me  
+To a land where love is free  
+Follow me into the light  
+Everything's gonna be alright!  
+Join us for a night of celebration of all things rave, hardcore and PLUR (and of course, Jen's birthday and 20th year of raving).  
+By popular demand, we've secured sets from none other than legends of the Perth Rave Scene DJ ROUSA and DJ MENIS!  
+Rave On regulars Kev, Dair, Oki Doki and Next Jen will be hitting the decks alongside Darkside, Steve C, Flipside and Some_1else.  
+Dress: your best rave gear! Phat pants, whistles, horns, white gloves and kandi are highly encouraged!  
 $5 entry on the door all night
 
 ## Lineup

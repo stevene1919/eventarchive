@@ -3,6 +3,7 @@ id: 286
 name: "WORLD OF RAVE AUSTRALIAN TOUR"
 year: 2014
 date: "2014-01-25"
+event_type: "Tour"
 venues:
   - "Gilkisons Dance Studio"
 age_restriction: "18+"
@@ -15,13 +16,14 @@ data_verified: true
 
 - **Date:** Saturday January 25th 2014 • 20:00 — 05:00 (+1)
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
+- **Type:** Tour
 - **Age Restriction:** 18+
 - **Links:** [Facebook](https://www.facebook.com/events/306206249522373/) · [Source](https://www.facebook.com/events/306206249522373/)
 
 ## Event Details
 
-WORLD OF RAVE AUSTRALIAN TOUR
-9hrs of Oldskool, Nu Skool, Hardcore Rave Breaks, House, Tear-Out Breaks, Jungle ,Techhouse, Piano Breaks, Nu Rave..
+WORLD OF RAVE AUSTRALIAN TOUR  
+9hrs of Oldskool, Nu Skool, Hardcore Rave Breaks, House, Tear-Out Breaks, Jungle ,Techhouse, Piano Breaks, Nu Rave..  
 Kicks off @ Bar 138 On Barrack Free Entry..
 
 Door sales only tonight!

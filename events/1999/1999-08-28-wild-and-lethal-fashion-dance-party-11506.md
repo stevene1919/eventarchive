@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night at Jack Sue Gallery featuring Echoic, Greg Packer, Sire, Roc Riley, Troy, Mr. Whippy, and 11 more artists.
 
-- Date: Saturday, 28 August 1999
-- Venue: Jack Sue Gallery, 486 Murray Street, Perth, WA 6000
+- Date: Saturday, 28 August 1999  
+- Venue: Jack Sue Gallery, 486 Murray Street, Perth, WA 6000  
 - Age: 18+
 
 ## Lineup

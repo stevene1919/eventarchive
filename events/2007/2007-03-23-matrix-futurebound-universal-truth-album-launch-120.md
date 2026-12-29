@@ -3,8 +3,10 @@ id: 120
 name: "Matrix & Futurebound: Universal Truth Album Launch"
 year: 2007
 date: "2007-03-23"
+event_type: "Launch"
 venues:
   - "Bar Open"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -12,6 +14,9 @@ data_verified: false
 
 - **Date:** Friday March 23rd 2007 • 22:00 — 05:00 (+1)
 - **Venue:** Bar Open (234 William Street, Northbridge WA 6003)
+- **Type:** Launch
+- **Age Restriction:** 18+
+- **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11818/Matrix_and_Futurebound.html)
 
 ## Event Details
 

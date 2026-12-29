@@ -21,7 +21,7 @@ data_verified: true
 
 Hardcore rave featuring UltraSonic (Scotland, Live) and MC/DJ Ribbs (UK) alongside Daz Willott, Kriece, Zig Zag, Hutcho vs Kevin (B2B), Merrick, Brian Gee, and Mr. T.
 
-- Date: Saturday, 10 May 1997
+- Date: Saturday, 10 May 1997  
 - Age: All Ages
 
 ## Lineup

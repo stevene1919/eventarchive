@@ -24,8 +24,8 @@ data_verified: true
 
 Doof in Perth featuring Damian Jay, Paul J, Rob Fender, Havoc, Freestyle, Kevin, and 7 more artists.
 
-- Date: Friday, 25 December 1998
-- Presented by: Virtual Energy Productions
+- Date: Friday, 25 December 1998  
+- Presented by: Virtual Energy Productions  
 - Age: All Ages
 
 ## Lineup

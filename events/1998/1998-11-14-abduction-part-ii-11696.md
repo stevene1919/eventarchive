@@ -8,6 +8,7 @@ venues:
   - "Gravity Nightclub"
 promoters:
   - "RaggaBone"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -16,17 +17,18 @@ data_verified: true
 ![Abduction Part II](../../assets/events/11696.jpg)
 
 - **Date:** Saturday November 14th 1998 • 22:00 — 06:00 (+1)
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** RaggaBone
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Club Night at Gravity Nightclub featuring Sniper, Subsonic, Freestyle, Menis, Corruption, Greg Packer, Scrappa, and Splink-E.
 
-- Date: Saturday, 14 November 1998
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
+- Date: Saturday, 14 November 1998  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
 - Presented by: RaggaBone
 
 ## Lineup

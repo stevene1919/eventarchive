@@ -27,11 +27,11 @@ data_verified: true
 
 Old school anthems and underground classics at The Charles Hotel presented by Universal Vision, featuring Daz Willott, Zig Zag, Brian Gee, Greg Packer, and Hutcho.
 
-- Date: Friday, 25 April 1997
-- Venue: Planet Nightclub, 329 Charles Street, North Perth
-- Presented by: Universal Vision
-- Age: 18+
-- Time: 10:00 PM – late
+- Date: Friday, 25 April 1997  
+- Venue: Planet Nightclub, 329 Charles Street, North Perth  
+- Presented by: Universal Vision  
+- Age: 18+  
+- Time: 10:00 PM – late  
 - Entry: $6 on the door
 
 ## Lineup

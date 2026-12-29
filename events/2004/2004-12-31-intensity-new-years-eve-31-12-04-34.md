@@ -3,11 +3,12 @@ id: 34
 name: "Intensity New Years Eve 31/12/04"
 year: 2004
 date: "2004-12-31"
+event_type: "All Ages (AA)"
 venues:
   - "Swan Barracks"
 promoters:
   - "XS Productions"
-age_restriction: "AA"
+age_restriction: "All Ages"
 data_verified: true
 ---
 
@@ -18,21 +19,22 @@ data_verified: true
 - **Date:** Friday December 31st 2004 • 21:00 — 06:30 (+1)
 - **Venue:** Swan Barracks (2-8 Francis Street, Northbridge, WA 6000)
 - **Promoters:** XS Productions
-- **Age Restriction:** AA
+- **Type:** All Ages (AA)
+- **Age Restriction:** All Ages
 - **Links:** [Source 1](https://perthmusic.com/dance?year=2004) · [Source 2](https://hutchosravepage.com/review2004.htm) · [Source 3](https://web.archive.org/web/20040313072711/http://www.influencez.net:80/eventsearch.php?makesearch=1&searchFor=Intensity&onlyid=100) · [Source 4](https://web.archive.org/web/20050511153437/http://www.influencez.net/past_events.php?year=04) · [Source 5](https://web.archive.org/web/20050718091641/http://www.teknoscape.com.au/forums/archive/index.php/t-17450.html)
 
 ## Event Details
 
-XS Productions, Dan Lucas & Ruffknite Crews reunite for this, the fifth instalment of this now legendary New Years party. After two years off from the scene Dan Lucas (old MFI) the man behind some of Perth’s best events, joins forces with XS Productions the current force behind the All Age scene. This original combination is responsible for shaping the legend that is to make things even bigger they're assisted by Ruffknite’s fast rising star of promotion, to form a tantalizing combination of production might!
+XS Productions, Dan Lucas & Ruffknite Crews reunite for this, the fifth instalment of this now legendary New Years party. After two years off from the scene Dan Lucas (old MFI) the man behind some of Perth’s best events, joins forces with XS Productions the current force behind the All Age scene. This original combination is responsible for shaping the legend that is to make things even bigger they're assisted by Ruffknite’s fast rising star of promotion, to form a tantalizing combination of production might!  
 "The scene has been set yet again to take you into a new year in the best possible way. It is a night where all differences are put aside and we all get together to celebrate yet another year. Who can forget the amazing countdowns to midnight, totally taking the roof off! Whatever your musical taste we have something for you, so come and join us for yet another trip to Intensity".
 
-Banga Matt’s (aka Matt Thomas) - DJing career kicked of in 1994 in Corsica, where he initially played Tribal House and Techno, his style in music continued to change and mature, moving more + more towards to his own individual, hard dark, techy style, which he is now well respected for. As his reputation spread he was booked for various raves in the South of France. At this point he decided a new challenge was in order and moved to London, from here he got into production, making tracks on 'Do Not Bend', 'DP Recordings', 'Aztec', 'Project Five', 'Rehab Audio', 'F-Sonic', 'No Entry', 'Wasa B (Canada)', 'ECN recordings' (USA) & his own labels 'Arktik Records' & 'Sketcha Trax'. Through these tunes his reputation has grown even more allowing him to play clubs throughout the UK and the world. Now it is Australia’s turn! Let your mind go and your body will follow!
+Banga Matt’s (aka Matt Thomas) - DJing career kicked of in 1994 in Corsica, where he initially played Tribal House and Techno, his style in music continued to change and mature, moving more + more towards to his own individual, hard dark, techy style, which he is now well respected for. As his reputation spread he was booked for various raves in the South of France. At this point he decided a new challenge was in order and moved to London, from here he got into production, making tracks on 'Do Not Bend', 'DP Recordings', 'Aztec', 'Project Five', 'Rehab Audio', 'F-Sonic', 'No Entry', 'Wasa B (Canada)', 'ECN recordings' (USA) & his own labels 'Arktik Records' & 'Sketcha Trax'. Through these tunes his reputation has grown even more allowing him to play clubs throughout the UK and the world. Now it is Australia’s turn! Let your mind go and your body will follow!  
 DJ ANX (Canada) - Hailing from Calgary, in Canada, ANX has been playing Techno for around 5yrs. In his words ‘I love Techno’. He covers all forms of Techno from his favoured hard techno, but mixed up with other various styles of techno such as Tribal, Funky, Acid, German, London, Weird wonky stuff and the list goes on. Influenced by DJ’s & producers like Dave the Drummer, Chris Liberator, Cristian Varela, Speedy J, Patrick Skoog, Patrick DSP, Chris Leibing, Mark EG, Ant, Pounding Grooves, Marco Bailey, Rob Tryptomene. His sound is most definitely raw. He is a pure turntable wizard, able to mix up on 3 decks, he loves to throw in tricks such as beat juggling, fader cuts and many other surprises. Combine all that with a lot of yelling, screaming, jumping around and acting like a damn fool! You get the idea of what to expect! Pure unadulterated mayhem!
 
-Massive line-up of local & International DJ’s & MC’s, Ballistic warhead sound & lights from Lux Entertainment Technology, Heaps of Golden Scans, Lasers, Effects, UV Cannons, strobes across the venue, Bouncy Castle & Free arcade games, Refreshment & Merchandise stand, Free CD’s of Rousa & Kev given away on the night - Alcohol & drug free event, licensed security & first aid.
+Massive line-up of local & International DJ’s & MC’s, Ballistic warhead sound & lights from Lux Entertainment Technology, Heaps of Golden Scans, Lasers, Effects, UV Cannons, strobes across the venue, Bouncy Castle & Free arcade games, Refreshment & Merchandise stand, Free CD’s of Rousa & Kev given away on the night - Alcohol & drug free event, licensed security & first aid.  
 Check the XS Productions website for more info here.
 
-Venue : Swan Barracks, 2-8 Francis St, Northbridge, 9pm-Late. An all ages event with a 15+ recommendation.
+Venue : Swan Barracks, 2-8 Francis St, Northbridge, 9pm-Late. An all ages event with a 15+ recommendation.  
 Tickets : $50+bf from Narcissist Clothing, Mills Records, Planet Video, DJ Factory, Harmony Music, Hipnosis Clothing - more on the door.
 
 ## Lineup

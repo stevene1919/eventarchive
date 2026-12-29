@@ -3,6 +3,7 @@ id: 48
 name: "Teebee & Black Sun Empire"
 year: 2005
 date: "2005-07-02"
+event_type: "Club Night"
 venues:
   - "Heat Nightclub"
 promoters:
@@ -17,34 +18,35 @@ data_verified: true
 - **Date:** Saturday July 2nd 2005 • 22:00 — 06:00 (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Base 101, Trafik
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060914140805/http://www.teknoscape.com.au/eventguide/11267/Black_Sun_Empire__and__Teebee_-_2_Jul.html) · [Source 2](https://web.archive.org/web/20050722022932/http://www.teknoscape.com.au/forums/archive/index.php/t-19107.html)
 
 ## Event Details
 
-Trafik, Base101 & Kinematic presents... 
-Teebee & Black Sun Empire 
-Saturday July 2, 2005 
-Heat Nightclub 
+Trafik, Base101 & Kinematic presents...  
+Teebee & Black Sun Empire  
+Saturday July 2, 2005  
+Heat Nightclub
 
 TEEBEE | BLACK SUN EMPIRE | BaD RoBoT | DJ MYSTIQUE vs. RINTEL | STATIC | FRANTIK vs. MK1
 
-Trafik, Base101 & Kinematic presents...
-Black Sun Empire & Teebee
-Saturday July 2, 2005
+Trafik, Base101 & Kinematic presents...  
+Black Sun Empire & Teebee  
+Saturday July 2, 2005  
 Heat Nightclub
 
 Black Sun Empire will be promoting their second full-length LP, CRUEL & UNUSUAL which drops in September 2005.
 
-BLACK SUN EMPIRE
+BLACK SUN EMPIRE  
 After the success of their Spine EP, BSE have been busy creating their second album.
 
 Cruel & Unusual is in it’s final stages and is due to be released September 2005 (promos to be expected 1-2 months earlier), with both a vinyl and a double CD / LP being offered. The double CD will feature both mixed and non-mixed formats of the album. There will be 3 collaborations on the album, from Corrupt Souls, SKC, and Noisia, in addition to 5 BSE solo tunes.
 
-The album sampler will be an EP due out in June featuring 4 remixes from BSE’s first album. The tracklisting is as follows :
-A: BSE - driving insane ( tech itch remix)
-B: BSE - don't you - (evol intent remix)
-C: BSE - stasis - (calyx&kontrol remix)
+The album sampler will be an EP due out in June featuring 4 remixes from BSE’s first album. The tracklisting is as follows :  
+A: BSE - driving insane ( tech itch remix)  
+B: BSE - don't you - (evol intent remix)  
+C: BSE - stasis - (calyx&kontrol remix)  
 D: BSE - boris the blade (optiv remix)
 
 After the brilliant success of BSE’s last album tour, spreading worldwide to the USA, Australia, and to over 15 countries in Europe, the Cruel & Unusual Tour is bound to be just as successful.
@@ -55,10 +57,10 @@ Torgeir Byrknes aka Teebee made his most palpable mark on the world of drum'n'ba
 
 MORE DETAILS & FLYER SOON!!
 
-More info & Audio:
-http://www.blacksunempire.com/
-http://www.certificate18.com
-http://www.kinematicrecordings.com/
+More info & Audio:  
+http://www.blacksunempire.com/  
+http://www.certificate18.com  
+http://www.kinematicrecordings.com/  
 http://www.trafikperth.com/
 
 ## Lineup

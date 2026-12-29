@@ -22,9 +22,9 @@ data_verified: false
 
 Club Night at Scallywags Bar featuring Greg Packer, Kaiser, Hutcho, and Skelly.
 
-- Date: Sunday, 3 October 1999
-- Time: 6pm – 10:30pm
-- Venue: Scallywags Bar, Unit 13, 115 Grand Boulevard, Joondalup, WA 6027
+- Date: Sunday, 3 October 1999  
+- Time: 6pm – 10:30pm  
+- Venue: Scallywags Bar, Unit 13, 115 Grand Boulevard, Joondalup, WA 6027  
 - Age: 18+
 
 ## Lineup

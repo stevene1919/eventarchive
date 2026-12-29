@@ -3,6 +3,7 @@ id: 1504
 name: "Omega: Abstraction"
 year: 2005
 date: "2005-12-02"
+event_type: "Club Show"
 venues:
   - "Heat Nightclub"
 promoters:
@@ -18,6 +19,7 @@ data_verified: true
 - **Date:** Friday December 2nd 2005 • 21:00 — 06:00 (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Omega
+- **Type:** Club Show
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20060914142757/http://www.teknoscape.com.au/eventguide/11345/Omega-_Abstraction.html)
 

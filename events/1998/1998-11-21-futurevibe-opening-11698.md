@@ -27,9 +27,9 @@ data_verified: true
 
 Club Night at Detour Nightclub featuring Hutcho, Kevin, Freestyle, Greg Packer, Dutchy, Rob Fender, and Havoc.
 
-- Date: Saturday, 21 November 1998
-- Venue: Detour Nightclub, 105 Francis Street, Northbridge, WA 6003
-- Presented by: TeKnoLoGy CoRpS
+- Date: Saturday, 21 November 1998  
+- Venue: Detour Nightclub, 105 Francis Street, Northbridge, WA 6003  
+- Presented by: TeKnoLoGy CoRpS  
 - Age: 18+
 
 ## Lineup

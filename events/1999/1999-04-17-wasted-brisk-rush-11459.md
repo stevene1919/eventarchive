@@ -28,9 +28,9 @@ data_verified: false
 
 Club Night at The Globe Nightclub featuring Kevin, Leroy, Hutcho, Matt Dec, Aim-E, Splink-E, Rob Fender, and Freestyle.
 
-- Date: Saturday, 17 April 1999
-- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000
-- Presented by: Choice Promotions, Vibealite
+- Date: Saturday, 17 April 1999  
+- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000  
+- Presented by: Choice Promotions, Vibealite  
 - Age: Licensed All Ages
 
 ## Lineup

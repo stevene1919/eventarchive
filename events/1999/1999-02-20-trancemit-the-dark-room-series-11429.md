@@ -22,8 +22,8 @@ data_verified: false
 
 Club Night at PICA featuring residents Puff and Mr. Whippy.
 
-- Date: Saturday, 20 February 1999
-- Venue: PICA, 51 James Street, Northbridge, WA 6003
+- Date: Saturday, 20 February 1999  
+- Venue: PICA, 51 James Street, Northbridge, WA 6003  
 - Age: 18+
 
 ## Lineup

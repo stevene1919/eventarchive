@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night at Greenwich Bar featuring Randall, MC Fats, Krank, Andrew Vranjes, Echoic, and Sardi.
 
-- Date: Thursday, 30 September 1999
-- Venue: Greenwich Bar, 825 Hay Street, Perth, WA 6000
+- Date: Thursday, 30 September 1999  
+- Venue: Greenwich Bar, 825 Hay Street, Perth, WA 6000  
 - Age: 18+
 
 ## Lineup

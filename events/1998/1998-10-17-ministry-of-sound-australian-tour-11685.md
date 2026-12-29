@@ -22,7 +22,7 @@ data_verified: true
 
 Tour in Perth featuring Paul Jackson, Phil Asher, Carl Craig, Jayse Knipe, Nick Law, Puff, and 6 more artists.
 
-- Date: Saturday, 17 October 1998
+- Date: Saturday, 17 October 1998  
 - Presented by: Ministry of Sound
 
 ## Lineup

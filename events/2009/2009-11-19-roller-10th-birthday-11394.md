@@ -3,11 +3,12 @@ id: 11394
 name: "Roller 10th Birthday"
 year: 2009
 date: "2009-11-19"
-event_type: "club_night"
+event_type: "Club Night"
 venues:
   - "Rosemount Hotel"
 promoters:
   - "Roller"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -16,7 +17,8 @@ data_verified: true
 - **Date:** Thursday November 19th 2009 • 19:00 — 01:00 (+1)
 - **Venue:** Rosemount Hotel (459 Fitzgerald Street, North Perth, WA 6006)
 - **Promoters:** Roller
-- **Type:** club_night
+- **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20110407171158/http://www.teknoscape.com.au/forums/showthread.php?46071-roller-10th-Anniversary-Thursday-19th-November-Rosemount-Hotel)
 
 ## Event Details

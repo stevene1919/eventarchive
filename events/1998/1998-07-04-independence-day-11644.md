@@ -9,6 +9,7 @@ venues:
 promoters:
   - "MDS"
   - "Vicious Vinyl"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -17,17 +18,18 @@ data_verified: true
 ![Independence Day](../../assets/events/11644.jpg)
 
 - **Date:** Saturday July 4th 1998
-- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth)
+- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
 - **Promoters:** MDS, Vicious Vinyl
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Club Night at Players Nightclub featuring Sgt Slick, Wrighteous, Dan The Man, and Malone.
 
-- Date: Saturday, 4 July 1998
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth
+- Date: Saturday, 4 July 1998  
+- Venue: Players Nightclub, 207 Adelaide Terrace, Perth  
 - Presented by: MDS, Vicious Vinyl
 
 ## Lineup

@@ -15,7 +15,7 @@ data_verified: false
 ![Step Back In Time](../../assets/events/11437.jpg)
 
 - **Date:** Saturday March 13th 1999 • 22:00 — 06:00 (+1)
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source](https://hutchosravepage.com/review99.htm)
@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night at Gravity Nightclub featuring Size, Big Mac, Menis, Corruption, Greg Packer, Kevin, and Leroy.
 
-- Date: Saturday, 13 March 1999
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
+- Date: Saturday, 13 March 1999  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
 - Age: 18+
 
 ## Lineup

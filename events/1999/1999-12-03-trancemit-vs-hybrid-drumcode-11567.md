@@ -15,7 +15,7 @@ data_verified: false
 # Trancemit vs. Hybrid/Drumcode
 
 - **Date:** Friday December 3rd 1999
-- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth)
+- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
 - **Promoters:** Nexus
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -25,9 +25,9 @@ data_verified: false
 
 Club Night at Players Nightclub featuring Cari Lekebusch, Puff, and Mr. Whippy.
 
-- Date: Friday, 3 December 1999
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth
-- Presented by: Nexus
+- Date: Friday, 3 December 1999  
+- Venue: Players Nightclub, 207 Adelaide Terrace, Perth  
+- Presented by: Nexus  
 - Age: 18+
 
 ## Lineup

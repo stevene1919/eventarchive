@@ -26,32 +26,32 @@ data_verified: true
 
 ## Event Details
 
-Global Festival
+Global Festival  
 Sunday 7th December 2003
 
 Presented by Agent Mad in conjunction with Delirium. 12 midday to 12 midnight. After undergoing a bit of a name change the yearly Science Fiction Festival now becomes the Global Festival.
 
-Carl Cox Global Arena:
-Carl Cox [3 hour set]
-Ben Sims
-Goldtrix
-Sean Quinn
+Carl Cox Global Arena:  
+Carl Cox [3 hour set]  
+Ben Sims  
+Goldtrix  
+Sean Quinn  
 plus James A‚ Puff‚ Adam Kelly vs Clint Wiltshire‚ Chad D vs Kriece‚ Warren 10 vs Adam Kytka.
 
-ITM presents the 33and 1/3 Arena:
-Cypress Hill Live
-Maseo [DeLaSoul]
-Downsyde Live
+ITM presents the 33and 1/3 Arena:  
+Cypress Hill Live  
+Maseo [DeLaSoul]  
+Downsyde Live  
 plus Karisma vs Pawel‚ Wato vs Buex‚ Micah vs Koosh‚ SMan vs Don Migi‚ Cee vs Tamar.
 
-XPress Mag and Zebrahype presents the Loaded Dice Arena:
-Freq Nasty
-Mickey Finn
-Matrix
-plus Dazz K‚ Greg Packer‚ Diamond D‚ Sardi‚ Concept
+XPress Mag and Zebrahype presents the Loaded Dice Arena:  
+Freq Nasty  
+Mickey Finn  
+Matrix  
+plus Dazz K‚ Greg Packer‚ Diamond D‚ Sardi‚ Concept  
 MC’s X-Cessiv‚ Jay Rippa‚
 
-Tickets: Earlybird $70+BF thereafter $80+BF.
+Tickets: Earlybird $70+BF thereafter $80+BF.  
 Venue: Belmont Racecourse.
 
 ## Lineup

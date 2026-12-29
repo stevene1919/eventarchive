@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night at Greenwich Bar featuring The Runaways, Cut La Roc, Dan The Man, and Bilsby.
 
-- Date: Thursday, 9 September 1999
-- Venue: Greenwich Bar, 825 Hay Street, Perth, WA 6000
+- Date: Thursday, 9 September 1999  
+- Venue: Greenwich Bar, 825 Hay Street, Perth, WA 6000  
 - Age: 18+
 
 ## Lineup

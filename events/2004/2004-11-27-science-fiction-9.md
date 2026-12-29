@@ -3,6 +3,7 @@ id: 9
 name: "Science Fiction"
 year: 2004
 date: "2004-11-27"
+event_type: "Festival"
 venues:
   - "Belmont Park Racecourse"
 promoters:
@@ -19,45 +20,46 @@ data_verified: true
 - **Date:** Saturday November 27th 2004 • 21:00 — 07:00 (+1)
 - **Venue:** Belmont Park Racecourse (Saintly Entrance, Burswood WA 6100)
 - **Promoters:** Delirium, Loaded Dice
+- **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060913092203/http://www.teknoscape.com.au/eventguide/10168/Science_Fiction.html) · [Source 2](https://perthmusic.com/dance?year=2004) · [Source 3](https://web.archive.org/web/20050716220751/http://www.teknoscape.com.au/forums/archive/index.php/t-15985.html)
 
 ## Event Details
 
-Science Fiction
-Saturday November 27 : 8pm - 7am
+Science Fiction  
+Saturday November 27 : 8pm - 7am  
 Belmont Racecourse
 
-ELEKTRICK ARENA :
-FERRY CORSTEN
-SOLARSTONE
-RONALD VAN GELDEREN
-Mark James
+ELEKTRICK ARENA :  
+FERRY CORSTEN  
+SOLARSTONE  
+RONALD VAN GELDEREN  
+Mark James  
 Richie Rich
 
-LOADED DICE DnB ARENA :
-ADAM F AND FRESH
+LOADED DICE DnB ARENA :  
+ADAM F AND FRESH  
 MOKOTO AND MC DEEIZM
 
-CHILLI FUNK ARENA :
-ADAM FREELAND
-TAYO
+CHILLI FUNK ARENA :  
+ADAM FREELAND  
+TAYO  
 B.L.I.M.
 
-PLASTIK ARENA :
-JEFF MILLS
-FELIX DA HOUSECAT
-MARK FARINA
+PLASTIK ARENA :  
+JEFF MILLS  
+FELIX DA HOUSECAT  
+MARK FARINA  
 THE YOUNGSTERS LIVE
 
-Tickets :
-Limited earlybird tickets on sale NOW for the discount price of $69 + BF until sold out. Thereafter tickets $85 + BF.
-Strictly limited Student-Priced tickets from Murdoch Uni Guild and Curtin Uni Sports Store.
-Double Pax including a ticket to Ministry of Sound Annual $100 + bf from Planet Video; Mills Records; Live City Store; DJ Factory.
-Double Pax including a ticket also to Sunshine People! $120 + bf from Planet Video; Mills Records; Live City Store; DJ Factory.
+Tickets :  
+Limited earlybird tickets on sale NOW for the discount price of $69 + BF until sold out. Thereafter tickets $85 + BF.  
+Strictly limited Student-Priced tickets from Murdoch Uni Guild and Curtin Uni Sports Store.  
+Double Pax including a ticket to Ministry of Sound Annual $100 + bf from Planet Video; Mills Records; Live City Store; DJ Factory.  
+Double Pax including a ticket also to Sunshine People! $120 + bf from Planet Video; Mills Records; Live City Store; DJ Factory.  
 THIS IS AN OVER 18's EVENT ONLY. ROAR.
 
-Ticket Outlets :
+Ticket Outlets :  
 Planet Video; Ticketmaster/Seven; Live Stores; Mills Records; DJ Factory; Atlas Clothing; Rockeby Records; 78's
 
 ## Lineup

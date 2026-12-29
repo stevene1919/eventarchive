@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night at The Globe Nightclub featuring Danny Howells, Big Mac, Lilly, and Dirty Den.
 
-- Date: Saturday, 2 January 1999
-- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000
+- Date: Saturday, 2 January 1999  
+- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000  
 - Age: 18+
 
 ## Lineup

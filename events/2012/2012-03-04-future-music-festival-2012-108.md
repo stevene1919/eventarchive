@@ -3,6 +3,7 @@ id: 108
 name: "Future Music Festival 2012"
 year: 2012
 date: "2012-03-04"
+event_type: "Festival"
 venues:
   - "Arena Joondalup"
 promoters:
@@ -18,44 +19,45 @@ data_verified: true
 - **Date:** Sunday March 4th 2012 • 12:00 — 22:00
 - **Venue:** Arena Joondalup (Kennedya Drive, Joondalup, WA 6027)
 - **Promoters:** Future Entertainment
+- **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Official](https://web.archive.org/web/20260000000000*/www.futuremusicfestival.com.au) · [Facebook](https://www.facebook.com/events/807126536045943/) · [Source 1](https://web.archive.org/web/20120321181406/http://mellenevents.com/future-music-festival-2012-263/) · [Source 2](https://www.thatfestivalsite.com/festival/Future%20Music%20Festival?year=2012&location=Arena+Joondalup%2C+Perth+WA)
 
 ## Event Details
 
-Future Music Festival Perth 2012
-Venue
-Arena Joondalup
-Kennedya Drive, Joondalup WA 6027, Australia
-Date
+Future Music Festival Perth 2012  
+Venue  
+Arena Joondalup  
+Kennedya Drive, Joondalup WA 6027, Australia  
+Date  
 Sun, 4 Mar 2012
 
-Future Entertainment
-Lineup
-Swedish House Mafia 
-Fatboy Slim 
-Paul Van Dyk 
-Tinie Tempah 
-The Wombats 
-Chase & Status
-Skrillex 
-Jessie J 
-The Rapture 
-Sven Vath 
-Die Antwoord 
-Aphex Twin
-The Naked And Famous 
-Gareth Emery 
-Jamie Jones 
-James Murphy & Pat Mahony (LCD Soundsystem/ DFA) 
-Hercules & Love Affair 
-AZARI & III
-Frank Ocean 
-Alex Metric 
-Holy Ghost! 
-The Juan Maclean 
-Benoit & Sergio 
-Horse Meat Disco 
+Future Entertainment  
+Lineup  
+Swedish House Mafia  
+Fatboy Slim  
+Paul Van Dyk  
+Tinie Tempah  
+The Wombats  
+Chase & Status  
+Skrillex  
+Jessie J  
+The Rapture  
+Sven Vath  
+Die Antwoord  
+Aphex Twin  
+The Naked And Famous  
+Gareth Emery  
+Jamie Jones  
+James Murphy & Pat Mahony (LCD Soundsystem/ DFA)  
+Hercules & Love Affair  
+AZARI & III  
+Frank Ocean  
+Alex Metric  
+Holy Ghost!  
+The Juan Maclean  
+Benoit & Sergio  
+Horse Meat Disco  
 Stafford Brothers
 
 ## Lineup

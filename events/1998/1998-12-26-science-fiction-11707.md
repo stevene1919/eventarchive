@@ -27,9 +27,9 @@ data_verified: true
 
 Club Night at PICA featuring Derrick Carter, Jon Hardy, Dave Jackson, Dan The Man, Rudy, Martin L, Chad D, and Emmanuel.
 
-- Date: Saturday, 26 December 1998
-- Venue: PICA, 51 James Street, Northbridge, WA 6003
-- Presented by: Delirium
+- Date: Saturday, 26 December 1998  
+- Venue: PICA, 51 James Street, Northbridge, WA 6003  
+- Presented by: Delirium  
 - Age: 18+
 
 ## Lineup

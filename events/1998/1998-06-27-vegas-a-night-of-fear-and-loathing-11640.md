@@ -15,7 +15,7 @@ data_verified: true
 ![Vegas - A Night Of Fear and Loathing](../../assets/events/11640.jpg)
 
 - **Date:** Saturday June 27th 1998 • 21:30 — 06:00 (+1)
-- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth)
+- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
 - **Type:** Launch
 - **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
@@ -24,9 +24,9 @@ data_verified: true
 
 Launch at Players Nightclub featuring Joe 90, Echoic, Dan The Man, and Chase.
 
-- Date: Saturday, 27 June 1998
-- Time: 9:30pm – 6am
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth
+- Date: Saturday, 27 June 1998  
+- Time: 9:30pm – 6am  
+- Venue: Players Nightclub, 207 Adelaide Terrace, Perth  
 - Age: 18+
 
 ## Lineup

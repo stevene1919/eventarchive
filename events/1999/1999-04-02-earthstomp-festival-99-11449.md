@@ -27,9 +27,9 @@ data_verified: false
 
 Festival at Injidup Amphitheatre featuring Astro, Choice, Christian, Colby, Daz, Jogi, and 3 more artists.
 
-- Date: Sunday, 4 April 1999
-- Venue: Injidup Amphitheatre, Springs Road, Yallingup, WA 6282
-- Presented by: Tribe of Gaia
+- Date: Sunday, 4 April 1999  
+- Venue: Injidup Amphitheatre, Springs Road, Yallingup, WA 6282  
+- Presented by: Tribe of Gaia  
 - Age: 18+
 
 ## Lineup

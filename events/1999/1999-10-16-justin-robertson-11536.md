@@ -27,9 +27,9 @@ data_verified: false
 
 Club Night at Fuel Bar & Cafe featuring Justin Robertson, Phil Cooker, Dan Stinton, Dave Jackson, Rudy, Saxon, and Mallinder.
 
-- Date: Saturday, 16 October 1999
-- Venue: Fuel Bar & Cafe, 51 James Street, Northbridge, WA 6003
-- Presented by: Offworld
+- Date: Saturday, 16 October 1999  
+- Venue: Fuel Bar & Cafe, 51 James Street, Northbridge, WA 6003  
+- Presented by: Offworld  
 - Age: 18+
 
 ## Lineup

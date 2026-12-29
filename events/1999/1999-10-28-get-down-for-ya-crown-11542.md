@@ -26,9 +26,9 @@ data_verified: false
 
 Club Night at Greenwich Bar.
 
-- Date: Thursday, 28 October 1999
-- Venue: Greenwich Bar, 825 Hay Street, Perth, WA 6000
-- Presented by: EcKo, Off The Hook
+- Date: Thursday, 28 October 1999  
+- Venue: Greenwich Bar, 825 Hay Street, Perth, WA 6000  
+- Presented by: EcKo, Off The Hook  
 - Age: 18+
 
 <details>

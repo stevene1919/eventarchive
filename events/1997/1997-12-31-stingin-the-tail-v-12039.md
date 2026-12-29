@@ -28,11 +28,11 @@ data_verified: true
 
 New Year's Eve 97/98 hardcore and rave party presented by TeKnoLoGy CoRpS and Vermin Crew at Club 418, featuring DJ Dance (UK), Greg Packer, 303, Kriece, Hutcho, Kevin, Dutchy, Rob Fender, D'Sire, Havoc, Justin Campbell, and MCs Kev, Preacher, Interjecta, I-Rock, Viper, and Sense.
 
-- Date: Wednesday, 31 December 1997 (NYE 97/98)
-- Venue: Club 418, 418 Murray Street, Perth
-- Presented by: TeKnoLoGy CoRpS & Vermin Crew
-- Age: 18+
-- Time: 9:00 PM – 6:00 AM
+- Date: Wednesday, 31 December 1997 (NYE 97/98)  
+- Venue: Club 418, 418 Murray Street, Perth  
+- Presented by: TeKnoLoGy CoRpS & Vermin Crew  
+- Age: 18+  
+- Time: 9:00 PM – 6:00 AM  
 - Entry: $10 on the door
 
 ## Lineup

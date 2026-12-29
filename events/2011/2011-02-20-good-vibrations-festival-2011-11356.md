@@ -8,6 +8,7 @@ venues:
   - "Claremont Showgrounds"
 promoters:
   - "Jam Music"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -19,79 +20,74 @@ data_verified: true
 - **Venue:** Claremont Showgrounds (1 Graylands Road, Claremont, WA 6010)
 - **Promoters:** Jam Music
 - **Type:** Festival
+- **Age Restriction:** 18+
 - **Links:** [Source 1](http://web.archive.org/web/20110208044016/http://www.gvf.com.au/Perth/Schedule) · [Source 2](https://web.archive.org/web/20110220151606/http://www.teknoscape.com.au:80/eventguide/13589/Good_Vibrations_Festival_2011_.html)
 
 ## Event Details
 
-GOOD VIBRATIONS FESTIVAL ANNOUNCES THE LINE UP FOR 2011….
+GOOD VIBRATIONS FESTIVAL ANNOUNCES THE LINE UP FOR 2011….  
 You won’t get no sleep!
- 
 
 Perth, Claremont Showground – Sunday 20 February
- 
 
-Faithless
-Phoenix
-Sasha
-Nas & Damian Marley
-Cee Lo Green
-Kelis
-Ludacris
-Erykah Badu
-Friendly Fires
-Miike Snow
-Fake Blood
-Rusko
-Sidney Samson
-Janelle Monae
-Mike Posner
-Kill The Noise
-Fenech-Soler
-The Ting Tings
-Aarin F
-Agent 86
-Bag Raiders
-Ben Mac
-Black Poet
-Blud
-Boys Boys Boys!
-Charlie Bucket
-Death Disco DJs
-DJ Adroc
-DJ Junior
-Fat Freddy’s Drop
-Flex
-Jus Haus?
-Koolism
-Knowledge Bones
-Marty Mcfly
-Micah
-Mind Electric
-Nick Findlay
-Philly Blunt
-Samrai
-Shazam
-Spenda C
-The Panda Band
-The Transients
-Tim & Jean
+Faithless  
+Phoenix  
+Sasha  
+Nas & Damian Marley  
+Cee Lo Green  
+Kelis  
+Ludacris  
+Erykah Badu  
+Friendly Fires  
+Miike Snow  
+Fake Blood  
+Rusko  
+Sidney Samson  
+Janelle Monae  
+Mike Posner  
+Kill The Noise  
+Fenech-Soler  
+The Ting Tings  
+Aarin F  
+Agent 86  
+Bag Raiders  
+Ben Mac  
+Black Poet  
+Blud  
+Boys Boys Boys!  
+Charlie Bucket  
+Death Disco DJs  
+DJ Adroc  
+DJ Junior  
+Fat Freddy’s Drop  
+Flex  
+Jus Haus?  
+Koolism  
+Knowledge Bones  
+Marty Mcfly  
+Micah  
+Mind Electric  
+Nick Findlay  
+Philly Blunt  
+Samrai  
+Shazam  
+Spenda C  
+The Panda Band  
+The Transients  
+Tim & Jean  
 Yolanda Be Cool
 
- 
-
-Tickets on sale NATIONALLY 9am local time, Thursday 16 September.
-General Admin - $144 + BF
+Tickets on sale NATIONALLY 9am local time, Thursday 16 September.  
+General Admin - $144 + BF  
 VIP - $199 + BF
- 
 
-www.gvf.com.au (All shows)
-www.moshtix.com.au/ 1300 GET TIX
-1300 GET TIX and Moshtix outlets (All shows)
-www.ticketmaster.com.au/ 136100 and Ticketmaster outlets
+www.gvf.com.au (All shows)  
+www.moshtix.com.au/ 1300 GET TIX  
+1300 GET TIX and Moshtix outlets (All shows)  
+www.ticketmaster.com.au/ 136100 and Ticketmaster outlets  
 Live Clothing & 78 Records (WA)
- 
 
-For all updates please go to:
+For all updates please go to:  
 www.gvf.com.au
 
 ## Lineup

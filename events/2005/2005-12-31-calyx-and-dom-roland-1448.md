@@ -3,10 +3,12 @@ id: 1448
 name: "calyx and dom & roland"
 year: 2005
 date: "2005-12-31"
+event_type: "Club Night"
 venues:
   - "Heat Nightclub"
 promoters:
   - "Trafik"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -17,6 +19,8 @@ data_verified: false
 - **Date:** Saturday December 31st 2005 • 22:00 — 06:00 (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Trafik
+- **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060914145314/http://www.teknoscape.com.au/eventguide/11381/Calyx_and_Dom__and__Roland.html) · [Source 2](https://perthmusic.com/dance?year=2005) · [Source 3](https://hutchosravepage.com/review2005.htm)
 
 ## Event Details
@@ -35,8 +39,8 @@ Dom & Roland : His darkness is back to show Perth how we do this NewYearsEve! Pr
 
 Details ::
 
-Venue : HEAT NIGHTCLUB
-Date : New Years Eve 2005/2006
+Venue : HEAT NIGHTCLUB  
+Date : New Years Eve 2005/2006  
 Time : 10pm - 6am
 
 ## Lineup

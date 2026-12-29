@@ -17,7 +17,7 @@ data_verified: true
 !["Malibu Stacey" Tour](../../assets/events/12023.jpg)
 
 - **Date:** Friday November 21st 1997
-- **Venue:** Krush Nightclub (James Street, Northbridge, WA 6003)
+- **Venue:** Krush Nightclub (135A James Street, Northbridge, WA 6003)
 - **Promoters:** Spiral Promotions
 - **Type:** Tour
 - **Age Restriction:** 18+
@@ -27,9 +27,9 @@ data_verified: true
 
 UK-themed club night presented by Spiral Promotions at Krush Nightclub featuring DJ Lee Burridge (UK), Chad D, Mr. Whippy, Dave Jackson, Miggy, and Kriece.
 
-- Date: Friday, 21 November 1997
-- Venue: Krush Nightclub, James Street, Northbridge
-- Presented by: Spiral Promotions
+- Date: Friday, 21 November 1997  
+- Venue: Krush Nightclub, James Street, Northbridge  
+- Presented by: Spiral Promotions  
 - Age: 18+
 
 ## Lineup

@@ -24,8 +24,8 @@ data_verified: true
 
 Club Night at The Globe Nightclub featuring DJ Ramesh, Troy, Dave Jackson, and Rudy.
 
-- Date: Saturday, 4 July 1998
-- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000
+- Date: Saturday, 4 July 1998  
+- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000  
 - Age: 18+
 
 ## Lineup

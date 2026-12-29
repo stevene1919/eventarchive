@@ -3,6 +3,7 @@ id: 111
 name: "Future Music Festival 2010"
 year: 2010
 date: "2010-02-28"
+event_type: "Festival"
 venues:
   - "Ascot Racecourse"
 promoters:
@@ -19,27 +20,29 @@ data_verified: true
 - **Date:** Sunday February 28th 2010 • 12:00 — 22:00
 - **Venue:** Ascot Racecourse (Grandstand Road, Ascot, WA 6104)
 - **Promoters:** Future Entertainment, Mellen Events
+- **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20091221083507/http://www.mellenevents.com/event/future_music_festival_2010) · [Source 2](thatfestivalsite.com/festival/Future%20Music%20Festival?year=2010)
 
 ## Event Details
 
-ASCOT RACECOURSE
-Labour Day Long Weekend (Public Holiday Monday)
+ASCOT RACECOURSE  
+Labour Day Long Weekend (Public Holiday Monday)  
 SUNDAY 28 FEBRUARY 2010
 
-THE PRODIGY
-FRANZ FERDINAND
-EMPIRE OF THE SUN
-DAVID GUETTA
-BOOKA SHADE
-ERICK MORILLO
-SVEN VATH
-JOHN DIGWEED
-ABOVE & BEYOND
-DUBFIRE
-BOYS NOIZE
+THE PRODIGY  
+FRANZ FERDINAND  
+EMPIRE OF THE SUN  
+DAVID GUETTA  
+BOOKA SHADE  
+ERICK MORILLO  
+SVEN VATH  
+JOHN DIGWEED  
+ABOVE & BEYOND  
+DUBFIRE  
+BOYS NOIZE  
 DOES IT OFFEND YOU, YEAH?
+
 + many more still to be announced
 
 Winner of Best WA Festival in 2008 at the public voted inthemix50 awards, and runner up only to Mellen Events and Future Entertainment’s flagship festival Summadayze in 2009, Future Music Festival returns in 2010 to raise the bar once again...

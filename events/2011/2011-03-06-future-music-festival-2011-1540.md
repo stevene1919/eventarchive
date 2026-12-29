@@ -3,6 +3,7 @@ id: 1540
 name: "Future Music Festival 2011"
 year: 2011
 date: "2011-03-06"
+event_type: "Festival"
 venues:
   - "Arena Joondalup"
 promoters:
@@ -19,6 +20,7 @@ data_verified: true
 - **Date:** Sunday March 6th 2011 • 12:00 — 23:00
 - **Venue:** Arena Joondalup (Kennedya Drive, Joondalup, WA 6027)
 - **Promoters:** Future Entertainment, Mellen Events
+- **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20110304121735/http://www.mellenevents.com:80/event/future_music_festival_2011) · [Source 2](https://www.thatfestivalsite.com/festival/Future%20Music%20Festival?year=2011&location=Arena+Joondalup%2C+Perth+WA)
 
@@ -28,41 +30,41 @@ Everyone’s a winner with Future Music Festival 2011.
 
 With only a few days to go until the award-winning Future Music Festival rolls into Perth, we are proud to announce that we are well on track to attain the high-roller "Sold Out" status and we can now reveal full set times for a dazzling 6 stages at this years festival. Check below under the showtimes tab to plan your day...
 
-Future Music Festival 2011
-Arena Joondalup - Sunday March 6th
+Future Music Festival 2011  
+Arena Joondalup - Sunday March 6th  
 Labour Day Long Weekend
 
-The Chemical Brothers
-Pendulum
-Dizzee Rascal
-MGMT
-Mark Ronson & the Business Intl
-Ke$ha
-The Presets
-Leftfield
-Richie Hawtin pres Plastikman Live
-Steve Angello (Swedish House Mafia)
-Sven Vath
-Don Diablo
-Steve Aoki
-Sander Van Doorn
-Loco Dice
-Cosmic Gate
-The Subs
-Zane Lowe
-Sound Of Stereo
-James Holroyd
-Art Vs Science
-Zowie
-Binary Finary
-Tydi
-Tai
-Stafford Brothers
-Shazam
-Snapper Extraordinaire Cobra Snake
-Tame Impala
-Gypsy & The Cat
-Flight Facilities
+The Chemical Brothers  
+Pendulum  
+Dizzee Rascal  
+MGMT  
+Mark Ronson & the Business Intl  
+Ke$ha  
+The Presets  
+Leftfield  
+Richie Hawtin pres Plastikman Live  
+Steve Angello (Swedish House Mafia)  
+Sven Vath  
+Don Diablo  
+Steve Aoki  
+Sander Van Doorn  
+Loco Dice  
+Cosmic Gate  
+The Subs  
+Zane Lowe  
+Sound Of Stereo  
+James Holroyd  
+Art Vs Science  
+Zowie  
+Binary Finary  
+Tydi  
+Tai  
+Stafford Brothers  
+Shazam  
+Snapper Extraordinaire Cobra Snake  
+Tame Impala  
+Gypsy & The Cat  
+Flight Facilities  
 And more!
 
 Tickets on sale 9am Thursday October 28 through Ticketmaster & the usuals. See Event Info for our special "BOOK NOW PAY LATER"PAYMENT PLAN.

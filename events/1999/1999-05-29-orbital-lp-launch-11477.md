@@ -13,7 +13,7 @@ data_verified: false
 # Orbital LP Launch
 
 - **Date:** Saturday May 29th 1999
-- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth)
+- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
 - **Type:** Launch
 - **Age Restriction:** 18+
 - **Links:** [Source](https://hutchosravepage.com/review99.htm)
@@ -22,8 +22,8 @@ data_verified: false
 
 Launch at Players Nightclub featuring Druid, Momas, Dan Beck, Tom C, and Dave Jackson.
 
-- Date: Saturday, 29 May 1999
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth
+- Date: Saturday, 29 May 1999  
+- Venue: Players Nightclub, 207 Adelaide Terrace, Perth  
 - Age: 18+
 
 ## Lineup

@@ -22,8 +22,8 @@ data_verified: false
 
 Boat Party at Barrack Street Jetty (Swan River Cruise) featuring DJ Doctor Bill.
 
-- Date: Sunday, 24 January 1999
-- Venue: Barrack Street Jetty (Swan River Cruise), Barrack Street Jetty, Perth, WA 6000
+- Date: Sunday, 24 January 1999  
+- Venue: Barrack Street Jetty (Swan River Cruise), Barrack Street Jetty, Perth, WA 6000  
 - Age: 18+
 
 ## Lineup

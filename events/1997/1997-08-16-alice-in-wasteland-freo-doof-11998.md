@@ -20,7 +20,7 @@ data_verified: true
 
 Fremantle doof relocated at the last minute from Cockburn Road to Victoria Hall in central Fremantle.
 
-- Date: Saturday, 16 August 1997
+- Date: Saturday, 16 August 1997  
 - Venue: Victoria Hall, 179 High Street, Fremantle
 
 <details>

@@ -19,7 +19,7 @@ data_verified: true
 ![The MadHatters Ball](../../assets/events/11995.jpg)
 
 - **Date:** Saturday July 19th 1997
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge); DC's Nightclub (105 Francis Street, Northbridge, WA 6003)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003); DC's Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** Gravity, RaggaBone
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -29,9 +29,9 @@ data_verified: true
 
 Two-arena club event across DC's and Gravity Nightclub featuring Big Mac, Steve Mason, Dirty Den, G-Styles, Lilly, Cody, MC Plum, B-Jam, Corruption, Kevin, Rosko, Echoic, Leroy, and Q-Ball.
 
-- Date: Saturday, 19 July 1997
-- Venue: Gravity Nightclub & DC's Nightclub, 105 Francis Street, Northbridge
-- Arenas: DC's Arena, Gravity Arena
+- Date: Saturday, 19 July 1997  
+- Venue: Gravity Nightclub & DC's Nightclub, 105 Francis Street, Northbridge  
+- Arenas: DC's Arena, Gravity Arena  
 - Age: 18+
 
 ## Lineup

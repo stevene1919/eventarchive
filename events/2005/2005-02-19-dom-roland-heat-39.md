@@ -3,6 +3,7 @@ id: 39
 name: "Dom & Roland @ Heat"
 year: 2005
 date: "2005-02-19"
+event_type: "Club Night"
 venues:
   - "Heat Nightclub"
 promoters:
@@ -20,37 +21,38 @@ data_verified: true
 - **Date:** Saturday February 19th 2005 • 22:00 — 06:00 (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** F.O.R.C.E, Ruff Knite Productions, Trafik
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060914135604/http://www.teknoscape.com.au/eventguide/11170/Dom__and__Roland_-_19_Feb.html) · [Source 2](https://web.archive.org/web/20050511153806/http://www.influencez.net/past_events.php?year=05) · [Source 3](https://web.archive.org/web/20050716220443/http://www.teknoscape.com.au/forums/archive/index.php/t-17700.html)
 
 ## Event Details
 
-Ruff Knite Productions, FORCE and Trafik proudly present...
-DOM and ROLAND 
+Ruff Knite Productions, FORCE and Trafik proudly present...  
+DOM and ROLAND  
 Sat 19th February 2005 @ Heat
 
 Feat. DOM and ROLAND
 
 Locals deejays :
 
-Sardi v Muller (1+1/2 hour lead-up set)
-Frantik
-Rufkut
-Mk1
-Static & Rregula
+Sardi v Muller (1+1/2 hour lead-up set)  
+Frantik  
+Rufkut  
+Mk1  
+Static & Rregula  
 Versetyle
 
 Emcees:
 
-J Rippa
-Assassin
-Rufkut
+J Rippa  
+Assassin  
+Rufkut  
 Ash
 
-Venue: Heat Nightclub 187 Stirling at Northbridge
-Time: 10pm-6am
-Date: 19th Feb 2005
-Cost: $12 industry, $15 shops, More on the Door
+Venue: Heat Nightclub 187 Stirling at Northbridge  
+Time: 10pm-6am  
+Date: 19th Feb 2005  
+Cost: $12 industry, $15 shops, More on the Door  
 Tickets: MIlls Records, Planet Video, + more TBA
 
 ## Lineup

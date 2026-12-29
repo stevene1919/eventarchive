@@ -12,12 +12,13 @@ data_verified: true
 
 - **Type:** Warehouse Party
 - **Age Restriction:** All Ages
-- **Links:** [Source](https://perthmusic.com/dance?year=1996)
+- **Links:** [Source 1](https://perthmusic.com/dance?year=1996) · [Source 2](https://web.archive.org/web/20100702063026/http://www.teknoscape.com.au/eventguide/11115/Stingin_the_Tail_III_-_[Official].html)
 
 ## Event Details
 
 Stingin The Tail III — Saturday 6 July 1996
-- Age: All Ages
+
+- Age: All Ages  
 - Source: Teknoscape listing via perthmusic.com.
 
 <details>

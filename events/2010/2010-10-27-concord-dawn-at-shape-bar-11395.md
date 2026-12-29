@@ -3,9 +3,10 @@ id: 11395
 name: "Concord Dawn at Shape Bar"
 year: 2010
 date: "2010-10-27"
-event_type: "club_night"
+event_type: "Club Night"
 venues:
   - "Shape Bar"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -15,12 +16,13 @@ data_verified: false
 
 - **Date:** Wednesday October 27th 2010 • 20:00 — 06:00 (+1)
 - **Venue:** Shape Bar (237 Hay Street, East Perth WA 6004)
-- **Type:** club_night
+- **Type:** Club Night
+- **Age Restriction:** 18+
 
 ## Event Details
 
-CONCORD DAWN
-27 October 2010
+CONCORD DAWN  
+27 October 2010  
  // Knowledge Music Presents
 
 CONCORD DAWN ALBUM PARTY

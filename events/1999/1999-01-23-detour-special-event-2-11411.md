@@ -22,8 +22,8 @@ data_verified: false
 
 Club Night at Detour Nightclub featuring Slipmatt, Lilly, Big Mac, and Dirty Den.
 
-- Date: Saturday, 23 January 1999
-- Venue: Detour Nightclub, 105 Francis Street, Northbridge, WA 6003
+- Date: Saturday, 23 January 1999  
+- Venue: Detour Nightclub, 105 Francis Street, Northbridge, WA 6003  
 - Age: 18+
 
 ## Lineup

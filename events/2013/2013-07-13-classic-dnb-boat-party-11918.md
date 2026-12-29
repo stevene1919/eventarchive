@@ -3,6 +3,7 @@ id: 11918
 name: "CLASSIC DnB BOAT PARTY"
 year: 2013
 date: "2013-07-13"
+event_type: "Boat Party"
 venues:
   - "Barrack Street Jetty - Pier 1"
 promoters:
@@ -11,6 +12,7 @@ promoters:
   - "Pure OldSkool"
   - "ReSpeCt"
   - "TeKnoLoGy CoRpS"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -19,6 +21,8 @@ data_verified: false
 - **Date:** Saturday July 13th 2013 • 22:00 — 06:00 (+1)
 - **Venue:** Barrack Street Jetty - Pier 1 (Barrack Square, Perth, WA 6000)
 - **Promoters:** AHS, F.O.R.C.E, Pure OldSkool, ReSpeCt, TeKnoLoGy CoRpS
+- **Type:** Boat Party
+- **Age Restriction:** 18+
 - **Links:** [Source](https://hutchosravepage.com/review2013.htm)
 
 ## Event Details

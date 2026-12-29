@@ -30,9 +30,9 @@ data_verified: true
 
 Festival in Perth featuring Speedy J, B.B.E., Mr. Whippy, Puff, Troy, NU23, and 21 more artists.
 
-- Date: Friday, 13 February 1998
-- Presented by: Cyan, Delirium, Fat Fluid, Nexus, Spiral Promotions, TeKnoLoGy CoRpS, Vermin Crew
-- Arenas: Techno Tent "Mercury", Big Beats Tent "Neptune", House Tent "Venus", Hardcore Tent "Eros", Chillout Tent
+- Date: Friday, 13 February 1998  
+- Presented by: Cyan, Delirium, Fat Fluid, Nexus, Spiral Promotions, TeKnoLoGy CoRpS, Vermin Crew  
+- Arenas: Techno Tent "Mercury", Big Beats Tent "Neptune", House Tent "Venus", Hardcore Tent "Eros", Chillout Tent  
 - Age: All Ages
 
 ## Lineup

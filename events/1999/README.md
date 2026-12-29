@@ -14,7 +14,7 @@ Total events: **191**
 | Sat 23 Jan 1999 | [Detour Special Event 2](./1999-01-23-detour-special-event-2-11411.md) | Detour Nightclub | Club Night |
 | Sat 23 Jan 1999 | [Kenny Ken](./1999-01-23-kenny-ken-11410.md) | Gravity Nightclub | Club Night |
 | Sat 23 Jan 1999 | [Twisted II](./1999-01-23-twisted-ii-11409.md) | The Embassy Ballroom | Club Night |
-| Sun 24 Jan 1999 | [Comedown Event](./1999-01-24-comedown-event-11412.md) | South Perth foreshore | Club Night |
+| Sun 24 Jan 1999 | [Comedown Event](./1999-01-24-comedown-event-11412.md) | South Perth foreshore | Other |
 | Sun 24 Jan 1999 | [Dance Till Midday](./1999-01-24-dance-till-midday-11413.md) | Barrack Street Jetty (Swan River Cruise) | Boat Party |
 | Sun 24 Jan 1999 | [Illusion 99](./1999-01-24-illusion-99-11414.md) | Metropolis Concert Club | Club Night |
 | Mon 25 Jan 1999 | [Vibealite Free Event](./1999-01-25-vibealite-free-event-11415.md) |  | Club Night |
@@ -41,7 +41,7 @@ Total events: **191**
 | Sat 13 Mar 1999 | [Bass Agenda](./1999-03-13-bass-agenda-11438.md) | Greenwich Bar | Club Night |
 | Sat 13 Mar 1999 | [Step Back In Time](./1999-03-13-step-back-in-time-11437.md) | Gravity Nightclub | Club Night |
 | Sat 13 Mar 1999 | [Urban Reality](./1999-03-13-urban-reality-11436.md) | Fuel Bar & Cafe | Club Night |
-| Sat 20 Mar 1999 | [Equinox](./1999-03-20-equinox-11442.md) | Injidup Amphitheatre | Club Night |
+| Sat 20 Mar 1999 | [Equinox](./1999-03-20-equinox-11442.md) | Injidup Amphitheatre | Other |
 | Sat 20 Mar 1999 | [Latyrx](./1999-03-20-latyrx-11439.md) | Greenwich Bar | Club Night |
 | Sat 20 Mar 1999 | [Lush](./1999-03-20-lush-11440.md) | Players Nightclub | Club Night |
 | Sat 20 Mar 1999 | [Raw Doof](./1999-03-20-raw-doof-11441.md) | Perth Horse & Pony Club | Doof |
@@ -52,13 +52,13 @@ Total events: **191**
 | Sat 27 Mar 1999 | [Covert Operation](./1999-03-27-covert-operation-11448.md) | The Attic Bar | Club Night |
 | Sat 27 Mar 1999 | [Encore](./1999-03-27-encore-11447.md) | Players Nightclub | Club Night |
 | 2–4 Apr 1999 | [Earthstomp Festival 99](./1999-04-02-earthstomp-festival-99-11449.md) | Injidup Amphitheatre | Festival |
-| Sat 3 Apr 1999 | [After Dark](./1999-04-03-after-dark-11452.md) | Gravity Nightclub | Club Night |
+| Sat 3 Apr 1999 | [After Dark](./1999-04-03-after-dark-11452.md) | Gravity Nightclub | All Ages (AA) |
 | Sat 3 Apr 1999 | [Grooverider](./1999-04-03-grooverider-11450.md) | Gravity Nightclub | Club Night |
 | Sat 3 Apr 1999 | [Meaty Beats](./1999-04-03-meaty-beats-11453.md) | Players Nightclub | Club Night |
 | Sat 3 Apr 1999 | [Passion](./1999-04-03-passion-11451.md) | Detour Nightclub | Club Night |
 | Sun 4 Apr 1999 | [Discovery](./1999-04-04-discovery-11455.md) | Taipan Room | Club Night |
 | Sun 4 Apr 1999 | [KungFusion](./1999-04-04-kungfusion-11454.md) | The Globe Nightclub | Club Night |
-| Fri 9 Apr 1999 | [M A R Z](./1999-04-09-m-a-r-z-11456.md) | Asia Australia Building | Club Night |
+| Fri 9 Apr 1999 | [M A R Z](./1999-04-09-m-a-r-z-11456.md) | Asia Australia Building | All Ages (AA) |
 | Sat 10 Apr 1999 | [Loaded Dice](./1999-04-10-loaded-dice-11457.md) |  | Club Night |
 | Sat 10 Apr 1999 | [Stateside(vs 3.0 Detroit)](./1999-04-10-stateside-vs-3-0-detroit-11458.md) | O2 Nightclub | Club Night |
 | Sat 17 Apr 1999 | [Breakbeat v1.2](./1999-04-17-breakbeat-v1-2-11460.md) | Players Nightclub | Club Night |
@@ -75,7 +75,7 @@ Total events: **191**
 | Sat 15 May 1999 | [Hi-Tech](./1999-05-15-hi-tech-11470.md) | Swan College (Old Army Barracks) | Warehouse Party |
 | Sat 15 May 1999 | [The Sting](./1999-05-15-the-sting-11471.md) | Detour Nightclub | Club Night |
 | Wed 19 May 1999 | [Graeme Park](./1999-05-19-graeme-park-11472.md) | Detour Nightclub | Club Night |
-| Sat 22 May 1999 | [Atom One](./1999-05-22-atom-one-11474.md) | The Embassy Ballroom | Club Night |
+| Sat 22 May 1999 | [Atom One](./1999-05-22-atom-one-11474.md) | The Embassy Ballroom | All Ages (AA) |
 | Sat 22 May 1999 | [Awarehouse](./1999-05-22-awarehouse-11473.md) | O2 Nightclub | Club Night |
 | Sat 29 May 1999 | [Absolution III](./1999-05-29-absolution-iii-11475.md) | O2 Nightclub | Club Night |
 | Sat 29 May 1999 | [Bass Agenda 2](./1999-05-29-bass-agenda-2-11476.md) | Greenwich Bar | Club Night |
@@ -120,11 +120,11 @@ Total events: **191**
 | Sat 11 Sep 1999 | [Skunted](./1999-09-11-skunted-11513.md) | East Perth Warehouse | Warehouse Party |
 | Thu 16 Sep 1999 | [Jungle Special](./1999-09-16-jungle-special-11515.md) | Greenwich Bar | Club Night |
 | Sat 18 Sep 1999 | [Back 2 Gravity](./1999-09-18-back-2-gravity-11516.md) | Gravity Nightclub | Club Night |
-| Sat 18 Sep 1999 | [Quest](./1999-09-18-quest-11517.md) | Southern Districts Alliance | Club Night |
-| Sat 18 Sep 1999 | [Spectrum](./1999-09-18-spectrum-11518.md) | Scitech Discovery Centre | Club Night |
-| Sat 18 Sep 1999 | [Tingle](./1999-09-18-tingle-11519.md) | Perth City Farm | Club Night |
+| Sat 18 Sep 1999 | [Quest](./1999-09-18-quest-11517.md) | Southern Districts Alliance | All Ages (AA) |
+| Sat 18 Sep 1999 | [Spectrum](./1999-09-18-spectrum-11518.md) | Scitech Discovery Centre | All Ages (AA) |
+| Sat 18 Sep 1999 | [Tingle](./1999-09-18-tingle-11519.md) | Perth City Farm | All Ages (AA) |
 | Fri 24 Sep 1999 | [Sonic Animation Live](./1999-09-24-sonic-animation-live-11520.md) | Redheads Nightclub | Club Show |
-| Fri 24 Sep 1999 | [Synthetic](./1999-09-24-synthetic-11521.md) | The Bridge Theatre | Club Night |
+| Fri 24 Sep 1999 | [Synthetic](./1999-09-24-synthetic-11521.md) | The Bridge Theatre | All Ages (AA) |
 | Sat 25 Sep 1999 | [44.One Launch Night](./1999-09-25-44-one-launch-night-11522.md) | Fire & Ice Nightclub | Launch |
 | Sat 25 Sep 1999 | [The Source](./1999-09-25-the-source-11523.md) | Greenwich Bar | Club Night |
 | Sun 26 Sep 1999 | [Digital 99](./1999-09-26-digital-99-11525.md) | Taipan Room | Festival |
@@ -134,7 +134,7 @@ Total events: **191**
 | Sun 26 Sep 1999 | [Volume Three](./1999-09-26-volume-three-11526.md) | Detour Nightclub | Club Night |
 | Thu 30 Sep 1999 | [Deep Down International Part 3 - Randall](./1999-09-30-deep-down-international-part-3-randall-11529.md) | Greenwich Bar | Club Night |
 | Fri 1 Oct 1999 | [Gatecrasher](./1999-10-01-gatecrasher-11530.md) | Redheads Nightclub | Club Night |
-| Sat 2 Oct 1999 | [ASCII '99](./1999-10-02-ascii-99-11531.md) | Jack Sue Gallery | Club Night |
+| Sat 2 Oct 1999 | [ASCII '99](./1999-10-02-ascii-99-11531.md) | Jack Sue Gallery | All Ages (AA) |
 | Sun 3 Oct 1999 | [Old School Sunday](./1999-10-03-old-school-sunday-11532.md) | Scallywags Bar | Club Night |
 | Sat 9 Oct 1999 | [Barleze](./1999-10-09-barleze-11535.md) | Greenwich Bar | Club Night |
 | Sat 9 Oct 1999 | [HaRd bOiLeD V](./1999-10-09-hard-boiled-v-11533.md) | Fire & Ice Nightclub | Club Night |
@@ -152,8 +152,8 @@ Total events: **191**
 | Sat 30 Oct 1999 | [Ministry of Sound Australian Tour](./1999-10-30-ministry-of-sound-australian-tour-11548.md) | Metropolis Concert Club | Tour |
 | Sat 30 Oct 1999 | [Perth Quake '99](./1999-10-30-perth-quake-99-11546.md) | Gravity Nightclub | Club Night |
 | Sat 30 Oct 1999 | [Swollen Members](./1999-10-30-swollen-members-11545.md) | Greenwich Bar | Club Night |
-| Sat 6 Nov 1999 | [Dreams99](./1999-11-06-dreams99-11549.md) | The Factory Nightclub | Club Night |
-| Sat 6 Nov 1999 | [Sonic Warfare](./1999-11-06-sonic-warfare-11551.md) | Spirit Sound Bar | Club Night |
+| Sat 6 Nov 1999 | [Dreams99](./1999-11-06-dreams99-11549.md) | The Factory Nightclub | All Ages (AA) |
+| Sat 6 Nov 1999 | [Sonic Warfare](./1999-11-06-sonic-warfare-11551.md) | Spirit Sound Bar | All Ages (AA) |
 | Sat 6 Nov 1999 | [The Sting](./1999-11-06-the-sting-11550.md) | Detour Nightclub | Club Night |
 | Thu 11 Nov 1999 | [Polar](./1999-11-11-polar-11552.md) | The Loft Nightclub | Club Night |
 | Fri 12 Nov 1999 | [Moby – Play Australian Promo Tour](./1999-11-12-moby-play-australian-promo-tour-1349.md) | Metro City | Tour |
@@ -184,7 +184,7 @@ Total events: **191**
 | Fri 17 Dec 1999 | [Paul Daley](./1999-12-17-paul-daley-11577.md) | Redheads Nightclub | Club Night |
 | Sat 18 Dec 1999 | [Meltdown99](./1999-12-18-meltdown99-11578.md) | City of Perth Life Saving Club | Club Night |
 | Thu 23 Dec 1999 | [Deep Funk](./1999-12-23-deep-funk-11579.md) | Spirit Sound Bar | Club Night |
-| Fri 24 Dec 1999 | [Awakening](./1999-12-24-awakening-11580.md) | The Factory Nightclub | Club Night |
+| Fri 24 Dec 1999 | [Awakening](./1999-12-24-awakening-11580.md) | The Factory Nightclub | All Ages (AA) |
 | Sun 26 Dec 1999 | [Catharsis](./1999-12-26-catharsis-11581.md) | Metropolis Concert Club | Club Night |
 | Thu 30 Dec 1999 | [Special Event](./1999-12-30-special-event-11582.md) | Hyde Park Hotel | Club Night |
 | Fri 31 Dec 1999 | [180º (formerly M&M)](./1999-12-31-180o-formerly-m-m-11585.md) | Scitech Discovery Centre, East Perth Warehouse | Warehouse Party |
@@ -194,4 +194,4 @@ Total events: **191**
 | Fri 31 Dec 1999 | [Heavenly Space](./1999-12-31-heavenly-space-11587.md) | The Church Nightclub | Club Night |
 | Fri 31 Dec 1999 | [Science Fiction Millenium](./1999-12-31-science-fiction-millenium-11583.md) | Belmont Park Racecourse | Festival |
 | Fri 31 Dec 1999 | [Tasty 99 - A New World](./1999-12-31-tasty-99-a-new-world-11588.md) | Zanadu Nightclub | Club Night |
-| Fri 31 Dec 1999 | [XS2000](./1999-12-31-xs2000-11584.md) | Hellenic Club of WA | Club Night |
+| Fri 31 Dec 1999 | [XS2000](./1999-12-31-xs2000-11584.md) | Hellenic Club of WA | All Ages (AA) |

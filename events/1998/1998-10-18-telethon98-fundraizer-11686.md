@@ -14,7 +14,7 @@ data_verified: true
 ![Telethon98 FundRaizer](../../assets/events/11686.jpg)
 
 - **Date:** Sunday October 18th 1998 • 08:00
-- **Venue:** Hellenic Club of WA (Stirling Street, Perth, WA 6000)
+- **Venue:** Hellenic Club of WA (75 Stirling Street, Perth, WA 6000)
 - **Type:** Club Night
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
@@ -22,7 +22,7 @@ data_verified: true
 
 Club Night at Hellenic Club of WA featuring Welly, Greg Packer, Puff, Dave Jackson, Mr. Whippy, Troy, and 9 more artists.
 
-- Date: Sunday, 18 October 1998
+- Date: Sunday, 18 October 1998  
 - Venue: Hellenic Club of WA, Stirling Street, Perth, WA 6000
 
 ## Lineup

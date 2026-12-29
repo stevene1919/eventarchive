@@ -3,6 +3,7 @@ id: 95
 name: "Calyx \"No Turning Back\" Tour"
 year: 2005
 date: "2005-06-25"
+event_type: "Tour"
 venues:
   - "Heat Nightclub"
 age_restriction: "18+"
@@ -15,6 +16,7 @@ data_verified: true
 
 - **Date:** Saturday June 25th 2005 • 22:00 — 06:00 (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
+- **Type:** Tour
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060914133330/http://www.teknoscape.com.au/eventguide/11231/Calyx_) · [Source 2](https://web.archive.org/web/20050722023156/http://www.teknoscape.com.au/forums/archive/index.php/t-18979.html)
 
@@ -32,7 +34,7 @@ Additionally, stir into Calyx's current momentum a sprinkling of team-ups with o
 
 EVERY track has been gaining massive DJ support and with many already hailing Calyx as the producer of the year, this album looks set to be one of the highlights of 2005, the year that the Calyx sound takes over.’ – Moving Shadow
 
-So PERTH DRUM & BASS HEADS!, get ready to get down with one of the scene’s finest and brightest, as CALYX comes to tear up the wheels of steel here in PERTH!
+So PERTH DRUM & BASS HEADS!, get ready to get down with one of the scene’s finest and brightest, as CALYX comes to tear up the wheels of steel here in PERTH!  
 Being propped by some of Perth’s favourite acts such as the likes of Teebee who when asked “[who is your] favourite person in the D&B scene?” responded with “Calyx by far, he’s like a brother to me”, this will be a show not to be missed!!!
 
 Final details being sorted, so please stay tuned to this spot, as ENYGMA prepares to bring to you yet another first timer to our town, guaranteed to create a storm!

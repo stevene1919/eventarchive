@@ -8,7 +8,7 @@ venues:
   - "Bush SW WA"
 promoters:
   - "Namaska"
-age_restriction: "AA"
+age_restriction: "All Ages"
 data_verified: true
 ---
 
@@ -20,7 +20,7 @@ data_verified: true
 - **Venue:** Bush SW WA
 - **Promoters:** Namaska
 - **Type:** Doof
-- **Age Restriction:** AA
+- **Age Restriction:** All Ages
 
 ## Event Details
 

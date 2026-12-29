@@ -22,8 +22,8 @@ data_verified: true
 
 Club Night at Gilkisons Dance Studio featuring Kevin, Havoc, Corruption, Dutchy, Greg Packer, Mental, and 3 more artists.
 
-- Date: Saturday, 31 October 1998
-- Venue: Gilkisons Dance Studio, 45 Murray Street, Perth, WA 6000
+- Date: Saturday, 31 October 1998  
+- Venue: Gilkisons Dance Studio, 45 Murray Street, Perth, WA 6000  
 - Entry: $25
 
 ## Lineup

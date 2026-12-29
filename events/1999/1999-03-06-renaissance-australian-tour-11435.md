@@ -24,9 +24,9 @@ data_verified: false
 
 Tour at The Globe Nightclub featuring Declan, Dave Jackson, Martin L, Dan The Man, Rudy, Roger Sanchez, and 6 more artists.
 
-- Date: Saturday, 6 March 1999
-- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000
-- Arenas: Globe Front Room, Passion Backroom
+- Date: Saturday, 6 March 1999  
+- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000  
+- Arenas: Globe Front Room, Passion Backroom  
 - Age: 18+
 
 ## Lineup
@@ -46,11 +46,7 @@ Tour at The Globe Nightclub featuring Declan, Dave Jackson, Martin L, Dan The Ma
 - `22:30–00:00` **Chad D**
 - `00:00–03:00` **Dave Seaman**
 - `03:00–05:00` **Ian Ossia**
-- `05:00–07:00` **Puff** [B2B]
-
-### Additional Artists
-
-- **Mr. Whippy**
+- `05:00–07:00` **Puff** B2B **Mr. Whippy** [B2B]
 
 <details>
 <summary><strong>Legacy Lineup Text</strong></summary>

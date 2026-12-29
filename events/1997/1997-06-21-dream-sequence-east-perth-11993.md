@@ -23,8 +23,8 @@ data_verified: true
 
 Rescheduled Dream Sequence hardcore party in an East Perth warehouse near East Perth Train Station, which was shut down on the night.
 
-- Date: Saturday, 21 June 1997
-- Venue: East Perth Warehouse, East Perth
+- Date: Saturday, 21 June 1997  
+- Venue: East Perth Warehouse, East Perth  
 - Presented by: Light, Sound, Dance Productions
 
 ## Lineup

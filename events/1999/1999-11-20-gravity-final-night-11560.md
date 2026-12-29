@@ -13,7 +13,7 @@ data_verified: false
 # Gravity Final Night
 
 - **Date:** Saturday November 20th 1999 • 22:00 — 06:00 (+1)
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source](https://hutchosravepage.com/review99.htm)
@@ -22,8 +22,8 @@ data_verified: false
 
 Club Night at Gravity Nightclub featuring Sniper, Dair, Hutcho, Kevin, Leroy, and Menis.
 
-- Date: Saturday, 20 November 1999
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
+- Date: Saturday, 20 November 1999  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
 - Age: 18+
 
 ## Lineup

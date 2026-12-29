@@ -3,6 +3,7 @@ id: 1494
 name: "All Black feat. Concord Dawn"
 year: 2007
 date: "2007-07-20"
+event_type: "Club Night"
 venues:
   - "Rosemount Hotel"
 promoters:
@@ -16,6 +17,7 @@ data_verified: false
 - **Date:** Friday July 20th 2007 • 22:00 — 06:00 (+1)
 - **Venue:** Rosemount Hotel (459 Fitzgerald Street, North Perth, WA 6006)
 - **Promoters:** Loaded Dice
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20070629202501/http://www.teknoscape.com.au:80/eventguide/11951/All_Black_feat._Concord_Dawn_(NZ).html)
 
@@ -27,13 +29,13 @@ This intimate night is not to be missed!
 
 Featuring: Concord Dawn (NZ) + locals
 
-Ticket Outlets Include:
-MILLS RECORDS, FREO 9335 1945
-PLANET VIDEO, MT LAWLEY 9328 7464
-NARCISSIST CLOTHING, PERTH 9221 6864
+Ticket Outlets Include:  
+MILLS RECORDS, FREO 9335 1945  
+PLANET VIDEO, MT LAWLEY 9328 7464  
+NARCISSIST CLOTHING, PERTH 9221 6864  
 Usual Industry sellers
 
-www.loadeddice.com.au www.myspace.com/loadeddiceaustralia/
+www.loadeddice.com.au www.myspace.com/loadeddiceaustralia/  
 www.myspace.com/weareconcorddawn
 
 ## Lineup

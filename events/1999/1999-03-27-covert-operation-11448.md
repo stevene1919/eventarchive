@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night at The Attic Bar featuring Billy B, Dart, Devo, FBI, and Waz.
 
-- Date: Saturday, 27 March 1999
-- Venue: The Attic Bar, 474 Hay Street, Subiaco, WA 6008
+- Date: Saturday, 27 March 1999  
+- Venue: The Attic Bar, 474 Hay Street, Subiaco, WA 6008  
 - Age: 18+
 
 ## Lineup

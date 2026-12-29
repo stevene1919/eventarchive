@@ -3,11 +3,13 @@ id: 11347
 name: "WHITE PARTY feat. Armin Van Buuren"
 year: 2007
 date: "2007-06-08"
+event_type: "Club Show"
 venues:
   - "Metro City"
 promoters:
   - "Future Entertainment"
   - "Mellen Events"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -16,19 +18,21 @@ data_verified: true
 ![WHITE PARTY feat. Armin Van Buuren](../../assets/events/11347.jpg)
 
 - **Date:** Friday June 8th 2007 • 21:00 — 06:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Future Entertainment, Mellen Events
-- **Links:** [Source 1](https://ra.co/events/23828) · [Source 2](https://www.bluelight.org/community/threads/perth-armin-van-buuren-fri-8th-june-metro-city-reviews.302531/) · [Source 3](https://web.archive.org/web/20071007071921/http://www.futureentertainment.com.au/Events/armin_van_buuren_2007/home_page/armin_van_buuren_perth.html)
+- **Type:** Club Show
+- **Age Restriction:** 18+
+- **Links:** [Source 1](https://ra.co/events/23828) · [Source 2](https://www.bluelight.org/community/threads/perth-armin-van-buuren-fri-8th-june-metro-city-reviews.302531/) · [Source 3](https://web.archive.org/web/20071007071921/http://www.futureentertainment.com.au/Events/armin_van_buuren_2007/home_page/armin_van_buuren_perth.html) · [Source 4](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11885/Armin_Van_Buuren.html)
 
 ## Event Details
 
-WHITE PARTY feat. Armin Van Buuren (Netherlands) & Mark James (Melbourne)
+WHITE PARTY feat. Armin Van Buuren (Netherlands) & Mark James (Melbourne)  
 Metro City, Perth - Friday 8 June 2007
 
 Tickets SOLD OUT | Limited door sales available on the night
 
-Future Entertainment and Mellen Events 
-Armin Van Buuren 
+Future Entertainment and Mellen Events  
+Armin Van Buuren  
 Ibiza-style White Party in Perth has sold out! On the back of his sold out Armin-only solo show in 2004 and his headlining spot on the 2006 Two Tribes Festival tour, Armin will treat Perth audiences with an extended set youll need the whole weekend to recover from!
 
 Consistently ranked as one of the worlds top dance music identities in the DJ Mag Top 100 Poll, Armin last toured Australia in March 2006, headlining the Two Tribes tour and inaugural Future Music Festival in Sydney. Fans are already foaming at the mouth in anticipation of the upcoming arena tour.

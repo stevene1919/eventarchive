@@ -3,8 +3,12 @@ id: 42
 name: "Two Tribes 2005 - Sydney"
 year: 2005
 date: "2005-03-05"
+event_type: "Festival"
 venues:
   - "Sydney Olympic Superdome"
+promoters:
+  - "Future Entertainment"
+  - "Hardware Corp"
 age_restriction: "18+"
 data_verified: true
 ---
@@ -15,6 +19,8 @@ data_verified: true
 
 - **Date:** Saturday March 5th 2005 • 21:00 — 07:00 (+1)
 - **Venue:** Sydney Olympic Superdome (19 Edwin Flack Avenue, Sydney Olympic Park, NSW 2127)
+- **Promoters:** Future Entertainment, Hardware Corp
+- **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Official](https://web.archive.org/web/20050312092131/http://www.twotribes.com.au/sydney/#) · [Source](https://ra.co/events/5847)
 
@@ -22,47 +28,47 @@ data_verified: true
 
 sydney two tribes sat 5th march 2005 @ sydney olympic superdome  The Sydney Superdome is one of the most exciting and innovative  entertainment complexes in the world, nominated as the international  venue of the year in 2003! As the largest live indoor entertainment arena  in Australia, and with
 
-Godskitchen
-Suae
-Jumping Jack
-Pee Wee
-Kid Kenobi
-The Prodigy (Live)
-Armand Van Helden
-Jan Johnson (Live)
-Mike PUSH
-Rank 1
+Godskitchen  
+Suae  
+Jumping Jack  
+Pee Wee  
+Kid Kenobi  
+The Prodigy (Live)  
+Armand Van Helden  
+Jan Johnson (Live)  
+Mike PUSH  
+Rank 1  
 Nik Fish
 
-Plastic
-Flipside
-Matrix
-John Ferris
-Nervous
-Bexta
-Signum
-Andy Farley
-Ed Real
-Yoshi (Live)
+Plastic  
+Flipside  
+Matrix  
+John Ferris  
+Nervous  
+Bexta  
+Signum  
+Andy Farley  
+Ed Real  
+Yoshi (Live)  
 Amber Savage
 
-Renaissance
-Robbie Lowe
-Ben Korbel
-Mark Dynamix
-Luke Chable
-Dave Seaman
-Junior Sanchez
+Renaissance  
+Robbie Lowe  
+Ben Korbel  
+Mark Dynamix  
+Luke Chable  
+Dave Seaman  
+Junior Sanchez  
 Crispin & Daniel C
 
-Futurebreaks
-Regal
-Frenzie
-Nick Toth
-Funk Trust DJs
-Kid Kenobi & Mc Shureshock
-Grandmaster Flash
-Ajax
+Futurebreaks  
+Regal  
+Frenzie  
+Nick Toth  
+Funk Trust DJs  
+Kid Kenobi & Mc Shureshock  
+Grandmaster Flash  
+Ajax  
 DJ Hyper
 
 ## Lineup

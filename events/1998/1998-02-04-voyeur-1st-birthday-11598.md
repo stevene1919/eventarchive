@@ -6,6 +6,7 @@ date: "1998-02-04"
 event_type: "Club Night"
 venues:
   - "Gravity Nightclub"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -14,15 +15,16 @@ data_verified: true
 ![Voyeur 1st Birthday](../../assets/events/11598.jpg)
 
 - **Date:** Wednesday February 4th 1998
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Club Night at Gravity Nightclub featuring Dirty Den, Steve Mason, and Space Ace.
 
-- Date: Wednesday, 4 February 1998
+- Date: Wednesday, 4 February 1998  
 - Venue: Gravity Nightclub, 105 Francis Street, Northbridge
 
 ## Lineup

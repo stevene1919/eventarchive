@@ -27,9 +27,9 @@ data_verified: true
 
 Club Night at The Jackal Nightclub featuring MikeKola, Karnage, Rob Fender, Kevin, Blackout, and Dutchy.
 
-- Date: Friday, 31 July 1998
-- Venue: The Jackal Nightclub, 230 William Street, Northbridge, WA 6003
-- Presented by: Invurt
+- Date: Friday, 31 July 1998  
+- Venue: The Jackal Nightclub, 230 William Street, Northbridge, WA 6003  
+- Presented by: Invurt  
 - Age: 18+
 
 ## Lineup

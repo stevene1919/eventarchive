@@ -25,9 +25,9 @@ data_verified: true
 
 EMAS party at Gilkisons Dance Studio featuring Alan, Justin, Mumbles, Nelson, Ondy, Shmoo, Simon, and Troy.
 
-- Date: Saturday, 13 December 1997
-- Time: 8:00 PM – late
-- Venue: Gilkisons Dance Studio, 45 Murray Street, Perth
+- Date: Saturday, 13 December 1997  
+- Time: 8:00 PM – late  
+- Venue: Gilkisons Dance Studio, 45 Murray Street, Perth  
 - Presented by: EMAS
 
 ## Lineup

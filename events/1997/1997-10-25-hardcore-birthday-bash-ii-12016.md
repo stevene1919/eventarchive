@@ -17,7 +17,7 @@ data_verified: true
 ![HaRdCoRe Birthday Bash II](../../assets/events/12016.jpg)
 
 - **Date:** Saturday October 25th 1997 • 21:00
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** Gravity
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -27,10 +27,10 @@ data_verified: true
 
 Annual birthday hardcore bash at Gravity Nightclub featuring Greg Packer, Kevin, Hutcho, Rob Fender, Leroy, and Freestyle.
 
-- Date: Saturday, 25 October 1997
-- Time: 9:00 PM – late
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
-- Age: 18+
+- Date: Saturday, 25 October 1997  
+- Time: 9:00 PM – late  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
+- Age: 18+  
 - Entry: Free entry with invite (9:00 PM – 10:00 PM)
 
 ## Lineup

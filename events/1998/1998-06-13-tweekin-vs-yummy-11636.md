@@ -22,7 +22,7 @@ data_verified: true
 
 Club Night in Perth featuring DJ Graeme, Sugar Ray, Kriece, and Rudy.
 
-- Date: Saturday, 13 June 1998
+- Date: Saturday, 13 June 1998  
 - Presented by: Yummy Crew
 
 ## Lineup

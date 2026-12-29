@@ -16,7 +16,7 @@ data_verified: true
 ![Helter Skelter 3-Event Weekender](../../assets/events/11994.jpg)
 
 - **Date:** Friday July 4th 1997 — Sunday July 6th 1997 (3 days)
-- **Venue:** The Embassy Ballroom (240 Adelaide Terrace, Perth, WA 6000); Gravity Nightclub (105 Francis Street, Northbridge); Club Atlantis (Perth, WA 6000)
+- **Venue:** The Embassy Ballroom (240 Adelaide Terrace, Perth, WA 6000); Gravity Nightclub (105 Francis Street, Northbridge, WA 6003); Club Atlantis (Perth, WA 6000)
 - **Type:** Festival
 - **Links:** [Source](http://hutchosravepage.com/review97.htm)
 
@@ -24,7 +24,7 @@ data_verified: true
 
 Three-night Helter Skelter weekender across Gravity Nightclub (Friday), The Embassy Ballroom (Saturday main event), and Club Atlantis (Sunday), featuring Hixxy, Supreme, Ramos, Brisk, Dave '3D' Ward, DJ Scorpio, DJ Herb, Pee Wee Ferris, Nik Fish, Kevin, Rob Fender, Greg Packer, Kenny L, and FaNaTiK (Live PA).
 
-- Date: Friday, 4 July – Sunday, 6 July 1997
+- Date: Friday, 4 July – Sunday, 6 July 1997  
 - Venue: Gravity Nightclub (Fri), The Embassy Ballroom (Sat), Club Atlantis (Sun)
 
 ## Lineup

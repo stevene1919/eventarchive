@@ -28,60 +28,59 @@ data_verified: true
 
 ## Event Details
 
-Science Fiction Summer Sound System
+Science Fiction Summer Sound System  
 Sunday 8 December 2002
 
 Presented by Triple J‚ Channel V and Delirium.
 
-Continuing the tradition from last years Summer Sound System we bring you Perth's true global dance Festival ... Progressive_Drum'n'Bass_House_Trance_Tekno_ Breaks_Hip-Hop_Hard Dance_Live Music. FIVE MASSIVE ARENA'S _ 20 International DJ's and Live Acts _ 30 Local DJ's and Live Acts 
+Continuing the tradition from last years Summer Sound System we bring you Perth's true global dance Festival ... Progressive_Drum'n'Bass_House_Trance_Tekno_ Breaks_Hip-Hop_Hard Dance_Live Music. FIVE MASSIVE ARENA'S _ 20 International DJ's and Live Acts _ 30 Local DJ's and Live Acts
 
-Set to happen at Claremont Showgrounds a fresh Venue ... all mayhem is set to break loose on Sunday December 8 for the inaugural Science Fiction Summer Sound System. In what is shaping up as a monster event; it will feature 20 international and national acts over 5 stunning arena's. 
+Set to happen at Claremont Showgrounds a fresh Venue ... all mayhem is set to break loose on Sunday December 8 for the inaugural Science Fiction Summer Sound System. In what is shaping up as a monster event; it will feature 20 international and national acts over 5 stunning arena's.
 
-'Plastik House and Tekno Arena' ... set to feature an allstar local line-up plus Detroit innovator Derrick May as well as Sweden's tech-house and techno guru Samuel L Sessions. 
+'Plastik House and Tekno Arena' ... set to feature an allstar local line-up plus Detroit innovator Derrick May as well as Sweden's tech-house and techno guru Samuel L Sessions.
 
- 
-No doubt set to bring the house down will be a special arena presented by Sasha and his 'Airdrawndagger album'. Well surprise surprise ... the first act announced for the 'Sasha Airdrawndagger Arena' is noneother than the man himself Sasha who will be dropping by for a very special 3 hour set. Its been tool long ... 4 years in fact since the master has visited Perth ... so this should be something special ... widely regarded as possibly the world's No. 1 DJ, he will be performing in a special arena set to feature a monster production set-up. Also featured in this arena is the return to Perth of one of Australia's best live acts Infusion ... after a lengthy tour of Japan; UK and the States the lads return to Perth with a fresh live set; guaranteed to bring the house down. 
+No doubt set to bring the house down will be a special arena presented by Sasha and his 'Airdrawndagger album'. Well surprise surprise ... the first act announced for the 'Sasha Airdrawndagger Arena' is noneother than the man himself Sasha who will be dropping by for a very special 3 hour set. Its been tool long ... 4 years in fact since the master has visited Perth ... so this should be something special ... widely regarded as possibly the world's No. 1 DJ, he will be performing in a special arena set to feature a monster production set-up. Also featured in this arena is the return to Perth of one of Australia's best live acts Infusion ... after a lengthy tour of Japan; UK and the States the lads return to Perth with a fresh live set; guaranteed to bring the house down.
 
-Drum'n'Bass fans should get set for a special day themselves as Loaded Dice have pieced together an arena of all class that will feature 3 international acts as well as a supurb local support cast. First and foremost is the visit to Perth ... after much toing and froing of DJ Hype. After several stalled visits in the past this time the man represents ... and how special will it be to see. 
+Drum'n'Bass fans should get set for a special day themselves as Loaded Dice have pieced together an arena of all class that will feature 3 international acts as well as a supurb local support cast. First and foremost is the visit to Perth ... after much toing and froing of DJ Hype. After several stalled visits in the past this time the man represents ... and how special will it be to see.
 
-And last but not least; hard-dance fans should also get excited ... as we announce the return to Perth of Sublime ... Sydney's finest hard-dance/trance club returns with a custom arena featuring the 3 residents Nick Fish, Jumping Jack and Pee Wee Ferris alongside some other special guests that will be announced shortly. Its going to be a crazy room with full Sublime production ... who can ever forget the atmosphere in the Sublime Room at Sonik earlier this year. 
+And last but not least; hard-dance fans should also get excited ... as we announce the return to Perth of Sublime ... Sydney's finest hard-dance/trance club returns with a custom arena featuring the 3 residents Nick Fish, Jumping Jack and Pee Wee Ferris alongside some other special guests that will be announced shortly. Its going to be a crazy room with full Sublime production ... who can ever forget the atmosphere in the Sublime Room at Sonik earlier this year.
 
-Be a part of Summer ... 
+Be a part of Summer ...
 
-Ecko Presents 33 And 1/3 Outdoor Stage :
-Dj Shadow Live
-Chris Carter
-Rhibosome Live
+Ecko Presents 33 And 1/3 Outdoor Stage :  
+Dj Shadow Live  
+Chris Carter  
+Rhibosome Live  
 Soundlab Live
 
-Live Presents Airdrawndagger Arena :
-Sasha
-Infusion Live
-Goldtrix
+Live Presents Airdrawndagger Arena :  
+Sasha  
+Infusion Live  
+Goldtrix  
 Groove Terminator
 
-Loaded Dice Drum’n’bass Arena :
-Dj Hype
-Matrix
+Loaded Dice Drum’n’bass Arena :  
+Dj Hype  
+Matrix  
 Shimon
 
-Plastik House And Tekno Arena :
-Derrick May
-Samuel L Sessions
+Plastik House And Tekno Arena :  
+Derrick May  
+Samuel L Sessions  
 Daniel Magg
 
-Sublime Hard Dance Arena :
-Nick Sentience
-Vinylgroover
-Nick Fish
-Jumping Jack
+Sublime Hard Dance Arena :  
+Nick Sentience  
+Vinylgroover  
+Nick Fish  
+Jumping Jack  
 Pee Wee Ferris
 
-FIVE MASSIVE ARENA ’S
-20 INTERNATIONAL DJ ’S & LIVE ACTS
+FIVE MASSIVE ARENA ’S  
+20 INTERNATIONAL DJ ’S & LIVE ACTS  
 30 LOCAL DJ’S & LIVE ACTS
 
-Tickets: $88+BF.
+Tickets: $88+BF.  
 Venue: Claremont Showgrounds.
 
 ## Lineup

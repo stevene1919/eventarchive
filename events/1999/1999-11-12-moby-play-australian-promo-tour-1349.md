@@ -17,7 +17,7 @@ data_verified: true
 ![Moby – Play Australian Promo Tour](../../assets/events/1349.jpg)
 
 - **Date:** Friday November 12th 1999 • 20:00 — 00:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Frontier Touring
 - **Type:** Tour
 - **Age Restriction:** 18+
@@ -25,13 +25,13 @@ data_verified: true
 
 ## Event Details
 
-Moby performing live in Perth on the Australian promotional tour for the 'Play' album, presented by Frontier Touring. Features a full live band line-up with live drums, bass, samplers, backing vocals, and Moby rotating on guitar, keys, and percussion. 
+Moby performing live in Perth on the Australian promotional tour for the 'Play' album, presented by Frontier Touring. Features a full live band line-up with live drums, bass, samplers, backing vocals, and Moby rotating on guitar, keys, and percussion.
 
 Originally scheduled for Metropolis Fremantle, the gig was upgraded and relocated north of the river to Metro City in Northbridge to accommodate production requirements and heavy ticket demand.
 
-• Tour: Play Australian Promo Tour (1999)
-• Headline: Moby (Live Band)
-• Support: Soma Rasa, Pound Sound System
+• Tour: Play Australian Promo Tour (1999)  
+• Headline: Moby (Live Band)  
+• Support: Soma Rasa, Pound Sound System  
 • Notes: Venue upgraded from Metropolis Fremantle to Metro City.
 
 ## Lineup

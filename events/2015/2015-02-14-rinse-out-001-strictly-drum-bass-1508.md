@@ -3,6 +3,7 @@ id: 1508
 name: "RINSE OUT 001 STRICTLY DRUM & BASS"
 year: 2015
 date: "2015-02-14"
+event_type: "Club Night"
 venues:
   - "Gilkisons Dance Studio"
 promoters:
@@ -18,27 +19,28 @@ data_verified: false
 - **Date:** Saturday February 14th 2015 • 22:00 — 04:00 (+1)
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
 - **Promoters:** Mizhap Productions
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Facebook](https://www.facebook.com/events/595820100545048/)
 
 ## Event Details
 
-RINSE OUT 001
-STRICTLY DRUM & BASS
-We're taking it down to the underground, for a night of pure 170bpm.
-Ft. APHRODITE (UK)
-Support:
-Princi
-Junglebuss
-Feedback
-Relapse
-Tickets:
-Earlybird Tickets || Sold out
-First Release || Sold out
-Final Release || $25
-On sale 7pm Wednesday 17th December via Ticketbooth.com.au
-APHRODITE
-https://www.facebook.com/djaphrodite
+RINSE OUT 001  
+STRICTLY DRUM & BASS  
+We're taking it down to the underground, for a night of pure 170bpm.  
+Ft. APHRODITE (UK)  
+Support:  
+Princi  
+Junglebuss  
+Feedback  
+Relapse  
+Tickets:  
+Earlybird Tickets || Sold out  
+First Release || Sold out  
+Final Release || $25  
+On sale 7pm Wednesday 17th December via Ticketbooth.com.au  
+APHRODITE  
+https://www.facebook.com/djaphrodite  
 https://soundcloud.com/dj-aphrodite
 
 DJ Aphrodite aka Gavin King, is the man behind Aphrodite Recordings. It all started way back in the summer of love '88' running an Acid House club called Aphrodite, the namesake has been with him since.

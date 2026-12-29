@@ -3,19 +3,23 @@ id: 11377
 name: "Heavyweight Soundz"
 year: 2008
 date: "2008-04-25"
+event_type: "Club Night"
 venues:
   - "Metro City"
 promoters:
   - "Loaded Dice"
+age_restriction: "18+"
 data_verified: false
 ---
 
 # Heavyweight Soundz
 
 - **Date:** Friday April 25th 2008 • 22:00 — 05:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Loaded Dice
-- **Links:** [Source 1](https://web.archive.org/web/20080814151537/http://www.teknoscape.com.au/forums/showthread.php?t=37142) · [Source 2](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventarchive/2008/index.html)
+- **Type:** Club Night
+- **Age Restriction:** 18+
+- **Links:** [Source 1](https://web.archive.org/web/20080814151537/http://www.teknoscape.com.au/forums/showthread.php?t=37142) · [Source 2](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventarchive/2008/index.html) · [Source 3](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12364/Heavyweight_Soundz.html)
 
 ## Event Details
 
@@ -25,34 +29,34 @@ HEAVYWEIGHT SOUNDZ
 
 FEATURING
 
-DJ MARKY
+DJ MARKY  
 BRAZILS #1 DnB DJ
 
 STAMINA MC
 
 PLUS DICE SUPPORT
 
-DIAMOND D
-CONCEPT
-DJ MORRY
-DAIR
+DIAMOND D  
+CONCEPT  
+DJ MORRY  
+DAIR  
 HIGHROLLER
 
 MC'S
 
 STYLEE / ASSASSIN / XSESSIV / WEBBZ
 
-METRO CITY
-25 APRIL 2008
+METRO CITY  
+25 APRIL 2008  
 10PM TILL LATE
 
 TICKETS $35+BF
 
 AVAILABLE FROM
 
-ALL MOSHTIX OUTLETS OR MOSHTIX.COM.AU
-ALL LIVE STORES
-NEXT LEVEL RECORS
+ALL MOSHTIX OUTLETS OR MOSHTIX.COM.AU  
+ALL LIVE STORES  
+NEXT LEVEL RECORS  
 DJ FACTORY
 
 LTD DOUBLE PACKS WILL BE AVAILABLE TO PENDULUM EVENT + HEAVYWEIGHT SOUNDZ DETAILS $100 + BF!

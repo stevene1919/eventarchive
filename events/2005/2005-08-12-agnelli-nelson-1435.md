@@ -3,6 +3,7 @@ id: 1435
 name: "Agnelli & Nelson"
 year: 2005
 date: "2005-08-12"
+event_type: "Club Night"
 venues:
   - "Rise Nightclub"
 promoters:
@@ -18,8 +19,9 @@ data_verified: false
 - **Date:** Friday August 12th 2005 • 22:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Promoters:** Rise Niteclub
+- **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source 1](https://web.archive.org/web/20060914131001/http://www.teknoscape.com.au/eventguide/11307/Agnelli__and__Nelson_-_12_Aug.html) · [Source 2](https://web.archive.org/web/20200318172658/http://rave.space.net.au/review2005.htm)
+- **Links:** [Source 1](https://web.archive.org/web/20060914131001/http://www.teknoscape.com.au/eventguide/11307/Agnelli__and__Nelson_-_12_Aug.html) · [Source 2](https://web.archive.org/web/20200318172658/http://rave.space.net.au/review2005.htm) · [Source 3](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html)
 
 ## Event Details
 

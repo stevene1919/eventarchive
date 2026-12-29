@@ -26,9 +26,9 @@ data_verified: false
 
 Club Night at Fuel Bar & Cafe featuring Dan The Man, Bilsby, Pawell, and Milk Crate Girlz.
 
-- Date: Friday, 29 October 1999
-- Venue: Fuel Bar & Cafe, 51 James Street, Northbridge, WA 6003
-- Presented by: EcKo, Off The Hook
+- Date: Friday, 29 October 1999  
+- Venue: Fuel Bar & Cafe, 51 James Street, Northbridge, WA 6003  
+- Presented by: EcKo, Off The Hook  
 - Age: 18+
 
 ## Lineup

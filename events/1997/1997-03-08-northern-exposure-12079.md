@@ -17,7 +17,8 @@ data_verified: true
 ## Event Details
 
 Northern Exposure — Saturday 8 March 1997
-- Age: 18+
+
+- Age: 18+  
 - Notes: Sasha & John Digweed; Plastik arena featured CSU, Mr. Whippy, Shmoo, Shamus & Nikolai.
 
 ## Lineup

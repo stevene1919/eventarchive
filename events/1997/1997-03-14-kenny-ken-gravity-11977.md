@@ -17,7 +17,7 @@ data_verified: true
 ![Kenny Ken - Gravity](../../assets/events/11977.jpg)
 
 - **Date:** Friday March 14th 1997
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** Gravity
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -27,8 +27,8 @@ data_verified: true
 
 Club Night at Gravity Nightclub featuring Kenny Ken (UK), B-Jam, Jay, Greg Packer, Echoic, and Q-Ball.
 
-- Date: Friday, 14 March 1997
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
+- Date: Friday, 14 March 1997  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
 - Age: 18+
 
 ## Lineup

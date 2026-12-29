@@ -24,9 +24,9 @@ data_verified: true
 
 Club Night at Club 418 featuring Greg Packer, Cody, Kriece, Dave Jackson, JJ, Rewind, and 3 more artists.
 
-- Date: Saturday, 17 January 1998
-- Venue: Club 418, 418 Murray Street, Perth, WA 6000
-- Arenas: Outside (Speed Garage and Hard House), Inside (Old School and Big Beats)
+- Date: Saturday, 17 January 1998  
+- Venue: Club 418, 418 Murray Street, Perth, WA 6000  
+- Arenas: Outside (Speed Garage and Hard House), Inside (Old School and Big Beats)  
 - Age: 18+
 
 ## Lineup

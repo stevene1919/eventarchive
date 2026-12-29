@@ -24,8 +24,8 @@ data_verified: true
 
 Tour at The Globe Nightclub featuring Luke Slater, Andy Morris, and Chris Coco.
 
-- Date: Sunday, 27 September 1998
-- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000
+- Date: Sunday, 27 September 1998  
+- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000  
 - Age: 18+
 
 ## Lineup

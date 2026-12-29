@@ -24,8 +24,8 @@ data_verified: false
 
 Club Night at The Red Sea Nightclub featuring Skeptik, Hutcho, John T, Rousa, Kaotic Kid, and Izrael.
 
-- Date: Thursday, 2 September 1999
-- Venue: The Red Sea Nightclub, 438 Hay Street, Subiaco, WA 6008
+- Date: Thursday, 2 September 1999  
+- Venue: The Red Sea Nightclub, 438 Hay Street, Subiaco, WA 6008  
 - Age: 18+
 
 ## Lineup

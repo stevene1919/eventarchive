@@ -17,7 +17,7 @@ data_verified: true
 ![Gravity Special Event](../../assets/events/12005.jpg)
 
 - **Date:** Saturday September 13th 1997 • 21:00
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** Gravity
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -27,10 +27,10 @@ data_verified: true
 
 Special club night at Gravity Nightclub featuring Rob Fender, Kevin, Leroy, Hutcho, and D'Sire.
 
-- Date: Saturday, 13 September 1997
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
-- Age: 18+
-- Time: 9:00 PM – late
+- Date: Saturday, 13 September 1997  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
+- Age: 18+  
+- Time: 9:00 PM – late  
 - Entry: Free with invitation
 
 ## Lineup

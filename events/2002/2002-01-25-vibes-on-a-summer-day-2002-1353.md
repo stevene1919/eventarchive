@@ -25,7 +25,7 @@ data_verified: true
 
 ## Event Details
 
-Vibes on a Summer Day 2002
+Vibes on a Summer Day 2002  
 Friday 25th January 2002
 
 Presented by Triple J. Entering a very exciting new phase in our history‚ Vibes will be bigger and brighter and without doubt funkier than ever before in 2002.
@@ -34,7 +34,7 @@ Jamiroquai [live]‚ Groove Armada [live]‚ Llorca [live]‚ Norman Jay‚ Resi
 
 Dan Stinton‚ Matty P‚ Declan‚ Clay Williams‚ Adrian Sardi‚ Mike L‚ Dirty White Boys‚ Bilsby‚ Dave Jackson‚ Paul Gamblin + Jeff Bullen [Percussion]
 
-Tickets: $80+BF.
+Tickets: $80+BF.  
 Venue: Belvoir Ampitheatre.
 
 ## Lineup

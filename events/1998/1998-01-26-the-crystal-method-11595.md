@@ -9,6 +9,7 @@ venues:
 promoters:
   - "Feel"
   - "Greenwich Productions"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -17,18 +18,19 @@ data_verified: true
 ![The Crystal Method](../../assets/events/11595.jpg)
 
 - **Date:** Monday January 26th 1998 • 21:00 — 06:00 (+1)
-- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth)
+- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
 - **Promoters:** Feel, Greenwich Productions
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Club Night at Players Nightclub featuring The Crystal Method, Dan The Man, Echoic, Saxon, Mallinder, Gear, and Sherbert.
 
-- Date: Monday, 26 January 1998
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth
-- Presented by: Feel, Greenwich Productions
+- Date: Monday, 26 January 1998  
+- Venue: Players Nightclub, 207 Adelaide Terrace, Perth  
+- Presented by: Feel, Greenwich Productions  
 - Entry: $30 at the door
 
 ## Lineup

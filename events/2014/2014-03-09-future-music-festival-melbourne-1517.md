@@ -6,6 +6,8 @@ date: "2014-03-09"
 event_type: "Festival"
 venues:
   - "Flemington Racecourse"
+promoters:
+  - "Future Entertainment"
 age_restriction: "18+"
 data_verified: false
 ---
@@ -16,13 +18,14 @@ data_verified: false
 
 - **Date:** Sunday March 9th 2014 • 12:00 — 23:00
 - **Venue:** Flemington Racecourse (448 Epsom Road, Flemington, VIC 3031)
+- **Promoters:** Future Entertainment
 - **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Facebook](https://www.facebook.com/events/451604941626413/) · [Source](https://www.frontiertouring.com/past-tours/2014/future-music-festival-2014)
 
 ## Event Details
 
-WE'RE TAKING YOU ON A MUSICAL SAFARI IN 2014 WITH FUTURE MUSIC FESTIVAL'S BIGGEST LINE UP TO DATE!
+WE'RE TAKING YOU ON A MUSICAL SAFARI IN 2014 WITH FUTURE MUSIC FESTIVAL'S BIGGEST LINE UP TO DATE!  
 The Channel [V] Stage Dive returns to Future Music Festival in 2014! Click here to check out the video.
 
 Prepare to get Madagascar-azy as we unleash the first round artist line up for Future Music Festival (FMF) 2014! This epic expedition of Future Music Festival sees some of the biggest artists in the world today sharing the stage alongside the freshest new talent... get ready to see why FMF is still king of the jungle!
@@ -33,7 +36,7 @@ With their distinct French flavour, much-loved indie outfit Phoenix will be brin
 
 Flemington Racecourse
 
-Lineup
+Lineup  
 Deadmau5, Macklemore & Ryan Lewis, Phoenix, Hardwell, Knife Party, Eric Prydz, Rudimental, Tinie Tempah, Chase & Status, Sub Focus, Netsky, 2 Chainz, Kaskade, Dada Life, Porter Robinson, Naughty Boy, Paul Van Dyk, Markus Schulz, ATB, Chuckie, Arty, R3hab, Martin Garrix, Baauer, Monsta, Adventure Club, Carnage, Bassjackers, Deniz Koyu, Dannic, Dyro, Cut Copy, Stafford Brothers, Timmy Trumpet, Walden, Tenzin, Will Sparks, Helena, Sven Vath, Dubfire, Maya Jane Coles, Paul Kalkbrenner, Gesaffelstein (live), Brodinski, Kaytranada, Gorgon City, Guy Gerber
 
 ## Lineup

@@ -22,8 +22,8 @@ data_verified: false
 
 Club Night at The Church Nightclub.
 
-- Date: Sunday, 12 December 1999
-- Venue: The Church Nightclub, 69 Lake Street, Northbridge, WA 6003
+- Date: Sunday, 12 December 1999  
+- Venue: The Church Nightclub, 69 Lake Street, Northbridge, WA 6003  
 - Age: 18+
 
 ## Lineup

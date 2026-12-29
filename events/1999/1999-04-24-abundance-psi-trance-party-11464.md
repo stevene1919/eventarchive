@@ -22,8 +22,8 @@ data_verified: false
 
 Doof at Injidup Amphitheatre.
 
-- Date: Saturday, 24 April 1999
-- Venue: Injidup Amphitheatre, Springs Road, Yallingup, WA 6282
+- Date: Saturday, 24 April 1999  
+- Venue: Injidup Amphitheatre, Springs Road, Yallingup, WA 6282  
 - Age: 18+
 
 <details>

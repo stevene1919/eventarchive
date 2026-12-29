@@ -22,7 +22,7 @@ data_verified: true
 
 All-night house event featuring Daz Willott (UK), Sonic, Dirty Den, Rob Johnson, JJ, Chase, Zero Cool, Glen Mason, Mage, and A.K.
 
-- Date: Saturday, 3 May 1997
+- Date: Saturday, 3 May 1997  
 - Venue: The Embassy Ballroom, 240 Adelaide Terrace, Perth
 
 ## Lineup

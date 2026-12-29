@@ -29,9 +29,9 @@ data_verified: false
 
 Festival at Belmont Park Racecourse featuring Dave Jackson, Rudy, Chad D, Kriece, Declan, Martin L, and 22 more artists.
 
-- Date: Friday, 31 December 1999
-- Venue: Belmont Park Racecourse, Saintly Entrance, Burswood WA 6100
-- Presented by: Delirium, Luminous, Spiral Promotions
+- Date: Friday, 31 December 1999  
+- Venue: Belmont Park Racecourse, Saintly Entrance, Burswood WA 6100  
+- Presented by: Delirium, Luminous, Spiral Promotions  
 - Age: 18+
 
 ## Lineup

@@ -3,6 +3,7 @@ id: 76
 name: "Mist:I:Cal - Marcus Intalex & Calibre"
 year: 2006
 date: "2006-05-12"
+event_type: "Club Night"
 venues:
   - "Capitol"
 promoters:
@@ -18,22 +19,23 @@ data_verified: true
 - **Date:** Friday May 12th 2006 • 22:00 — 05:00 (+1)
 - **Venue:** Capitol (393 Murray Street, Perth WA 6000)
 - **Promoters:** Loaded Dice
+- **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source 1](https://web.archive.org/web/20070214014203/http://www.teknoscape.com.au/eventarchive/2006/index.html) · [Source 2](https://web.archive.org/web/20060918015503/http://www.teknoscape.com.au/?action=expand&id=141)
+- **Links:** [Source 1](https://web.archive.org/web/20070214014203/http://www.teknoscape.com.au/eventarchive/2006/index.html) · [Source 2](https://web.archive.org/web/20060918015503/http://www.teknoscape.com.au/?action=expand&id=141) · [Source 3](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11499/Marcus_Intalex__and__Calibre.html)
 
 ## Event Details
 
-Mist:I:Cal 
-MARCUS INTALEX & CALIBRE 
-Fri May 12th 2006 @ Capitol 
+Mist:I:Cal  
+MARCUS INTALEX & CALIBRE  
+Fri May 12th 2006 @ Capitol
 
-Well its that time of the year again where we all get to enjoy some cozy MISTICAL Autum vibes at The Capitol. 
+Well its that time of the year again where we all get to enjoy some cozy MISTICAL Autum vibes at The Capitol.
 
 This time Loaded will be bringing YOU the most upfront soundz from OUL:R and SIGNATURE!!!! Marcus Intalex and Calibre are two of few artists that are easily at the top of the D&B game at the moment, with releases on major lables such as Metalheads, C.I.A, Renegade, Creative Source, Hospital and of course their own lables Soul:r and Signature.
 
 The International duo are flying at light speed and they would like to shed some of this light on Perth!  The boys are too return to Perth with a huge show which is definatley dressed to impress! Loaded Dice welcome back these two marvels and you to one true MISTICAL event which is not to be missed!
 
-LINE UP >>>
+LINE UP >>>  
 MARCUS INTALEX, CALIBRE plus perths finest elite force of Dj's & MC's.
 
 ## Lineup

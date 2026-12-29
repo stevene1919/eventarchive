@@ -3,6 +3,7 @@ id: 11
 name: "Stanton Warriors"
 year: 2004
 date: "2004-08-21"
+event_type: "Club Night"
 venues:
   - "Heat Nightclub"
 promoters:
@@ -16,29 +17,30 @@ data_verified: true
 - **Date:** Saturday August 21st 2004 • 21:00 — 06:00 (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Trafik
+- **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060913094550/http://www.teknoscape.com.au/eventguide/10201/Stanton_Warriors.html) · [Source 2](https://perthmusic.com/dance?year=2004) · [Source 3](https://hutchosravepage.com/review2004.htm)
 
 ## Event Details
 
-Stanton Warriors
+Stanton Warriors  
 Saturday 21 August 2004
 
 Presented by TRAFIK Entertainment
 
-The Stanton Warriors
+The Stanton Warriors  
 The Stanton Warriors have carefully honed a distinct sound that carves up dance floors through 4 corners of the world sounding fresh and bringing something new to the party
 
-Gully
-8 Ball
-Signal Drivers
-Dazz K vs Leroy	Micah
-Matty Blades vs The Stoned Groove
+Gully  
+8 Ball  
+Signal Drivers  
+Dazz K vs Leroy Micah  
+Matty Blades vs The Stoned Groove  
 Armee
 
 MCs: J-Rippa
 
-Tickets: $30+BF
+Tickets: $30+BF  
 Venue: Heat
 
 ## Lineup

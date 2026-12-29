@@ -8,6 +8,7 @@ venues:
   - "Claremont Showgrounds"
 promoters:
   - "Jam Music"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -19,14 +20,15 @@ data_verified: true
 - **Venue:** Claremont Showgrounds (1 Graylands Road, Claremont, WA 6010)
 - **Promoters:** Jam Music
 - **Type:** Festival
+- **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20100211164357/http://www.teknoscape.com.au:80/eventguide/13194/Good_Vibrations_2010.html) · [Source 2](https://web.archive.org/web/20100101060606/http://www.gvf.com.au/Perth/) · [Source 3](http://ra.co/events/140946)
 
 ## Event Details
 
 Good Vibrations Festival 2010
 
-Claremont Showgrounds
-Sunday 14th February
+Claremont Showgrounds  
+Sunday 14th February  
 Tickets $139 +BF
 
 You wouldn‟t think it could get any bigger than 2009 … but we did it! Headlining are for 2010 are party starters BASEMENT JAXX, Grammy Award nominated DJ/Producer/Remixer ARMAND VAN HELDEN, powerhouse indie trio GOSSIP and iconic rapper BUSTA RHYMES. Legendary industry pioneers SALT-N-PEPA will take the stage as will, GVF alumni and #1 US DJ Z-TRIP, hot new rap contender KID CUDI, alongside the guys that started the hip hop anthem NAUGHTY BY NATURE. Also expect amazing sets from breakbeat luminaries PLUMP DJS, genre blending GYM CLASS HEROES, live Drum & Bass act and Rihanna collaborators CHASE & STATUS (Live), multi-tasker DAVE SEAMAN, talented turntablist DJ CRAZE, dirty house mix king CHUCKIE, awesome live act and party starters ART vs SCIENCE, big spender BASS KLEPH, vocalist SAM OBERNIK, and Oz killer queens of hip hop KILLAQUEENZ!
@@ -35,57 +37,57 @@ Spinderella has just been added to the line up to play a solo DJ set. Already pe
 
 With all shows SOLD OUT in 2009 and a MASSIVE line up for this February, get in quick for your tickets for Good Vibrations Festival 2010!
 
-Basement Jaxx
-Armand Van Helden
-Gossip
-Busta Rhymes
-Salt-N-Pepa
-Spindarella Solo DJ set
-Z-Trip
-Kid Cudi
-Naughty By Nature
-Plump DJs
-Gym Class Heroes
-Chase & Status Live
-Craze
-Dave Seaman
-Chuckie
-Art vs Science
-Bass Kleph
-Sam Obernik
+Basement Jaxx  
+Armand Van Helden  
+Gossip  
+Busta Rhymes  
+Salt-N-Pepa  
+Spindarella Solo DJ set  
+Z-Trip  
+Kid Cudi  
+Naughty By Nature  
+Plump DJs  
+Gym Class Heroes  
+Chase & Status Live  
+Craze  
+Dave Seaman  
+Chuckie  
+Art vs Science  
+Bass Kleph  
+Sam Obernik  
 KillaQueenz
 
 LOCAL PERTH LINEUP:
 
-Agent 86
-Bad Weather
-Ben Mac
-Charlie Bucket
-Death Disco
-Fdel (live)
-Hickey
-Kit Pop
-Mama Says Yes!
-Marty McFy
-Micah
-Mickey Juice
-Mind Electric
-Minx
-Randa & the Soul Kingdom
-Rekab
-Samrai
-Shazam
-Signal Drivers
-Steve Lind
-Tenzin
-Tim & Jean
-Total Knowledge
+Agent 86  
+Bad Weather  
+Ben Mac  
+Charlie Bucket  
+Death Disco  
+Fdel (live)  
+Hickey  
+Kit Pop  
+Mama Says Yes!  
+Marty McFy  
+Micah  
+Mickey Juice  
+Mind Electric  
+Minx  
+Randa & the Soul Kingdom  
+Rekab  
+Samrai  
+Shazam  
+Signal Drivers  
+Steve Lind  
+Tenzin  
+Tim & Jean  
+Total Knowledge  
 Wax Motif
 
-Tickets on sale NATIONALLY 9.00am local time, FRIDAY, 30 OCTOBER 2009 from:
-www.gvf.com.au (All shows)
-www.moshtix.com.au / 1300 GET TIX (438 849) and Moshtix outlets (All shows)
-www.ticketmaster.com.au / 136100 and Ticketmaster outlets (VIC)
+Tickets on sale NATIONALLY 9.00am local time, FRIDAY, 30 OCTOBER 2009 from:  
+www.gvf.com.au (All shows)  
+www.moshtix.com.au / 1300 GET TIX (438 849) and Moshtix outlets (All shows)  
+www.ticketmaster.com.au / 136100 and Ticketmaster outlets (VIC)  
 www.oztix.com / 1300 762 545 and
 
 ## Lineup

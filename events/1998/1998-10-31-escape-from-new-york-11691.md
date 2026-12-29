@@ -24,9 +24,9 @@ data_verified: true
 
 Club Night at The Globe Nightclub featuring George Morel, Millie, Rudy, Dave Jackson, Steve Mason, and Sonic.
 
-- Date: Saturday, 31 October 1998
-- Time: 9pm – 7am
-- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000
+- Date: Saturday, 31 October 1998  
+- Time: 9pm – 7am  
+- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000  
 - Age: 18+
 
 ## Lineup

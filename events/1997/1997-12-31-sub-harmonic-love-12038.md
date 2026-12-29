@@ -25,10 +25,10 @@ data_verified: true
 
 New Year's Eve 97/98 party across three rooms ("The Big Room", "The Lounge", and "The Chill") at Victoria Hall featuring Choice, Christian, Brother Bee, and Ondy.
 
-- Date: Wednesday, 31 December 1997 (NYE 97/98)
-- Time: 8:00 PM – dawn
-- Venue: Victoria Hall, 179 High Street, Fremantle
-- Arenas: The Big Room, The Lounge, The Chill
+- Date: Wednesday, 31 December 1997 (NYE 97/98)  
+- Time: 8:00 PM – dawn  
+- Venue: Victoria Hall, 179 High Street, Fremantle  
+- Arenas: The Big Room, The Lounge, The Chill  
 - Presented by: Awarehouse
 
 ## Lineup

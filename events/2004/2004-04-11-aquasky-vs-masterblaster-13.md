@@ -3,10 +3,12 @@ id: 13
 name: "Aquasky Vs Masterblaster"
 year: 2004
 date: "2004-04-11"
+event_type: "Club Night"
 venues:
   - "Ambar"
 promoters:
   - "Boomtick Events"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -15,6 +17,8 @@ data_verified: false
 - **Date:** Sunday April 11th 2004 • 22:00 — 06:00 (+1)
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
+- **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20081025142455/http://www.inthemix.com.au:80/events/reviews/14948/Aquasky_vs_Masterblaster_Ambar_Perth_120404)
 
 ## Event Details

@@ -3,10 +3,12 @@ id: 1499
 name: "Andy C & MC GQ \"Nightlife\" tour"
 year: 2006
 date: "2006-01-27"
+event_type: "Tour"
 venues:
   - "Metro City"
 promoters:
   - "Loaded Dice"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -15,13 +17,15 @@ data_verified: true
 ![Andy C & MC GQ "Nightlife" tour](../../assets/events/1499.jpg)
 
 - **Date:** Friday January 27th 2006 • 22:00 — 06:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Loaded Dice
+- **Type:** Tour
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20060313142118/http://www.teknoscape.com.au/eventguide/11415/Andy_C__and__MC_GQ.html)
 
 ## Event Details
 
-Loaded dice present...
+Loaded dice present...  
 Andy C & MC GQ "Nightlife" tour
 
 Bona-fide drum ‘n‘ bass royalty, there are few artist who’ve given more to the burgeoning scene than Andy C. In a car! eer spanning almost fifteen years, Andy’s seminal imprint Ram Records is recognised as having defined DnB, whilst his scorching-hot Djing skills saw him voted no.70 in DJ Mag’s coveted Top 100 for 2005 – an all-encompassing poll voted for by a staggering 123,933 people, with Andy consistently polling the highest out of the DnB massive.
@@ -38,8 +42,8 @@ Dubbed ‘The Executioner’ for his cut-throat mixing skills and kil! ler perfo
 
 Joining on his upcoming tour of Oz by MC GQ, a man voted no.1 MC at the Hardcore Awards and considered by many to have the best flow in the biz.
 
-Venue: Metros City
-Price: $50 + bf
+Venue: Metros City  
+Price: $50 + bf  
 Tickets: Planet Video, 78 Records, Mills, Dj Factory
 
 ## Lineup

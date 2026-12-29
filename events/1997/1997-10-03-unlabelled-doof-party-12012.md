@@ -20,9 +20,9 @@ data_verified: true
 
 Two-room doof party at Victoria Hall featuring Squidgy, Christian, Choice, Spak, Sam the Tipi Man, Jase From Outta Space, Lumukanda (live), Tobe-1, Sam & Bradidge, CSU (live), and Deredjeff (live).
 
-- Date: Friday, 3 October 1997
-- Time: 10:00 PM – late
-- Venue: Victoria Hall, 179 High Street, Fremantle
+- Date: Friday, 3 October 1997  
+- Time: 10:00 PM – late  
+- Venue: Victoria Hall, 179 High Street, Fremantle  
 - Arenas: Main Room, Chill out Room
 
 ## Lineup

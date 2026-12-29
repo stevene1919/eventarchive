@@ -26,8 +26,8 @@ data_verified: true
 
 Hardcore event by Light, Sound, Dance Productions at 82 Beaufort Street that was cancelled and postponed on the night; advertised lineup included Kevin, Dutchy, D'Sire, Style, Internatty, Menis, Sniper, Impakt, Izrael, and Freestyle.
 
-- Date: Saturday, 7 June 1997
-- Venue: 82 Beaufort Street, Perth
+- Date: Saturday, 7 June 1997  
+- Venue: 82 Beaufort Street, Perth  
 - Presented by: Virtuous Enterprises & Light, Sound, Dance Productions
 
 ## Lineup

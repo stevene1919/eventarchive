@@ -3,6 +3,7 @@ id: 7
 name: "Ministry of Sound: Sessions"
 year: 2004
 date: "2004-06-06"
+event_type: "Tour"
 venues:
   - "Metro City"
   - "Monkey Bar"
@@ -18,27 +19,28 @@ data_verified: true
 ![Ministry of Sound: Sessions](../../assets/events/7.jpg)
 
 - **Date:** Sunday June 6th 2004 • 22:00 — 06:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003); Monkey Bar (383 Murray Street, Perth WA 6000); Amplifier Bar (393 Murray Street, Perth WA 6000)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003); Monkey Bar (383 Murray Street, Perth WA 6000); Amplifier Bar (393 Murray Street, Perth WA 6000)
 - **Promoters:** Ministry of Sound
+- **Type:** Tour
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060913092529/http://www.teknoscape.com.au/eventguide/10227/MoS_Sessions.html) · [Source 2](https://perthmusic.com/dance?year=2004) · [Source 3](https://hutchosravepage.com/review2004.htm)
 
 ## Event Details
 
-mos sessions june 6th 
-Presented by Live; xBox; inthemix.com.au and bazook. 
-Club Nation Room (Metro City): 
+mos sessions june 6th  
+Presented by Live; xBox; inthemix.com.au and bazook.  
+Club Nation Room (Metro City):  
 DERRICK CARTER  
-INFUSION LIVE
-CHRIS FORTIER
+INFUSION LIVE  
+CHRIS FORTIER  
 plus James A; Adam Kelly vs. Clint Wiltshire; Warren 10 vs. Adam Kytka  
-Loaded Dice Room (Monkey Bar): 
-DJ HYPE and MC RAGE 
+Loaded Dice Room (Monkey Bar):  
+DJ HYPE and MC RAGE  
 plus Diamond D; Concept plus more tbc  
 and MC Assassin; X-sessiv  
-Mash-Up Room (Amplifier and Courtyard): 
+Mash-Up Room (Amplifier and Courtyard):  
 plus Dave Jackson; Mallinder; Lee Wilson; Declan  
-Tickets: $55+bf (earlybird $35+BF). 
+Tickets: $55+bf (earlybird $35+BF).  
 Venue: Metro City/Monkey Bar .
 
 ## Lineup

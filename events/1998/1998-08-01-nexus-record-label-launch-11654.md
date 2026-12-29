@@ -17,7 +17,7 @@ data_verified: true
 ![Nexus Record Label Launch](../../assets/events/11654.jpg)
 
 - **Date:** Saturday August 1st 1998 • 22:00
-- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth)
+- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
 - **Promoters:** Nexus
 - **Type:** Launch
 - **Age Restriction:** 18+
@@ -27,9 +27,9 @@ data_verified: true
 
 Launch at Players Nightclub featuring Will-E-Tell, Mr. Whippy, and Puff.
 
-- Date: Saturday, 1 August 1998
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth
-- Presented by: Nexus
+- Date: Saturday, 1 August 1998  
+- Venue: Players Nightclub, 207 Adelaide Terrace, Perth  
+- Presented by: Nexus  
 - Age: 18+
 
 ## Lineup

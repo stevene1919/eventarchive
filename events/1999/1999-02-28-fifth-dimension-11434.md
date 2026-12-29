@@ -17,7 +17,7 @@ data_verified: false
 ![Fifth Dimension](../../assets/events/11434.jpg)
 
 - **Date:** Sunday February 28th 1999 • 20:00 — 06:00 (+1)
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** The Asylum Group
 - **Type:** Club Night
 - **Age Restriction:** Licensed All Ages
@@ -27,9 +27,9 @@ data_verified: false
 
 Club Night at Gravity Nightclub featuring Welly, Mental, Freestyle, Greg Packer, Matt Dec, Rob Fender, and 9 more artists.
 
-- Date: Sunday, 28 February 1999
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
-- Presented by: The Asylum Group
+- Date: Sunday, 28 February 1999  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
+- Presented by: The Asylum Group  
 - Age: Licensed All Ages
 
 ## Lineup

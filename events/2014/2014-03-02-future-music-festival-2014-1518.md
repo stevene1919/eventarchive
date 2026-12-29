@@ -3,8 +3,12 @@ id: 1518
 name: "Future Music Festival 2014"
 year: 2014
 date: "2014-03-02"
+event_type: "Festival"
 venues:
   - "Arena Joondalup"
+promoters:
+  - "Future Entertainment"
+  - "Mellen Events"
 age_restriction: "18+"
 data_verified: true
 ---
@@ -15,15 +19,17 @@ data_verified: true
 
 - **Date:** Sunday March 2nd 2014 • 12:00 — 23:00
 - **Venue:** Arena Joondalup (Kennedya Drive, Joondalup, WA 6027)
+- **Promoters:** Future Entertainment, Mellen Events
+- **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Official](https://www.moshtix.com.au/v2/event/future-music-festival-2014-perth/68038?skin=483_fmf14&ref=68028) · [Facebook](https://www.facebook.com/events/242009982624308/) · [Source 1](https://web.archive.org/web/20131123104134/http://mellenevents.com:80/future-music-festival-2014-2878/) · [Source 2](https://www.thatfestivalsite.com/festival/Future%20Music%20Festival?year=2014&location=Arena+Joondalup%2C+Perth+WA)
 
 ## Event Details
 
-EVENT:	Future Music Festival 2014
-DATE:	Sunday 2 March, 2014
-VENUE:	Arena Joondalup
-TICKETS:	From futuremusicfestival.com.au
+EVENT: Future Music Festival 2014  
+DATE: Sunday 2 March, 2014  
+VENUE: Arena Joondalup  
+TICKETS: From futuremusicfestival.com.au  
 FUTURE MUSIC FESTIVAL SAFARI 2014
 
 FMFpresaleBannerPrepare to get Madagascar-azy as we unleash the first round artist line up for Future Music Festival (FMF) 2014! This epic expedition of Future Music Festival sees some of the biggest artists in the world today sharing the stage alongside the freshest new talent… get ready to see why FMF is still king of the jungle!
@@ -34,7 +40,7 @@ From Sahara sounds to jungle jams, we’ve drummed up an animal cracker of a lin
 
 The festival will also have a major focus on enhanced, state of the art audio and will deliver spine-tingling light shows and crystal clear sound, using new technologies such as audio mapping. In 2014 each and every punter will soak up their favourite artists loud and clear, no matter what stage they’re performing on or where they’re dancing!
 
-Please note: We play rain or shine. This is a licensed event. 
+Please note: We play rain or shine. This is a licensed event.  
 Over 18s only. Photo ID required. ROAR.
 
 www.futuremusicfestival.com.au
@@ -53,18 +59,6 @@ www.futuremusicfestival.com.au
 - `18:00–19:30` **Rudimental** [LIVE]
 - `19:30–21:00` **Cut Copy** [LIVE]
 - `21:00–22:00` **Phoenix** [LIVE]
-
-### FutureMusic Stage
-
-- `12:00–13:00` **Timmy Trumpet**
-- `13:00–14:00` **Martin Garrix**
-- `14:00–15:00` **R3hab**
-- `15:00–16:00` **Dada Life**
-- `16:00–17:15` **Kaskade**
-- `17:15–18:15` **Macklemore** B2B **Ryan Lewis** [LIVE]
-- `18:15–19:15` **Eric Prydz**
-- `19:15–20:45` **Hardwell**
-- `20:45–22:00` **deadmau5**
 
 ### Knife Party Present The Haunted House
 
@@ -103,17 +97,6 @@ www.futuremusicfestival.com.au
 - `18:30–20:00` **Luciano**
 - `20:00–22:00` **Sven Väth**
 
-### The Likes of You
-
-- `12:00–13:30` **Craig Hollywood** B2B **Bastian's Happy Flight** [VS]
-- `13:30–14:30` **Milanov** B2B **Cambourghini** [VS]
-- `14:30–15:30` **Allstate** B2B **Manimal** [VS]
-- `15:30–17:00` **Gorgon City**
-- `17:00–18:00` **Kaytranada**
-- `18:00–19:00` **Brodinski**
-- `19:00–20:45` **Paul Kalkbrenner**
-- `20:45–22:00` **Gesaffelstein** [LIVE]
-
 ### Foamarama
 
 - `12:00–12:45` **Shann**
@@ -128,6 +111,29 @@ www.futuremusicfestival.com.au
 - `19:30–20:15` **Gracie**
 - `20:15–21:00` **Peter Payne**
 - `21:00–22:00` **Death Disco**
+
+### FutureMusic Stage
+
+- `12:00–13:00` **Timmy Trumpet**
+- `13:00–14:00` **Martin Garrix**
+- `14:00–15:00` **R3hab**
+- `15:00–16:00` **Dada Life**
+- `16:00–17:15` **Kaskade**
+- `17:15–18:15` **Macklemore** B2B **Ryan Lewis** [LIVE]
+- `18:15–19:15` **Eric Prydz**
+- `19:15–20:45` **Hardwell**
+- `20:45–22:00` **deadmau5**
+
+### The Likes of You
+
+- `12:00–13:30` **Craig Hollywood** B2B **Bastian's Happy Flight** [VS]
+- `13:30–14:30` **Milanov** B2B **Cambourghini** [VS]
+- `14:30–15:30` **Allstate** B2B **Manimal** [VS]
+- `15:30–17:00` **Gorgon City**
+- `17:00–18:00` **Kaytranada**
+- `18:00–19:00` **Brodinski**
+- `19:00–20:45` **Paul Kalkbrenner**
+- `20:45–22:00` **Gesaffelstein** [LIVE]
 
 <details>
 <summary><strong>Legacy Lineup Text</strong></summary>

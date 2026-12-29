@@ -17,7 +17,7 @@ data_verified: false
 ![All Frinked Up (Part 1)](../../assets/events/11553.jpg)
 
 - **Date:** Saturday November 13th 1999 • 21:00 — 06:00 (+1)
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** Beechboro Crew
 - **Type:** Club Night
 - **Age Restriction:** 18+
@@ -27,9 +27,9 @@ data_verified: false
 
 Club Night at Gravity Nightclub featuring Fuxxy, Leif, Leroy, Menis, Kevin, Custom, and 3 more artists.
 
-- Date: Saturday, 13 November 1999
-- Venue: Gravity Nightclub, 105 Francis Street, Northbridge
-- Presented by: Beechboro Crew
+- Date: Saturday, 13 November 1999  
+- Venue: Gravity Nightclub, 105 Francis Street, Northbridge  
+- Presented by: Beechboro Crew  
 - Age: 18+
 
 ## Lineup

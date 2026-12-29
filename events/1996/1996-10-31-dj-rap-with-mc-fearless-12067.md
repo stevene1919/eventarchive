@@ -11,13 +11,14 @@ data_verified: true
 
 # DJ Rap with MC Fearless
 
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Type:** Club Night
-- **Links:** [Source](https://perthmusic.com/dance?year=1996)
+- **Links:** [Source 1](https://perthmusic.com/dance?year=1996) · [Source 2](https://web.archive.org/web/20100702063026/http://www.teknoscape.com.au/eventguide/11123/DJ_RAP_with_MC_Fearless.html)
 
 ## Event Details
 
 DJ Rap with MC Fearless — Thursday 31 October 1996
+
 - Venue: Gravity Nightclub, 105 Francis St, Northbridge
 
 ## Lineup

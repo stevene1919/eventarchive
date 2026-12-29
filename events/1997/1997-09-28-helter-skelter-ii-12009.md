@@ -22,7 +22,7 @@ data_verified: true
 
 Large-scale Helter Skelter rave featuring UK guests UFO, Ramos, Supreme, and DJ Slam (replacing Force & Styles) alongside Greg Packer, Kevin, Rob Fender, Kenny L, Kriece, NU23, and FaNaTiK (Live PA).
 
-- Date: Sunday, 28 September 1997
+- Date: Sunday, 28 September 1997  
 - Venue: The Embassy Ballroom, 240 Adelaide Terrace, Perth
 
 ## Lineup

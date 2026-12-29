@@ -8,6 +8,7 @@ venues:
   - "Rosemount Hotel"
 promoters:
   - "Teknoscape"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -19,6 +20,7 @@ data_verified: false
 - **Venue:** Rosemount Hotel (459 Fitzgerald Street, North Perth, WA 6006)
 - **Promoters:** Teknoscape
 - **Type:** Other
+- **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20110228041801/http://www.teknoscape.com.au/forums/archive/index.php/t-50977.html) · [Source 2](https://web.archive.org/web/20200318174917/http://rave.space.net.au/review2010.htm)
 
 ## Event Details

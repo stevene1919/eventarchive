@@ -9,6 +9,7 @@ venues:
 promoters:
   - "Awarehouse"
   - "Detour"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -17,17 +18,18 @@ data_verified: true
 ![Tsuyoshi Suzuki](../../assets/events/11709.jpg)
 
 - **Date:** Saturday December 26th 1998
-- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth)
+- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
 - **Promoters:** Awarehouse, Detour
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Club Night at Players Nightclub featuring Tsuyoshi Suzuki, JayD, Choice, Christian, Muse (AU), Big Mac, and Sneak_e.
 
-- Date: Saturday, 26 December 1998
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth
+- Date: Saturday, 26 December 1998  
+- Venue: Players Nightclub, 207 Adelaide Terrace, Perth  
 - Presented by: Awarehouse, Detour
 
 ## Lineup

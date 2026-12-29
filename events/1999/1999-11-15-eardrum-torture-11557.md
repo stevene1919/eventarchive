@@ -27,11 +27,11 @@ data_verified: false
 
 Club Night at Fuel Bar & Cafe featuring Kaotic Kid, Skeptik, John T, Berzerk, and Izrael.
 
-- Date: Monday, 15 November 1999
-- Time: 8pm – late
-- Venue: Fuel Bar & Cafe, 51 James Street, Northbridge, WA 6003
-- Presented by: Hardline Rekordingz
-- Entry: Free entry
+- Date: Monday, 15 November 1999  
+- Time: 8pm – late  
+- Venue: Fuel Bar & Cafe, 51 James Street, Northbridge, WA 6003  
+- Presented by: Hardline Rekordingz  
+- Entry: Free entry  
 - Age: 18+
 
 ## Lineup

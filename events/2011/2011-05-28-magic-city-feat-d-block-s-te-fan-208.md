@@ -3,11 +3,13 @@ id: 208
 name: "Magic City feat. D-Block & S-te-Fan"
 year: 2011
 date: "2011-05-28"
+event_type: "Tour"
 venues:
   - "Gilkisons Dance Studio"
 promoters:
   - "Boomtick Events"
   - "Loaded Dice"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -16,6 +18,8 @@ data_verified: true
 - **Date:** Saturday May 28th 2011 • 21:00 — 05:00 (+1)
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events, Loaded Dice
+- **Type:** Tour
+- **Age Restriction:** 18+
 
 ## Event Details
 

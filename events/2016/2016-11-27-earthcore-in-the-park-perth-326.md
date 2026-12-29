@@ -27,53 +27,68 @@ data_verified: true
 
 Earthcore in the Park - Perth
 
-music - arts - lifestyle - culture - experience
-Aaron Sim - www.earthcore.com.au/artists/aaron-sim
-Bliss - www.earthcore.com.au/artists/bliss
-Boombox Cartel - www.earthcore.com.au/artists/boombox-cartel
-Bryan Kearney - www.earthcore.com.au/artists/bryan-kearney
-Fred V & Grafix - www.earthcore.com.au/artists/fred-v-grafix
-Julian Jeweil - www.earthcore.com.au/artists/julian-jeweil
-LTJ Buken - www.earthcore.com.au/artists/ltj-bukem
-MC Tali - www.earthcore.com.au/artists/tali
-Chris Liberator - www.earthcore.com.au/artists/chris-liberator
-Coming Soon - www.earthcore.com.au/artists/coming-soon
-John 00 Fleming - www.earthcore.com.au/artists/john-oo-fleming
-Morten Granau - www.earthcore.com.au/artists/morten-granau
-Reorder - www.earthcore.com.au/artists/reorder
-Sean Tyas - www.earthcore.com.au/artists/seantyas
-Slam - www.earthcore.com.au/artists/slam
-Truth - www.earthcore.com.au/artists/truth
-Vini Vici - www.earthcore.com.au/artists/vini-vici
+music - arts - lifestyle - culture - experience  
+Aaron Sim - www.earthcore.com.au/artists/aaron-sim  
+Bliss - www.earthcore.com.au/artists/bliss  
+Boombox Cartel - www.earthcore.com.au/artists/boombox-cartel  
+Bryan Kearney - www.earthcore.com.au/artists/bryan-kearney  
+Fred V & Grafix - www.earthcore.com.au/artists/fred-v-grafix  
+Julian Jeweil - www.earthcore.com.au/artists/julian-jeweil  
+LTJ Buken - www.earthcore.com.au/artists/ltj-bukem  
+MC Tali - www.earthcore.com.au/artists/tali  
+Chris Liberator - www.earthcore.com.au/artists/chris-liberator  
+Coming Soon - www.earthcore.com.au/artists/coming-soon  
+John 00 Fleming - www.earthcore.com.au/artists/john-oo-fleming  
+Morten Granau - www.earthcore.com.au/artists/morten-granau  
+Reorder - www.earthcore.com.au/artists/reorder  
+Sean Tyas - www.earthcore.com.au/artists/seantyas  
+Slam - www.earthcore.com.au/artists/slam  
+Truth - www.earthcore.com.au/artists/truth  
+Vini Vici - www.earthcore.com.au/artists/vini-vici  
 Vitalic - www.earthcore.com.au/artists/vitalic
-+ more
-3 stages - fully licenced - 18 + only - bring id
-Sunday 27 November 2016
-Belvoir Amphitheatre - Perth - WA
-12pm - 11pm
-What is this universe that beckons beyond the darkness?
-What are these echoes, dancing in our waking?
-What is this creeping feeling that all in sight is not all to see?
-The lock turns, the bolt pulls back and the draft from the ethers comes forth.
-Passages and portals, wormholes and worlds conspire and combine.
-Crossed paths and woven notions dreaming of our future.
-Close now through the parting veil; colour and sound are leaping.
-The playthings are about, and revelry in our midst.
-There is a point of no return where ground zero meets it’s nexus.
-A frozen moment where time stops and world collide.
-Where places running parallel will, for a moment converge…
-A dazzling event horizon, that steadily rolls forward,
-Harbinger of a fantasy that for one day is made reality.
-tix
-SOLD OUT - super early bird
-SOLD OUT - early bird
-$115 + bf - first release
-$125 + bf - second release
-$150 + bf - general release
-Tickets on sale now @ www.outix.net/tickets/event/ecintheparkperth
+
++ more  
+3 stages - fully licenced - 18 + only - bring id  
+Sunday 27 November 2016  
+Belvoir Amphitheatre - Perth - WA  
+12pm - 11pm  
+What is this universe that beckons beyond the darkness?  
+What are these echoes, dancing in our waking?  
+What is this creeping feeling that all in sight is not all to see?  
+The lock turns, the bolt pulls back and the draft from the ethers comes forth.  
+Passages and portals, wormholes and worlds conspire and combine.  
+Crossed paths and woven notions dreaming of our future.  
+Close now through the parting veil; colour and sound are leaping.  
+The playthings are about, and revelry in our midst.  
+There is a point of no return where ground zero meets it’s nexus.  
+A frozen moment where time stops and world collide.  
+Where places running parallel will, for a moment converge…  
+A dazzling event horizon, that steadily rolls forward,  
+Harbinger of a fantasy that for one day is made reality.  
+tix  
+SOLD OUT - super early bird  
+SOLD OUT - early bird  
+$115 + bf - first release  
+$125 + bf - second release  
+$150 + bf - general release  
+Tickets on sale now @ www.outix.net/tickets/event/ecintheparkperth  
 www.earthcore.com.au/events/earthcore-in-the-park-perth
 
 ## Lineup
+
+### Basscore Stage
+
+- `12:00–12:40` **Kai Zen** B2B **Murdez** [B2B]
+- `12:40–13:20` **Blackfoul** B2B **High Power** [B2B]
+- `13:20–14:00` **Trillem Dafoe** B2B **Spokes** [B2B]
+- `14:00–14:45` **Yung Sly** B2B **Azura** [B2B]
+- `14:45–16:15` **LTJ Bukem** *(MC: Tali)*
+- `16:15–17:00` **Dubbla** B2B **Peter Payne B2B Slylies** [B2B]
+- `17:00–17:45` **Junglebuss** B2B **Gamma** [B2B]
+- `17:45–18:30` **Twerl**
+- `18:30–20:00` **Fred V & Grafix**
+- `20:00–21:30` **Truth**
+- `21:30–23:00` **Boombox Cartel**
 
 ### Hydra Stage
 
@@ -96,20 +111,6 @@ www.earthcore.com.au/events/earthcore-in-the-park-perth
 - `18:30–20:00` **John 00 Fleming**
 - `20:00–21:30` **Slam**
 - `21:30–23:00` **Vitalic**
-
-### Basscore Stage
-
-- `12:00–12:40` **Kai Zen** B2B **Murdez** [B2B]
-- `12:40–13:20` **Blackfoul** B2B **High Power** [B2B]
-- `13:20–14:00` **Trillem Dafoe** B2B **Spokes** [B2B]
-- `14:00–14:45` **Yung Sly** B2B **Azura** [B2B]
-- `14:45–16:15` **LTJ Bukem** *(MC: Tali)*
-- `16:15–17:00` **Dubbla** B2B **Peter Payne B2B Slylies** [B2B]
-- `17:00–17:45` **Junglebuss** B2B **Gamma** [B2B]
-- `17:45–18:30` **Twerl**
-- `18:30–20:00` **Fred V & Grafix**
-- `20:00–21:30` **Truth**
-- `21:30–23:00` **Boombox Cartel**
 
 ### Additional Artists
 

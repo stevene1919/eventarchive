@@ -3,10 +3,12 @@ id: 11380
 name: "ARMIN VAN BUUREN"
 year: 2009
 date: "2009-06-05"
+event_type: "Club Show"
 venues:
   - "Metro City"
 promoters:
   - "Mellen Events"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -15,16 +17,18 @@ data_verified: true
 ![ARMIN VAN BUUREN](../../assets/events/11380.jpg)
 
 - **Date:** Friday June 5th 2009 • 22:00 — 06:00 (+1)
-- **Venue:** Metro City (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Mellen Events
+- **Type:** Club Show
+- **Age Restriction:** 18+
 - **Links:** [Official](https://web.archive.org/web/20090611040632/http://www.mellenevents.com:80/event/armin_van_buuren)
 
 ## Event Details
 
 World's No. 1 DJ returns to Perth for a 4 HOUR SET - on a Friday night to a strictly capacity audience - Don’t Miss Out!
 
-ARMIN VAN BUUREN (HOLLAND) - 4 HOUR SET
-Supported by Matthew Dekay (Netherlands)
+ARMIN VAN BUUREN (HOLLAND) - 4 HOUR SET  
+Supported by Matthew Dekay (Netherlands)  
 Metro City, Perth - Friday 5 June 2009
 
 *SOLD OUT*

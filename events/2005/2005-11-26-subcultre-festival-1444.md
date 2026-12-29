@@ -3,6 +3,7 @@ id: 1444
 name: "Subcultre Festival"
 year: 2005
 date: "2005-11-26"
+event_type: "Festival"
 venues:
   - "Belmont Park Racecourse"
 promoters:
@@ -18,6 +19,7 @@ data_verified: true
 - **Date:** Saturday November 26th 2005 • 21:00 — 07:00 (+1)
 - **Venue:** Belmont Park Racecourse (Saintly Entrance, Burswood WA 6100)
 - **Promoters:** Loaded Dice
+- **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060914161602/http://www.teknoscape.com.au/eventguide/11346/Sub_Culture_Festival_.html) · [Source 2](https://web.archive.org/web/20080211120844/http://www.inthemix.com.au/forum/showthread.php?t=137333)
 
@@ -27,32 +29,32 @@ data_verified: true
 
 The full line-up and event details are as follows :
 
-Slinky -
-MAURO PICOTTO
-MARCO V
-BENJAMIN BATES
+Slinky -  
+MAURO PICOTTO  
+MARCO V  
+BENJAMIN BATES  
 DAVE LEA
 
-Renaissance -
-JAMES ZABIELA
-MARK FARINA
-CHRIS FORTIER
+Renaissance -  
+JAMES ZABIELA  
+MARK FARINA  
+CHRIS FORTIER  
 NIC FANCIULLI
 
-Automatic -
-BEN SIMS
+Automatic -  
+BEN SIMS  
 PHIL HARTNOLL (Orbital DJ Set)
 
-Loaded Dice -
-MOVING FUSION
-D-BRIDGE (Bad Company)
-SONIC
+Loaded Dice -  
+MOVING FUSION  
+D-BRIDGE (Bad Company)  
+SONIC  
 THE UPBEATS
 
-Brokedown Palace -
-PROPELLERHEADS DJ SET
-MJ COLE
-DEEKLINE
+Brokedown Palace -  
+PROPELLERHEADS DJ SET  
+MJ COLE  
+DEEKLINE  
 ILS
 
 Earlybird tickets are now on sale for $59 + bf from the usual outlets up to and including Friday October 14. The MoS and Subculture Fest Dbl Pax for $100 + bf are also now on sale at Planet Video and Mills Records. Subculture and NYD Double Pax will be on sale from October 10 for $110 + bf from Planet Video and Mills Records.
@@ -94,7 +96,7 @@ Earlybird tickets are now on sale for $59 + bf from the usual outlets up to and 
 - `22:30–23:30` **Boy**
 - `23:30–00:30` **Puff**
 - `00:30–03:30` **Ben Sims**
-- `03:30–05:30` **Phil Hartnoll**
+- `03:30–05:30` **Phil Hartnoll** [DJ Set]
 - `05:30–07:00` **Cee** B2B **Clint Wiltshire** [VS]
 
 ### Brokedown Palace Arena

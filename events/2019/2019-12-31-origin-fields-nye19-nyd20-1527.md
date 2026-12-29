@@ -6,6 +6,8 @@ date: "2019-12-31"
 event_type: "Festival"
 venues:
   - "Wellington Square"
+promoters:
+  - "Origin"
 age_restriction: "18+"
 data_verified: true
 ---
@@ -16,98 +18,100 @@ data_verified: true
 
 - **Date:** Tuesday December 31st 2019 — Wednesday January 1st 2020 (2 days)
 - **Venue:** Wellington Square (Wellington Street, East Perth, WA 6004)
+- **Promoters:** Origin
 - **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Facebook](https://www.facebook.com/events/716127205506431/)
 
 ## Event Details
 
-FINAL TICKETS ️
-➡️ www.originfields.me/Tickets ⬅️
-TICKET UPGRADES
-➡️ www.originfields.me/how-to-upgrade ⬅️
-#OriginFields
-NYE + NYD
-Wellington Square, Perth 🗺
-⏳ Event running times ⏳
-NYE - 3pm-1am
-NYD - 4pm-11pm
-...............................................................................
-Bringing you a diverse line-up of the biggest acts from Australia and around the world over Two Days on New Years Eve & New Years Day!
-🎇 NYE LINEUP 🎇
-(Tiered in Alphabetical Order)
-TYLER, THE CREATOR
-ELLA MAI
-GOLDEN FEATURES
-RL GRIME
-SKEPTA
-ANDY C
-BENNY L
-CHRIS LAKE
-FLUX PAVILION
-FUNTCASE
-GUNNA
-HARRIET JAXXON
-IAMDDB
-KINGS OF THE ROLLERS
-LASTLINGS
-NOISIA [DJ SET]
-RICH VALENTINE
-SAVAGE SOCIETY (BLANKFACE, BLOODTHINNERZ, DECIMATE)
-SHORELINE MAFIA
-SULLIVAN KING
-SKEPSIS & BRU-C
-SNAKEHIPS
-SULLIVAN KING
-TOKIMONSTA
-UZ
-YBN CORDAE
-🔥 NYD LINEUP 🔥
-(Tiered in Alphabetical Order)
-RÜFÜS DU SOL
-JAUZ
-SHOCKONE [LIVE]
-THE VERONICAS
-WHAT SO NOT
-BLACKBEAR
-CUB SPORT
-CULTURE SHOCK
-FRICTION & LINGUISTICS
-HOBO JOHNSON & THE LOVEMAKERS
-JORDAN BRANDO
-LION BABE
-MALLRAT
-MONXX
-MOTEZ
-SUB FOCUS & DIMENSION
-WILLARIS. K
-...............................................................................
-Our new venue means more space for fun stuff 🎢🍸🎧🌴
-Including…
-Club Humble. Silent Disco
-Specialty Bars - Redbull, Smirnoff Fusion Garden, NDA and more
-Speakeasy Karaoke
-Amazing food vendors
-Palace Arcade Pop-up
-Pamper Oasis
+FINAL TICKETS ️  
+➡️ www.originfields.me/Tickets ⬅️  
+TICKET UPGRADES  
+➡️ www.originfields.me/how-to-upgrade ⬅️  
+#OriginFields  
+NYE + NYD  
+Wellington Square, Perth 🗺  
+⏳ Event running times ⏳  
+NYE - 3pm-1am  
+NYD - 4pm-11pm  
+...............................................................................  
+Bringing you a diverse line-up of the biggest acts from Australia and around the world over Two Days on New Years Eve & New Years Day!  
+🎇 NYE LINEUP 🎇  
+(Tiered in Alphabetical Order)  
+TYLER, THE CREATOR  
+ELLA MAI  
+GOLDEN FEATURES  
+RL GRIME  
+SKEPTA  
+ANDY C  
+BENNY L  
+CHRIS LAKE  
+FLUX PAVILION  
+FUNTCASE  
+GUNNA  
+HARRIET JAXXON  
+IAMDDB  
+KINGS OF THE ROLLERS  
+LASTLINGS  
+NOISIA [DJ SET]  
+RICH VALENTINE  
+SAVAGE SOCIETY (BLANKFACE, BLOODTHINNERZ, DECIMATE)  
+SHORELINE MAFIA  
+SULLIVAN KING  
+SKEPSIS & BRU-C  
+SNAKEHIPS  
+SULLIVAN KING  
+TOKIMONSTA  
+UZ  
+YBN CORDAE  
+🔥 NYD LINEUP 🔥  
+(Tiered in Alphabetical Order)  
+RÜFÜS DU SOL  
+JAUZ  
+SHOCKONE [LIVE]  
+THE VERONICAS  
+WHAT SO NOT  
+BLACKBEAR  
+CUB SPORT  
+CULTURE SHOCK  
+FRICTION & LINGUISTICS  
+HOBO JOHNSON & THE LOVEMAKERS  
+JORDAN BRANDO  
+LION BABE  
+MALLRAT  
+MONXX  
+MOTEZ  
+SUB FOCUS & DIMENSION  
+WILLARIS. K  
+...............................................................................  
+Our new venue means more space for fun stuff 🎢🍸🎧🌴  
+Including…  
+Club Humble. Silent Disco  
+Specialty Bars - Redbull, Smirnoff Fusion Garden, NDA and more  
+Speakeasy Karaoke  
+Amazing food vendors  
+Palace Arcade Pop-up  
+Pamper Oasis  
 More trees and shade
 
-+ Introducing for the first time this year...
-ORIGIN WORLD - Our on-site Mini Carnival
-🎡 Wave Swinger
-🎟️ Nitro
-🚗 Bumper Cars
-✨ Cliff Hanger
-🔮 Fortune Teller
++ Introducing for the first time this year...  
+ORIGIN WORLD - Our on-site Mini Carnival  
+🎡 Wave Swinger  
+🎟️ Nitro  
+🚗 Bumper Cars  
+✨ Cliff Hanger  
+🔮 Fortune Teller  
 🎪 Roaming circus performers
-+ a few extra surprises 😉
-...............................................................................
-Origin Fields is proudly WA owned and operated.
-Our mission is to bring some of the worlds best artists to the most isolated city in the world to bring in the new year!
-CONNECT WITH US
-Website: www.originfields.com.au
-Facebook: Origin Fields
-Instagram: @originfields
+
++ a few extra surprises 😉  
+...............................................................................  
+Origin Fields is proudly WA owned and operated.  
+Our mission is to bring some of the worlds best artists to the most isolated city in the world to bring in the new year!  
+CONNECT WITH US  
+Website: www.originfields.com.au  
+Facebook: Origin Fields  
+Instagram: @originfields  
 Origin Fields is strictly 18+ Event, Security reserves the right to refuse entry on the day
 
 ## Lineup

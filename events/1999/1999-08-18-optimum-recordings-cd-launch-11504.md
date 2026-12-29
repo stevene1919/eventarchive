@@ -25,10 +25,10 @@ data_verified: false
 
 Launch at Fuel Bar & Cafe featuring Mallinder, Sardi, and Klay.
 
-- Date: Wednesday, 18 August 1999
-- Venue: Fuel Bar & Cafe, 51 James Street, Northbridge, WA 6003
-- Presented by: Optimum Recordings
-- Entry: $7
+- Date: Wednesday, 18 August 1999  
+- Venue: Fuel Bar & Cafe, 51 James Street, Northbridge, WA 6003  
+- Presented by: Optimum Recordings  
+- Entry: $7  
 - Age: 18+
 
 ## Lineup

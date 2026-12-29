@@ -26,29 +26,29 @@ data_verified: true
 
 ## Event Details
 
-Science Fiction NYE
+Science Fiction NYE  
 Monday 31st December 2001
 
-MAIN ROOM:
-Dave Seaman [UK/Renaissance]‚ Sister Bliss [UK/Faithless]‚ Infusion LIVE
+MAIN ROOM:  
+Dave Seaman [UK/Renaissance]‚ Sister Bliss [UK/Faithless]‚ Infusion LIVE  
 Plus: Chad D‚ Warren 10‚ Boy‚ Kriece
 
-METALHEADS/LOADED DICE DRUM’N’BASS ROOM:
-DJ Storm [UK]‚ Randall [UK] and MC Rage
+METALHEADS/LOADED DICE DRUM’N’BASS ROOM:  
+DJ Storm [UK]‚ Randall [UK] and MC Rage  
 plus exclusive local DJ’s: Greg Packer‚ Diamond D‚ B’Jam‚ Mystique and MC’s: Jay Rippa‚ Sinista‚ Mastermynd
 
-33 AND 1/3 BREAKS SPACE:
-Freq Nasty [UK]‚ Ten-Sui [UK]
+33 AND 1/3 BREAKS SPACE:  
+Freq Nasty [UK]‚ Ten-Sui [UK]  
 Plus: Smoulder‚ Dirty White Boys‚ Echoic
 
-PLASTIK TECHNO SPACE:
-Jay Denham [USA]‚ Eric Powell [UK/Bush]
+PLASTIK TECHNO SPACE:  
+Jay Denham [USA]‚ Eric Powell [UK/Bush]  
 Plus: Mrw‚ Puff‚ Troy‚ Essx
 
-33 AND 1/3 BREAKS SPACE:
+33 AND 1/3 BREAKS SPACE:  
 Clay‚ Adrian Sardi‚ Mike L‚ Elle Rollo‚ Dan the Man
 
-Tickets: $70+BF up to Dec 9 thereafter $80+BF.
+Tickets: $70+BF up to Dec 9 thereafter $80+BF.  
 Venue: Belmont Racecourse
 
 ## Lineup

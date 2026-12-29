@@ -6,6 +6,7 @@ date: "1998-12-31"
 event_type: "Club Night"
 venues:
   - "Gravity Nightclub"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -14,15 +15,16 @@ data_verified: true
 ![Alice in DC's Land / Stingin The Tail 6](../../assets/events/11711.jpg)
 
 - **Date:** Thursday December 31st 1998
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Club Night at Gravity Nightclub featuring Steve Mason, Welly, Saul Bliss, and Dazz K.
 
-- Date: Thursday, 31 December 1998
+- Date: Thursday, 31 December 1998  
 - Venue: Gravity Nightclub, 105 Francis Street, Northbridge
 
 ## Lineup

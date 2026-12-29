@@ -8,6 +8,7 @@ venues:
   - "Heirisson Island"
 promoters:
   - "Jam Music"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -19,6 +20,7 @@ data_verified: true
 - **Venue:** Heirisson Island (East Perth, WA 6004)
 - **Promoters:** Jam Music
 - **Type:** Festival
+- **Age Restriction:** 18+
 - **Links:** [Source 1](https://ra.co/events/68247) · [Source 2](https://web.archive.org/web/20090221154038/http://www.teknoscape.com.au/eventguide/12598/Good_Vibrations_Festival_2009.html)
 
 ## Event Details
@@ -27,26 +29,26 @@ Good Vibrations Festival is approaching its 6th year this February and has becom
 
 Good Vibrations Festival 2009
 
-Fatboy Slim
-The Presets
-The Roots
-Deadmau5
-The Pharcyde (original line up)
+Fatboy Slim  
+The Presets  
+The Roots  
+Deadmau5  
+The Pharcyde (original line up)  
 Sam Sparro
 
-Roni Size Reprazent
-Chromeo
-Stanton Warriors
-The Potbelleez
-Kid Kenobi & MC Shureshock
+Roni Size Reprazent  
+Chromeo  
+Stanton Warriors  
+The Potbelleez  
+Kid Kenobi & MC Shureshock  
 Micky Slim
 
 Yelle
 
-Wale
-The Cuban Brothers
-Miami Horror
-Rico Tubbs
+Wale  
+The Cuban Brothers  
+Miami Horror  
+Rico Tubbs  
 Mike Relm
 
  Hosted by your master of ceremonies Supernatural

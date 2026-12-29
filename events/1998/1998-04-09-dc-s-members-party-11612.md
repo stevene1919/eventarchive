@@ -6,22 +6,24 @@ date: "1998-04-09"
 event_type: "Club Night"
 venues:
   - "Gravity Nightclub"
+age_restriction: "18+"
 data_verified: true
 ---
 
 # DC's Members Party
 
 - **Date:** Thursday April 9th 1998 • 21:00 — 03:00 (+1)
-- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details
 
 Club Night at Gravity Nightclub featuring Hutcho, Freestyle, Leroy, and Menis.
 
-- Date: Thursday, 9 April 1998
-- Time: 9pm – 10pm
+- Date: Thursday, 9 April 1998  
+- Time: 9pm – 10pm  
 - Venue: Gravity Nightclub, 105 Francis Street, Northbridge
 
 ## Lineup

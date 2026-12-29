@@ -3,6 +3,7 @@ id: 237
 name: "Forbidden Society Recordings: Australian Tour (Sydney)"
 year: 2013
 date: "2013-12-07"
+event_type: "Tour"
 venues:
   - "Sydney"
 age_restriction: "18+"
@@ -13,6 +14,7 @@ data_verified: false
 
 - **Date:** Saturday December 7th 2013 • 22:00 — 04:00 (+1)
 - **Venue:** Sydney (Sydney, NSW)
+- **Type:** Tour
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20131204234505/http://www.inthemix.com.au:80/whatson/sydney/event/75382/Forbidden_Society_Recordings_Australia_Tour)
 

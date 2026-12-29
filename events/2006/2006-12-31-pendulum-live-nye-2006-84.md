@@ -3,6 +3,7 @@ id: 84
 name: "Pendulum Live (NYE 2006)"
 year: 2006
 date: "2006-12-31"
+event_type: "Festival"
 venues:
   - "Belvoir Amphitheatre"
 promoters:
@@ -16,20 +17,21 @@ data_verified: true
 - **Date:** Sunday December 31st 2006 • 18:00 — 02:00 (+1)
 - **Venue:** Belvoir Amphitheatre (1177 Great Northern Highway, Upper Swan WA 6069)
 - **Promoters:** Trafik
+- **Type:** Festival
 - **Age Restriction:** 18+
-- **Links:** [Source](https://tranzfusion.net/articles/2006/NYE_SET_TIMES_Pendulum_(live)_@_Belvoir_Amphitheatre)
+- **Links:** [Source 1](https://tranzfusion.net/articles/2006/NYE_SET_TIMES_Pendulum_(live)_@_Belvoir_Amphitheatre) · [Source 2](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11690/Pendulum_Live.html)
 
 ## Event Details
 
-Pendulum Live @ Belvoir  NEW YEARS EVE 2006 
+Pendulum Live @ Belvoir  NEW YEARS EVE 2006
 
-PENDULUM (LIVE) 
-GROOVERIDER
-THE NEXT MEN & DYNAMITE MC
-CHASE & STATUS 
-MC VERSE
-DOWNSYDE
-SHOCKONE  
+PENDULUM (LIVE)  
+GROOVERIDER  
+THE NEXT MEN & DYNAMITE MC  
+CHASE & STATUS  
+MC VERSE  
+DOWNSYDE  
+SHOCKONE
 
 SUNDAY 31ST DECEMBER  BELVOIR AMPHITHEATRE (18+ Only)
 

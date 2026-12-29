@@ -3,6 +3,7 @@ id: 46
 name: "Ministry of Sound Hard NRG"
 year: 2005
 date: "2005-03-27"
+event_type: "Tour"
 venues:
   - "Amplifier Bar"
   - "Monkey Bar"
@@ -18,56 +19,57 @@ data_verified: true
 - **Date:** Sunday March 27th 2005 • 21:00 — 06:00 (+1)
 - **Venue:** Amplifier Bar (393 Murray Street, Perth WA 6000); Monkey Bar (383 Murray Street, Perth WA 6000)
 - **Promoters:** Cybergroove, The DJ Factory
+- **Type:** Tour
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060914162944/http://www.teknoscape.com.au/eventguide/11204/Ministry_of_Sound_Hard_NRG-_The_Tour_-_27_Mar.html) · [Source 2](https://web.archive.org/web/20080212192758/http://www.inthemix.com.au/forum/showthread.php?t=137333&page=2) · [Source 3](https://web.archive.org/web/20050315163048/http://www.inthemix.com.au/whatson/show/19577/) · [Source 4](https://web.archive.org/web/20050722023247/http://www.teknoscape.com.au/forums/archive/index.php/t-18496.html) · [Source 5](https://web.archive.org/web/20050308021156/http://www.cybergroove.com.au/index.php?action=expand&id=56)
 
 ## Event Details
 
-Presented By:
+Presented By:  
 Cybergroove & The Dj Factory
 
-MINISTRY OF SOUND HARD NRG
-THE TOUR - EASTER EDITION
-Monkey Bar Entertainment Complex
-Sunday, March 27 2005
+MINISTRY OF SOUND HARD NRG  
+THE TOUR - EASTER EDITION  
+Monkey Bar Entertainment Complex  
+Sunday, March 27 2005  
 9pm to 6am
 
-Hard Nrg Arena:
-THRILLSEEKERS (UK)
-ALPHAZONE (GERMANY)
-JOHN FERRIS (MOS HARD NRG)
-SCOTT ALERT (HARD KANDY)
-Kenny L (2004 ITM Technics no.1 WA Dj)
-Dr Willis (CYBERGROOVE)
-John Paul
-Jon Noonan v Deejay V
+Hard Nrg Arena:  
+THRILLSEEKERS (UK)  
+ALPHAZONE (GERMANY)  
+JOHN FERRIS (MOS HARD NRG)  
+SCOTT ALERT (HARD KANDY)  
+Kenny L (2004 ITM Technics no.1 WA Dj)  
+Dr Willis (CYBERGROOVE)  
+John Paul  
+Jon Noonan v Deejay V  
 Big John v Nato
 
-The DJ Factory DnB Arena:
-Frantik
-Rufkut
-MK1
-Mystique
-Sardi
-Versetyle
-Static v Rregula
-Alexis B
+The DJ Factory DnB Arena:  
+Frantik  
+Rufkut  
+MK1  
+Mystique  
+Sardi  
+Versetyle  
+Static v Rregula  
+Alexis B  
 MC Assassin
 
-Tribal House & Techno Arena:
-Riki
-Ferdi
-Slade
-Adam Kelly v Anton
-Puff
-Damian Porter
-J-Dubs
-Leon M
+Tribal House & Techno Arena:  
+Riki  
+Ferdi  
+Slade  
+Adam Kelly v Anton  
+Puff  
+Damian Porter  
+J-Dubs  
+Leon M  
 Andrew Utting
 
-Tickets:
-$32 +bf. More on the door (if not sold out prior)
-Outlets: The DJ Factory & Planet Video.
+Tickets:  
+$32 +bf. More on the door (if not sold out prior)  
+Outlets: The DJ Factory & Planet Video.  
 ** TICKETS ON SALE MONDAY 28TH FEBRUARY**
 
 ## Lineup

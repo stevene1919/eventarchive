@@ -20,10 +20,11 @@ data_verified: true
 ## Event Details
 
 Further... The Leary Legacy — Friday 28 June 1996
-- Venue: TBA (Phone 385-2014 on the day)
-- Promoter: EMAS
-- Entry: 0 members / 5 general public (presale from Central Station, Mills, Atrocity and Da Da's; more on the door)
-- Notes: Tribute night of psychedelic breakbeat and trance for Timothy Leary. Environment by UK party designer Sam Bell, live video mixing by Eyestorm Video, full intelligent lighting display, Turbosound PA. Sponsored by Central Station, Jolt Cola, RTR-FM and UWA Guild of Undergrads.
+
+- Venue: TBA (Phone 385-2014 on the day)  
+- Promoter: EMAS  
+- Entry: 0 members / 5 general public (presale from Central Station, Mills, Atrocity and Da Da's; more on the door)  
+- Notes: Tribute night of psychedelic breakbeat and trance for Timothy Leary. Environment by UK party designer Sam Bell, live video mixing by Eyestorm Video, full intelligent lighting display, Turbosound PA. Sponsored by Central Station, Jolt Cola, RTR-FM and UWA Guild of Undergrads.  
 - DJ Styles: Dan The Man (Trip Hop & Acid House), Krank (Hardstep & Bouncy Jungle), Tom C (Ambient & Jazzy Jungle), KL (Detroit & Acid House), Ondy (Ambient Trance); Live PAs: CSU, Sensory Overload.
 
 ## Lineup

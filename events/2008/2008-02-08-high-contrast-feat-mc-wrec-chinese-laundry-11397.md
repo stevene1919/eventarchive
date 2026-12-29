@@ -6,6 +6,7 @@ date: "2008-02-08"
 event_type: "Club Night"
 venues:
   - "Chinese Laundry"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -14,6 +15,7 @@ data_verified: false
 - **Date:** Friday February 8th 2008 • 22:00 — 06:00 (+1)
 - **Venue:** Chinese Laundry (111 Sussex Street, Sydney, NSW 2000)
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20080111103735/http://www.inthemix.com.au:80/news/aust/35843/High_Contrast_rolls_into_Break_Inn_for_some_sideshow_action) · [Source 2](https://web.archive.org/web/20080214234329/http://www.inthemix.com.au:80/events/reviews/36347/Break_Inn_feat_High_Contrast_Chinese_Laundry_Sydney_080208)
 
 ## Event Details

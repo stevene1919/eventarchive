@@ -27,27 +27,27 @@ data_verified: false
 
 Beastie Boys, Jurassic 5, Timo Maas, Cassius, Nightmares on Wax, Desyn Masiello, Rahzel, DJ Yoda, Cut Copy, Ursula 1000, London Elektricity, Fort Knox Five & Thunderball, DJ Dan, Kraak & Smaak, Cicada
 
-Local artists confirmed for Perth:
-Fdel, Sunshine Brothers, Nick Sheppard, T-Mac, Tony Bridson, Fat Fluid, James A & Declan, Diamond D, Adam Kytka, Micah, Cooker,  Roc Riley, Dave Jackson, Lachsteady, General Justice, Marty Mcfly, Deruki
+Local artists confirmed for Perth:  
+Fdel, Sunshine Brothers, Nick Sheppard, T-Mac, Tony Bridson, Fat Fluid, James A & Declan, Diamond D, Adam Kytka, Micah, Cooker,  Roc Riley, Dave Jackson, Lachsteady, General Justice, Marty Mcfly, Deruki  
 Share
 
-GOOD VIBRATIONS FESTIVAL 07 TICKET OUTLETS
-www.goodvibrationsfestival.com.au
-www.ticketmaster.com.au
-Mills Records 22 Adelaide St, Freemantle
-78 Records 914 Hay St, Perth
-Planet Video Cnr Beaufont & Walcott Streets, Mt Lawley
-Live Clothing Shop 12 Westfield Galleria, Collier Rd Morley
-Live Clothing Shop 148, Whitfords Shopping Centre, Whitfords Ave, Whitfords
-Live Clothing 5 Bayview Terrace Claremont
-Live Clothing Shop 103 Karrinyup Shopping Centre Karrinyup Rd Karrinyup
-Live Clothing Shop 48 Garden City Shopping Centre, Booragoon
-Live Clothing Shop A45 Harbour Town, Wellington St, West Perth
-Swell Sounds 124 Brussell Highway Margaret Highway, Margaret River
-Vibes Clothing 278B York St, Albany WA
-Geraldton CD Centre 88 Marine Tce, Geraldton
-Event admin
-Update this event
+GOOD VIBRATIONS FESTIVAL 07 TICKET OUTLETS  
+www.goodvibrationsfestival.com.au  
+www.ticketmaster.com.au  
+Mills Records 22 Adelaide St, Freemantle  
+78 Records 914 Hay St, Perth  
+Planet Video Cnr Beaufont & Walcott Streets, Mt Lawley  
+Live Clothing Shop 12 Westfield Galleria, Collier Rd Morley  
+Live Clothing Shop 148, Whitfords Shopping Centre, Whitfords Ave, Whitfords  
+Live Clothing 5 Bayview Terrace Claremont  
+Live Clothing Shop 103 Karrinyup Shopping Centre Karrinyup Rd Karrinyup  
+Live Clothing Shop 48 Garden City Shopping Centre, Booragoon  
+Live Clothing Shop A45 Harbour Town, Wellington St, West Perth  
+Swell Sounds 124 Brussell Highway Margaret Highway, Margaret River  
+Vibes Clothing 278B York St, Albany WA  
+Geraldton CD Centre 88 Marine Tce, Geraldton  
+Event admin  
+Update this event  
 Last updated
 
 ## Lineup

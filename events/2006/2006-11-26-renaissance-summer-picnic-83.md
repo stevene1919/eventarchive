@@ -3,8 +3,12 @@ id: 83
 name: "Renaissance Summer Picnic"
 year: 2006
 date: "2006-11-26"
+event_type: "Festival"
 venues:
   - "Belvoir Amphitheatre"
+promoters:
+  - "Delirium"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -12,13 +16,16 @@ data_verified: false
 
 - **Date:** Sunday November 26th 2006 • 12:00 — 23:00
 - **Venue:** Belvoir Amphitheatre (1177 Great Northern Highway, Upper Swan WA 6069)
-- **Links:** [Source 1](https://web.archive.org/web/20080212192758/http://www.inthemix.com.au/forum/showthread.php?t=137333&page=2) · [Source 2](https://web.archive.org/web/20071114055019/http://www.inthemix.com.au:80/whatson/event/33422/Renaissance_Summer_Picnic)
+- **Promoters:** Delirium
+- **Type:** Festival
+- **Age Restriction:** 18+
+- **Links:** [Source 1](https://web.archive.org/web/20080212192758/http://www.inthemix.com.au/forum/showthread.php?t=137333&page=2) · [Source 2](https://web.archive.org/web/20071114055019/http://www.inthemix.com.au:80/whatson/event/33422/Renaissance_Summer_Picnic) · [Source 3](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11655/Renaissance_Summer_Picnic.html)
 
 ## Event Details
 
-Renaissance Summer Picnic
-Sunday Nov 26 - 12 miday to 11pm
-Belvoir Ampitheatre  
+Renaissance Summer Picnic  
+Sunday Nov 26 - 12 miday to 11pm  
+Belvoir Ampitheatre
 
 Get set for Renaissance first outdoor show in Perth as they let loose  with a huge line-up over two stages at the legendary Belvoir Ampitheatre.  Set to feature is Carl Cox, Derrick Carter, Lyrics Born Live, Pigeon J
 

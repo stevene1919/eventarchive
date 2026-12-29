@@ -27,9 +27,9 @@ data_verified: true
 
 Club Night at The Jackal Nightclub featuring MikeKola, Greg Packer, Hutcho, Rob Fender, Dutchy, Kevin, Karnage, and Blackout.
 
-- Date: Friday, 14 August 1998
-- Venue: The Jackal Nightclub, 230 William Street, Northbridge, WA 6003
-- Presented by: Invurt
+- Date: Friday, 14 August 1998  
+- Venue: The Jackal Nightclub, 230 William Street, Northbridge, WA 6003  
+- Presented by: Invurt  
 - Age: 18+
 
 ## Lineup
