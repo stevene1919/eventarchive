@@ -7,14 +7,18 @@ venues:
   - "Heat Nightclub"
 promoters:
   - "XS Productions"
+age_restriction: "18+"
 data_verified: false
 ---
 
 # Stimulant DJ’s – DJ Brisk
 
+![Stimulant DJ’s – DJ Brisk](../../assets/events/14033.gif)
+
 - **Date:** Friday May 9th 2003
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** XS Productions
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100405232352/http://www.teknoscape.com.au/events/past03.html)
 
 ## Event Details

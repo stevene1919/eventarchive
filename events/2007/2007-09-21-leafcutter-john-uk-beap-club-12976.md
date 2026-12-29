@@ -26,3 +26,10 @@ The full BEAP Club program, featuring electronica from Australia and beyond, can
 BEAP CLUB PROGRAM GUIDE
 
 - Source: Teknoscape eventguide #12059
+
+## Lineup
+
+- **Leafcutter John**
+- **M Rosner**
+- **Sanso-Xtro**
+- **Sebastien Roux**

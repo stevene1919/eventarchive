@@ -23,3 +23,7 @@ Cost: $15 / $20
 Organizer: Tick Tock
 
 - Source: Teknoscape WordPress Calendar (2012-03-09)
+
+## Lineup
+
+- **Bonobo**

@@ -39,3 +39,9 @@ moshtix.com.au, (1300 get tix)
 and all moshtix outlets.
 
 - Source: Teknoscape eventguide #12747
+
+## Lineup
+
+- **Pedro**
+- **Raresh**
+- **Rhadoo**

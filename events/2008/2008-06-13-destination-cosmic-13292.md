@@ -56,3 +56,13 @@ Destination? Cosmic
 and hope you enjoy your night.
 
 - Source: Teknoscape eventguide #12438
+
+## Lineup
+
+- **Fizz**
+- **Garnt**
+- **Jusi**
+- **Karlsav**
+- **Richard Lee**
+- **Signal Drivers**
+- **Skoobz**

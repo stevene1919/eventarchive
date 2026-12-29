@@ -12,7 +12,7 @@ data_verified: false
 
 # Habitat presents Martinez
 
-- **Date:** Friday July 6th 2007
+- **Date:** Friday July 6th 2007 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Habitat
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11948/Habitat_presents_Martinez.html)
@@ -34,3 +34,7 @@ Entry is $20 / $10 b4 11.30 / $10 loyalty (door sales only)
 Doors open 10pm
 
 - Source: Teknoscape eventguide #11948
+
+## Lineup
+
+- **Martinez**

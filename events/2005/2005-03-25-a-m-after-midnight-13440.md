@@ -31,3 +31,10 @@ http://www.thesapphirebar.com.au
 ph: (08) 9380 4470
 
 - Source: Teknoscape eventguide #11203
+
+## Lineup
+
+- **Adam Kelly**
+- **Anton Lord**
+- **Max Landy**
+- **Nicolas Vautier**

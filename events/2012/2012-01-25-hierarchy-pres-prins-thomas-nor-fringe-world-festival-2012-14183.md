@@ -26,3 +26,7 @@ As you can see Prins Thomas has all the right ingredients one looks for in a DJ:
 Tickets are extremely limited and can be purchased from the FRINGE WORLD website:
 
 - Source: Teknoscape WordPress Calendar (2012-01-25)
+
+## Lineup
+
+- **Prins Thomas**

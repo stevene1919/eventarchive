@@ -25,3 +25,8 @@ LTJ Bukem & MC Conrad return for a special intimate show at Shape Nightclub.
 Tickets out now - be fast to avoid disappointment.
 
 - Source: Teknoscape eventguide #12332
+
+## Lineup
+
+- **LTJ Bukem**
+- **MC Conrad**

@@ -35,3 +35,8 @@ After the phenomenal success of Clubber’s Guide to 2007 Clubbers Guide returns
 This has been a huge year for Hook n Sling with his Kid Kenobi collaboration “The Bump” receiving an ARIA Award nomination, he mixed UK comp
 
 - Source: Teknoscape eventguide #12227
+
+## Lineup
+
+- **Hook N Sling**
+- **Sam La More**

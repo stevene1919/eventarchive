@@ -31,10 +31,10 @@ Club Night at Greenwich Bar featuring Randall, MC Fats, Krank, Andrew Vranjes, E
 ## Lineup
 
 - **Andrew Vranjes**
+- **DJ Randall**
 - **Echoic**
 - **Krank**
 - **MC Fats**
-- **Randall**
 - **Sardi**
 
 <details>

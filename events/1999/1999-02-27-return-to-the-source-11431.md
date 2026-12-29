@@ -3,7 +3,7 @@ id: 11431
 name: "Return to the Source"
 year: 1999
 date: "1999-02-27"
-event_type: "Club Night"
+event_type: "Warehouse Party"
 venues:
   - "Awarehouse"
 age_restriction: "18+"
@@ -16,7 +16,7 @@ data_verified: false
 
 - **Date:** Saturday February 27th 1999
 - **Venue:** Awarehouse (80 High Street, Fremantle, WA 6160)
-- **Type:** Club Night
+- **Type:** Warehouse Party
 - **Age Restriction:** 18+
 - **Links:** [Source](https://hutchosravepage.com/review99.htm)
 

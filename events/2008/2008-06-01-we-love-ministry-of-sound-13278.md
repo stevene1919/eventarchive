@@ -79,3 +79,9 @@ or
 info@unmanageablemusic.com
 
 - Source: Teknoscape eventguide #12415
+
+## Lineup
+
+- **Cassius**
+- **Mix Master Mike**
+- **Utah Saints**

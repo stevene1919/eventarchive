@@ -30,3 +30,11 @@ The Australian Recording Industry Association (ARIA) has recognized her contribu
 To find out more check out djsveta.com
 
 - Source: Teknoscape eventguide #11398
+
+## Lineup
+
+- **Flex**
+- **Jimmy B.**
+- **Raymond**
+- **Scout**
+- **Seb Sharp**

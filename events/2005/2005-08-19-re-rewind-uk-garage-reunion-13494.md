@@ -40,3 +40,18 @@ Duanne A Vs JT (John Tran)
 Haji Vs Shay + Badr MC
 
 - Source: Teknoscape eventguide #11288
+
+## Lineup
+
+- **4Tune Ent**
+- **Badr MC**
+- **Duane A**
+- **Haji**
+- **JT**
+- **Kelly Mae**
+- **Lady Erica**
+- **MC Shy**
+- **Rhys**
+- **Rufkut**
+- **Shay**
+- **Trent C**

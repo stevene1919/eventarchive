@@ -32,3 +32,7 @@ First Release Mirage VIP experience - $135
 Armin Van Buuren - "Mirage: - out 10th September!
 
 - Source: Teknoscape eventguide #13579
+
+## Lineup
+
+- **Armin van Buuren**

@@ -3,12 +3,15 @@ id: 12738
 name: "Teknoscape Christmas Party"
 year: 2006
 date: "2006-12-24"
+promoters:
+  - "Teknoscape"
 data_verified: false
 ---
 
 # Teknoscape Christmas Party
 
-- **Date:** Sunday December 24th 2006
+- **Date:** Sunday December 24th 2006 • 16:30
+- **Promoters:** Teknoscape
 - **Links:** [Source](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11691/Teknoscape_Christmas_Party.html)
 
 ## Event Details

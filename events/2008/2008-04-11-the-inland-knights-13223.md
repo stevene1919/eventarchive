@@ -26,3 +26,7 @@ The “Knights” emerged from the legendary UK free party crew “Smokescreen S
 lara@geishabar.com.au
 
 - Source: Teknoscape eventguide #12347
+
+## Lineup
+
+- **Inland Knights**

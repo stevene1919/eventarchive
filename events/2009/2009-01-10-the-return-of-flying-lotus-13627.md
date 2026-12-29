@@ -10,7 +10,7 @@ data_verified: false
 
 # The Return of Flying Lotus.
 
-- **Date:** Saturday January 10th 2009
+- **Date:** Saturday January 10th 2009 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090121185255/http://www.teknoscape.com.au/eventguide/12680/The_Return_of_Flying_Lotus..html)
 
@@ -38,3 +38,7 @@ Local supports: UndergroundSoundSolutionSystem, Taku and Ben M.
 Tix are $22 plus BF from Planet, 78s and Mills, with a limited number of discount Flying Lotus/Mr Scruff double packs available exclusively from Planet.
 
 - Source: Teknoscape eventguide #12680
+
+## Lineup
+
+- **Flying Lotus**

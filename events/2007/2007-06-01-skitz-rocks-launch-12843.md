@@ -20,3 +20,7 @@ Featuring: Nick Skitz (Sydney)
 Venue: Rise
 
 - Source: Teknoscape eventguide #11857
+
+## Lineup
+
+- **Nick Skitz**

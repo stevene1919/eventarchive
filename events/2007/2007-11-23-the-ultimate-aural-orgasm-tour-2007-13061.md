@@ -32,3 +32,7 @@ Non-members $15 before 11pm, $25 thereafter
 Rise: 139 James Street Northbridge  9226 0322 www.rise.net.au
 
 - Source: Teknoscape eventguide #12158
+
+## Lineup
+
+- **Scooter**

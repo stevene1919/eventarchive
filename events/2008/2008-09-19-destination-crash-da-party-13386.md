@@ -10,7 +10,7 @@ data_verified: false
 
 # Destination? Crash Da Party!
 
-- **Date:** Friday September 19th 2008
+- **Date:** Friday September 19th 2008 • 21:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12545/Destination?_Crash_Da_Party!.html)
 
@@ -45,3 +45,13 @@ Nate D
 Doors from 9pm.
 
 - Source: Teknoscape eventguide #12545
+
+## Lineup
+
+- **Kurtanyez**
+- **Lyndon**
+- **Nate D**
+- **Nightcrawlaz**
+- **Signal Drivers**
+- **Suric**
+- **Teeto**

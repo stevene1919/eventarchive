@@ -3,7 +3,7 @@ id: 11624
 name: "Trance'Zen'Dance-Tibetan Benefit"
 year: 1998
 date: "1998-05-13"
-event_type: "Club Night"
+event_type: "Warehouse Party"
 venues:
   - "Awarehouse"
 data_verified: true
@@ -13,7 +13,7 @@ data_verified: true
 
 - **Date:** Wednesday May 13th 1998
 - **Venue:** Awarehouse (80 High Street, Fremantle, WA 6160)
-- **Type:** Club Night
+- **Type:** Warehouse Party
 - **Links:** [Source](http://hutchosravepage.com/review98.htm)
 
 ## Event Details

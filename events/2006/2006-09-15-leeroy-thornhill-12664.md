@@ -34,3 +34,7 @@ Planet Video, Mills Records, 78 Records , DJ Factory and
 www.inthemix.com.au
 
 - Source: Teknoscape eventguide #11608
+
+## Lineup
+
+- **Leeroy Thornhill**

@@ -24,23 +24,16 @@ data_verified: false
 
 ## Event Details
 
-Digital Injection  
-Saturday 11 September 2004  
-Presented by Outbreed The  
-Dance  
-segment of the event entitled  
-Dark Kandi  
-will take place between 8pm to 6am on Sept 11 and will be consistent with Outbreeds signature hybrid theme  
-Rousa  
-Static & Rregular  
-Zeal  
-Versetyle  
-Freestyle  
-Frosti & Dellusion  
-Tickets: $22+BF  
-Venue: WTDS COMPLEX
+Drum n Bass event featuring Resin Crew vs Digital at The Drum Club (Zanadu Nightclub, Northbridge).
 
-- Source: Teknoscape eventguide #10194
+- Date: Friday 07/04/00  
+- Venue: The Drum Club (Zanadu Nightclub, Northbridge)  
+- Age: 18+  
+- DJs: Skelly vs Krank, Viper vs Klay, Kaiser vs Sardi, Detonator vs Frantik  
+- MCs: Method & Ruffkut  
+- Close: 4am (last tune dropped at 4am)
+
+- Source: Hutcho's Rave Page (review2000.htm)
 
 ## Lineup
 

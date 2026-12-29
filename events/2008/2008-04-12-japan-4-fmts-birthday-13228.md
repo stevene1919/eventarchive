@@ -32,3 +32,14 @@ We could go on. But we won’t.
 See you Saturday, April 12.
 
 - Source: Teknoscape eventguide #12359
+
+## Lineup
+
+- **Ben Mac**
+- **FMT**
+- **Fdel**
+- **Len Bones**
+- **Micah**
+- **Mono Lisa**
+- **Tone**
+- **Wish**

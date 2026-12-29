@@ -26,3 +26,7 @@ Cost: $20
 Organizer: Ministry of sound
 
 - Source: Teknoscape WordPress Calendar (2012-03-24)
+
+## Lineup
+
+- **Bar 9**

@@ -47,3 +47,7 @@ Atif Khan
 ------------------------
 
 - Source: Teknoscape WordPress Calendar (2012-01-13)
+
+## Lineup
+
+- **Darren Emerson**

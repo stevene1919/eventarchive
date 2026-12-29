@@ -4,6 +4,9 @@ name: "Step Back In Time II"
 year: 1998
 date: "1998-08-15"
 event_type: "Club Night"
+venues:
+  - "Gravity Nightclub"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -12,7 +15,9 @@ data_verified: true
 ![Step Back In Time II](../../assets/events/11660.jpg)
 
 - **Date:** Saturday August 15th 1998 • 21:00 — 05:00 (+1)
+- **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm
 https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 

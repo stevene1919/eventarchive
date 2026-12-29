@@ -9,6 +9,7 @@ venues:
   - "Monkey Bar"
   - "Amplifier Bar"
 promoters:
+  - "InTheMix"
   - "Ministry of Sound"
 age_restriction: "18+"
 data_verified: true
@@ -20,7 +21,7 @@ data_verified: true
 
 - **Date:** Sunday June 6th 2004 • 22:00 — 06:00 (+1)
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003); Monkey Bar (383 Murray Street, Perth WA 6000); Amplifier Bar (393 Murray Street, Perth WA 6000)
-- **Promoters:** Ministry of Sound
+- **Promoters:** InTheMix, Ministry of Sound
 - **Type:** Tour
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060913092529/http://www.teknoscape.com.au/eventguide/10227/MoS_Sessions.html) · [Source 2](https://perthmusic.com/dance?year=2004) · [Source 3](https://hutchosravepage.com/review2004.htm)

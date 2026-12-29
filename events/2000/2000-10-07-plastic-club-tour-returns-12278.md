@@ -24,17 +24,13 @@ data_verified: false
 
 ## Event Details
 
-Awarehouse Returns  
-Saturday 25th May 2002  
-Presented by Awarehouse. What do we need to say? We’re flying Jayd back from Sydney for one night to reunite the full awarehouse posse for another night of magic  
-Jayd & Choice  
-Dave & Archer  
-HiTek LoLife  
-Eli  
-Tickets: $8 on the door.  
-Venue: Globe.
+Plastic Club Tour Returns (2000-10-07) at The Globe Nightclub
 
-- Source: Teknoscape eventguide #10516
+-== Plastic Club Tour Returns [Sat 7th Oct 00] ==-  
+DJ's :- John Ferris + DJ Nervous (Syd) plus Darren Briais, Delicious.  
+Presented by Large and Sydney's Plastic crew...after the successful first weekend recently (it was RAMMED) the tour returns once more before heading home. The Globe Nightclub was the venue for this 18+ event. Anyone??
+
+- Source: Hutcho's Rave Page (review2000.htm)
 
 ## Lineup
 

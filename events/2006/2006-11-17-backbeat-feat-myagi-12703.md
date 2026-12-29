@@ -25,3 +25,7 @@ Probably the biggest testament to the man is that his last gig here was packed o
 Best of all, we're putting the night for the regular Backbeat door price of $10!
 
 - Source: Teknoscape eventguide #11673
+
+## Lineup
+
+- **Myagi**

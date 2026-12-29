@@ -59,3 +59,8 @@ SHAPE NIGHTCLUB
 $15/$13 Members door sales only
 
 - Source: Teknoscape eventguide #12921
+
+## Lineup
+
+- **The Toxic Avenger**
+- **Tones**

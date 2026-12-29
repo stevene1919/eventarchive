@@ -22,13 +22,21 @@ data_verified: false
 
 ## Event Details
 
-Club Night at Heat Nightclub.
+A Cautionary Tale - 8 Apr  
+A Cautionary Tale  
+Ok the ones that brought you "A Great Freak Forward" and "Abduction on the 18th" have returned again, with a night of Madness of the Psychedelic Kind.  
+come down and join the madness on Friday APRIL 8th @ HEAT nightclub, goes from 10pm till late  
+So bring down all ya mates even your mum and dad if you wish and join the Mayhem with  
+Lysergic  
+Psyche  
+Molecule (formerly known as Psytye)  
+Jogy  
+Akira  
+Druid of Psy.  
+only a small $5 entry and 18+  
+But please Bring your own madness
 
-- Date: Friday 08/04/05  
-- Venue: Heat Nightclub  
-- Time: 10pm till late  
-- Tickets: $5  
-- Age: 18+
+- Source: Teknoscape eventguide archive
 
 ## Lineup
 

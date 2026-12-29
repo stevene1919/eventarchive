@@ -7,8 +7,10 @@ event_type: "Festival"
 venues:
   - "Belvoir Amphitheatre"
 promoters:
+  - "Channel [V]"
   - "Gatecrasher"
   - "Loaded Dice"
+  - "Triple J"
 age_restriction: "18+"
 data_verified: false
 ---
@@ -19,7 +21,7 @@ data_verified: false
 
 - **Date:** Sunday December 2nd 2001 • 12:00 — 23:00
 - **Venue:** Belvoir Amphitheatre (1177 Great Northern Highway, Upper Swan WA 6069)
-- **Promoters:** Gatecrasher, Loaded Dice
+- **Promoters:** Channel [V], Gatecrasher, Loaded Dice, Triple J
 - **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://ra.co/events/207) · [Source 2](https://web.archive.org/web/20060914000031/http://www.teknoscape.com.au/eventguide/10585/Gatecrasher_the_summer_sound_system.html) · [Source 3](https://web.archive.org/web/20050221094137/http://www.teknoscape.com.au/forums/archive/index.php/t-629.html)

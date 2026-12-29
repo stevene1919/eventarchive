@@ -22,17 +22,17 @@ data_verified: false
 
 ## Event Details
 
-Basement Jaxx  
-Saturday 28th December 2002  
-Presented by Metro’s.  
-Basement Jaxx  
-Chances are‚ if you’ve been anywhere near a dancefloor in the last few years you’ve heard and adored Basement Jaxx. Their meteoric debut Remedy was hailed as one of the most important records of the ’90s‚ winning props from press‚ fans and club luminaries Danny Tenaglia‚ Armand van Helden and Daft Punk.  
-Local  
-Support  
-Tickets: $60+BF.  
-Venue: Metros.
+Basement New Years Eve (2000-12-31) at Players Nightclub
 
-- Source: Teknoscape eventguide #10427
+-== Basement New Years Eve [Sun 31st Dec 00] ==-  
+DJ's :- Chris Reid, Josh Taaffe, Special, Dave Clark, Jason Burton, Ben Taaffe and Chris Davey.  
+Also featured an exclusive live performance from electonic innovator Franklin Hartstey, "The Mystery Producer".  
+Perth's underground presented this alternative NY Eve night...with not a regular lineup, or the hype (and then price) that goes with it. Good on you ladz.  
+"The 'Mystery Producer' is leading the charge of contemporary, cerebral electronic artists creating novel and original sounds with a deep Techno bent. He does whack live stuff such as play bass guitar through effects processors 'till it sounds like a pipe organ, or filter white-noise over and over until it's tonal!  
+The night also showcases some of the deeper and less recognised DJs in Perth who are pushing Techno and House into new realms. Avid and passionate collectors, many choose to play only a few special gigs each year".  
+Limelyte (old Players), under the Sheraton was the venue for this 18+ event. Anyone?
+
+- Source: Hutcho's Rave Page (Basement.html"])
 
 ## Lineup
 

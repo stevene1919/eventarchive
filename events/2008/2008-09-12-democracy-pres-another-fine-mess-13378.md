@@ -7,6 +7,7 @@ venues:
   - "Ambar"
 promoters:
   - "Democracy"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -15,6 +16,7 @@ data_verified: false
 - **Date:** Friday September 12th 2008
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Democracy
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12519/Democracy_pres._Another_Fine_Mess.html)
 
 ## Event Details
@@ -38,3 +40,7 @@ Aarin F
 Tickets on sale at inthemix.com.au, MIlls, Planet Video, Moshtix.com.au 1300 get tix
 
 - Source: Teknoscape eventguide #12519
+
+## Lineup
+
+- **Oliver Koletzki**

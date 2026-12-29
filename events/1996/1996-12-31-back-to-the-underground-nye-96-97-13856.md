@@ -5,6 +5,7 @@ year: 1996
 date: "1996-12-31"
 venues:
   - "Planet Nightclub"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -12,6 +13,7 @@ data_verified: false
 
 - **Date:** Tuesday December 31st 1996
 - **Venue:** Planet Nightclub (329 Charles Street, North Perth, WA 6006)
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100609175944/http://www.teknoscape.com.au/events/past96.html)
 
 ## Event Details

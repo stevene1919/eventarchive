@@ -23,7 +23,7 @@ data_verified: true
 Club Night at Gravity Nightclub featuring Hutcho, Freestyle, Leroy, and Menis.
 
 - Date: Thursday, 9 April 1998  
-- Time: 9pm – 10pm  
+- Time: 9:00 PM – 3:00 AM  
 - Venue: Gravity Nightclub, 105 Francis Street, Northbridge
 
 ## Lineup

@@ -3,8 +3,10 @@ id: 13481
 name: "Dekwrekka *all ages*"
 year: 2005
 date: "2005-07-15"
+event_type: "All Ages (AA)"
 promoters:
   - "XS Productions"
+age_restriction: "All Ages"
 data_verified: false
 ---
 
@@ -12,6 +14,8 @@ data_verified: false
 
 - **Date:** Friday July 15th 2005 • 20:00 —  (+1)
 - **Promoters:** XS Productions
+- **Type:** All Ages (AA)
+- **Age Restriction:** All Ages
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11290/Dekwrekka_all_ages__-_15_Jul.html
 https://web.archive.org/web/20050723083139/http://www.teknoscape.com.au/forums/archive/index.php/t-20652.html)
 

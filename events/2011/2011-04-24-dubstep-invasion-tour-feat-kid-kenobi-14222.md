@@ -16,3 +16,7 @@ data_verified: false
 Original listing: Dubstep Invasion Tour feat Kid Kenobi
 
 - Source: Teknoscape WordPress Calendar (2011-04-24, /event/dubstep-invasion-tour-feat-kid-kenobi-2/)
+
+## Lineup
+
+- **Kid Kenobi**

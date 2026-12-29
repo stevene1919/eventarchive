@@ -26,3 +26,10 @@ Yes the rumours are true, Summer is here! When you think of Summer you might thi
 Destination? launches into Summer with an all star local lineup. Label head honchos the Signal Drivers will oil themselves up ready for a tanning to launch Destination?’s latest single “Just Breathe”. Karl Sav will be donning the Terry Towling to deliver his big beats. Diistortiion will be slapping himself with zinc cream and punters with chunky electro. The Mortal Realistiks will be wearing singlets and stubbies as they play their energetic brand of jump up and Serial ATA will be treating us to a special live performance. Destination? also welcomes Garnt for his debut at the crease for a game of beach cricket or some plumpy beats, we haven’t decided yet.
 
 - Source: Teknoscape eventguide #12192
+
+## Lineup
+
+- **Diistortion**
+- **Karlsav**
+- **Serial ATA**
+- **Signal Drivers**

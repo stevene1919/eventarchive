@@ -31,3 +31,10 @@ Moshtix
 (1300 GET TIX) and inthemix.com.au
 
 - Source: Teknoscape eventguide #12279
+
+## Lineup
+
+- **Crazy P**
+- **James A**
+- **Paul Raphael**
+- **Terry Waites**

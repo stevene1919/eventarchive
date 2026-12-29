@@ -10,7 +10,7 @@ data_verified: false
 
 # Destination? Presents Jordan Naumov (QLD)
 
-- **Date:** Friday November 21st 2008
+- **Date:** Friday November 21st 2008 • 21:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20081107071730/http://www.teknoscape.com.au/eventguide/12627/Destination?_Presents_Jordan_Naumov_(QLD).html)
 
@@ -28,3 +28,12 @@ See you on the dance floor!!
 Doors 9pm!
 
 - Source: Teknoscape eventguide #12627
+
+## Lineup
+
+- **Brockman**
+- **Garnt**
+- **Jordan Naumov**
+- **Lyndon**
+- **Signal Drivers**
+- **Teeto**

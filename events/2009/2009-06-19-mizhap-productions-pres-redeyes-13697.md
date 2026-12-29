@@ -36,3 +36,10 @@ Upstairs @ Bar Open Fri 19th June
 More info TBA!
 
 - Source: Teknoscape eventguide #12849
+
+## Lineup
+
+- **Q-Bik**
+- **Redeyes**
+- **Seeka MC**
+- **ShockOne**

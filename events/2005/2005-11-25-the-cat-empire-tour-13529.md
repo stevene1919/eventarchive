@@ -12,7 +12,7 @@ data_verified: false
 
 ![The Cat Empire Tour](../../assets/events/13529.jpg)
 
-- **Date:** Friday November 25th 2005
+- **Date:** Friday November 25th 2005 • 18:00 — 23:00
 - **Venue:** Belvoir Amphitheatre (1177 Great Northern Highway, Upper Swan WA 6069)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11380/The_Cat_Empire_Tour.html)
 
@@ -30,3 +30,8 @@ www.heatseeker.com.au
 , Mills, 78's, Beat, Planet, Live Clothing Stores
 
 - Source: Teknoscape eventguide #11380
+
+## Lineup
+
+- **King Curly**
+- **The Cat Empire**

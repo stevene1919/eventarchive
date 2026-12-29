@@ -48,3 +48,12 @@ email  -
 info@atmydestination.com
 
 - Source: Teknoscape eventguide #11552
+
+## Lineup
+
+- **Flex**
+- **Miss T**
+- **Philly**
+- **Signal Drivers**
+- **Taxman (AU)**
+- **Terry Waites**

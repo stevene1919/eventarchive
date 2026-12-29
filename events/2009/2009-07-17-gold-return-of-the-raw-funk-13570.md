@@ -12,7 +12,7 @@ data_verified: false
 
 # Gold - Return of the Raw Funk
 
-- **Date:** Friday July 17th 2009
+- **Date:** Friday July 17th 2009 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12952/Gold_-_Return_of_the_Raw_Funk.html)
@@ -56,3 +56,11 @@ Boomtick Website
 .
 
 - Source: Teknoscape eventguide #12952
+
+## Lineup
+
+- **Dan Stinton**
+- **Declan**
+- **Devo**
+- **Matty P**
+- **Terry Waites**

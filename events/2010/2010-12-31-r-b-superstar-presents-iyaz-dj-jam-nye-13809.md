@@ -47,3 +47,11 @@ Tickets on sale from Moshtix & Megatix
 Perth's BIGGEST monthly R&B party just became Perth's BIGGEST NYE Party!!
 
 - Source: Teknoscape eventguide #13655
+
+## Lineup
+
+- **DJ Jam**
+- **Iyaz**
+- **Jazlyn**
+- **K.I.B.**
+- **Xzakt**

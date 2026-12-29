@@ -12,7 +12,7 @@ data_verified: false
 
 # Boomtick pres. Phil Kieran
 
-- **Date:** Friday March 13th 2009
+- **Date:** Friday March 13th 2009 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source](https://web.archive.org/web/20090221191714/http://www.teknoscape.com.au/eventguide/12737/Boomtick_pres._Phil_Kieran.html)
@@ -45,3 +45,11 @@ Boomtick website
 for more details!
 
 - Source: Teknoscape eventguide #12737
+
+## Lineup
+
+- **Darren J**
+- **Flex**
+- **Phil Kieran**
+- **Prizzy**
+- **Terry Waites**

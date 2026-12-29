@@ -10,7 +10,7 @@ data_verified: false
 
 # Danny Freakazoid
 
-- **Date:** Friday August 17th 2007
+- **Date:** Friday August 17th 2007 • 21:30
 - **Venue:** Metropolis Fremantle (58 South Terrace, Fremantle, WA 6160)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11913/Danny_Freakazoid.html)
 
@@ -31,3 +31,7 @@ Link:
 www.myspace.com/dannyfreakazoid
 
 - Source: Teknoscape eventguide #11913
+
+## Lineup
+
+- **Danny Freakazoid**

@@ -58,3 +58,19 @@ Vs
 Herbacide
 
 - Source: Teknoscape eventguide #11937
+
+## Lineup
+
+- **Alba**
+- **DJ Finatik**
+- **Herbacide**
+- **Jazza**
+- **Junior**
+- **LxD**
+- **Menis**
+- **Miles Blake**
+- **Osiris**
+- **Q-Bik**
+- **Signal Drivers**
+- **Taxman (AU)**
+- **Zeke**

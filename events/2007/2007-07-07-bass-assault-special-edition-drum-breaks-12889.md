@@ -70,3 +70,11 @@ Maxx Nightclub,
 Joondalup
 
 - Source: Teknoscape eventguide #11959
+
+## Lineup
+
+- **Bad Robot**
+- **Mystique**
+- **Phetsta**
+- **ShockOne**
+- **Tha Beetslappaz**

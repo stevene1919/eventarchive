@@ -26,3 +26,10 @@ Thought Contortionists: Alien Wisdom, Akira, Psyche, Lysergic
 Additional Info:  Lasers in use, bring visual protection Drink Specials
 
 - Source: Teknoscape eventguide #11606
+
+## Lineup
+
+- **Akira**
+- **Alien Wisdom**
+- **Lysergic**
+- **Psyche**

@@ -11,7 +11,7 @@ data_verified: false
 # Minimal X-posure
 
 - **Date:** Saturday June 28th 2008
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12459/Minimal_X-posure.html)
 
 ## Event Details

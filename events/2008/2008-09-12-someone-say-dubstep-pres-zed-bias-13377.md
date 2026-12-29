@@ -3,12 +3,15 @@ id: 13377
 name: "SOMEONE SAY DUBSTEp pres. ZED BIAS"
 year: 2008
 date: "2008-09-12"
+venues:
+  - "The Manor (Leederville)"
 data_verified: false
 ---
 
 # SOMEONE SAY DUBSTEp pres. ZED BIAS
 
 - **Date:** Friday September 12th 2008
+- **Venue:** The Manor (Leederville) (742 Newcastle Street, Leederville, WA 6007)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12518/SOMEONE_SAY_DUBSTEp_pres._ZED_BIAS.html)
 
 ## Event Details
@@ -41,3 +44,7 @@ http://www.myspace.com/aquaticlab
 http://www.myspace.com/blenderperth
 
 - Source: Teknoscape eventguide #12518
+
+## Lineup
+
+- **Zed Bias**

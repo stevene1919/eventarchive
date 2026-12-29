@@ -20,3 +20,9 @@ Featuring: Greg Packer / Progress Inn (Vutex&Betex & Dfuzhion) / Rob Maze
 Venue: Rosemount Hotel - 459 Fitzgerald St, North Perth
 
 - Source: Teknoscape eventguide #12313
+
+## Lineup
+
+- **Greg Packer**
+- **Progress Inn**
+- **Rob Maze**

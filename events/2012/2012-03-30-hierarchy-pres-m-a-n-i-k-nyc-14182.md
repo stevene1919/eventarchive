@@ -13,7 +13,7 @@ data_verified: false
 ![Hierarchy pres. M A N I K (NYC)](../../assets/events/14182.jpg)
 
 - **Date:** Friday March 30th 2012
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source 1](https://web.archive.org/web/20120404042329/http://www.teknoscape.com.au/event/hierarchy-pres-m-a-n-i-k-nyc/) · [Source 2](https://web.archive.org/web/20120405093238/http://www.teknoscape.com.au/forums/archive/index.php/t-54990.html)
 
 ## Event Details
@@ -34,3 +34,7 @@ Also, if that wasn't enough, keep an eye out for new side projects with vocal co
 Pre-sale tickets $20+bf available from Moshtix - http://www.moshtix.com.au/event.aspx?id=55333
 
 - Source: Teknoscape WordPress Calendar (2012-03-30)
+
+## Lineup
+
+- **MANIK**

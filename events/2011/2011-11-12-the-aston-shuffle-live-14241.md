@@ -5,6 +5,9 @@ year: 2011
 date: "2011-11-12"
 venues:
   - "Villa Nightclub"
+promoters:
+  - "InTheMix"
+  - "Triple J"
 data_verified: false
 ---
 
@@ -12,6 +15,7 @@ data_verified: false
 
 - **Date:** Saturday November 12th 2011
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
+- **Promoters:** InTheMix, Triple J
 - **Links:** [Source 1](https://web.archive.org/web/20111111040112/http://www.teknoscape.com.au/events/month/) · [Source 2](https://web.archive.org/web/20120405094131/http://www.teknoscape.com.au/forums/archive/index.php/t-54015.html)
 
 ## Event Details
@@ -29,3 +33,7 @@ Extremely limited number of VIP available for $30+BF.
 On sale NOW from Moshtix (http://www.moshtix.com.au/event.aspx?id=50924&ref=moshtix&skin=), 1300 GET TIX (438 849), on your mobile www.moshtix.mobi and all moshtix outlets.
 
 - Source: Teknoscape WordPress Calendar (2011-11-12, /event/the-aston-shuffle-live/)
+
+## Lineup
+
+- **The Aston Shuffle**

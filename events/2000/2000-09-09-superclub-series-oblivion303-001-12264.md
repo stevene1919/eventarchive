@@ -14,6 +14,8 @@ data_verified: false
 
 # Superclub Series : Oblivion303 001
 
+![Superclub Series : Oblivion303 001](../../assets/events/12264.gif)
+
 - **Date:** Saturday September 9th 2000 • 21:00 — 06:30 (+1)
 - **Venue:** Metropolis Concert Club (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** eFusion

@@ -56,3 +56,34 @@ THE DJ FACTORY, NORTHBRIDGE - 9228 1911
 ALL LIVE CLOTHING OUTLETS
 
 - Source: Teknoscape eventguide #12159
+
+## Lineup
+
+- **30Hz**
+- **Concord Dawn**
+- **Craig B**
+- **DJ Fresh**
+- **DJ Zinc**
+- **Deekline**
+- **Diistortion**
+- **Dub Alley**
+- **Dynamite MC**
+- **Fractured Beats**
+- **JHZ**
+- **Jusi**
+- **Karlsav**
+- **Loose Screwz**
+- **Lyndon**
+- **MC Ivory**
+- **Mampi Swift**
+- **Micah**
+- **Mortal Realistiks**
+- **NineLives The Cat**
+- **Rregula**
+- **Shimon**
+- **ShockOne**
+- **Signal Drivers**
+- **State Of Mind**
+- **The Autobots**
+- **Wizard**
+- **dBridge**

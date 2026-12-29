@@ -16,3 +16,7 @@ data_verified: false
 Original listing: Force Majeure ft RESET! [Dim Mak/Mad Decent]
 
 - Source: Teknoscape WordPress Calendar (2013-03-28, /event/force-majeure-ft-reset-dim-makmad-decent/)
+
+## Lineup
+
+- **RESET!**

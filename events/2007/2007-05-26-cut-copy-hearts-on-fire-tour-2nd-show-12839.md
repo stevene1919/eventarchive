@@ -20,3 +20,8 @@ Featuring: Cut Copy with Mercy Arms and DJs
 Venue: Capitol
 
 - Source: Teknoscape eventguide #11869
+
+## Lineup
+
+- **Cut Copy**
+- **Mercy Arms**

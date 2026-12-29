@@ -10,7 +10,7 @@ data_verified: false
 
 # Destination? Third Birthday
 
-- **Date:** Friday December 15th 2006
+- **Date:** Friday December 15th 2006 • 21:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11711/Destination?_Third_Birthday.html
 https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11724/Destination?_Third_Birthday.html)
@@ -32,3 +32,7 @@ Featuring           Stalka (wannabreak), Signal Drivers, Karlsav
 Venue               Ambar
 
 - Source: Teknoscape eventguide #11711
+
+## Lineup
+
+- **Stalka**

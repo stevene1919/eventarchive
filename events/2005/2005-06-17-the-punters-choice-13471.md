@@ -12,7 +12,7 @@ data_verified: false
 
 ![The Punters Choice](../../assets/events/13471.jpg)
 
-- **Date:** Friday June 17th 2005
+- **Date:** Friday June 17th 2005 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11265/The_Punters_Choice_-_17_Jun.html)
 
@@ -37,3 +37,10 @@ Brought to you by Hoolie Doolie Promotions -
 doolie@inthemix.com.au
 
 - Source: Teknoscape eventguide #11265
+
+## Lineup
+
+- **Changze**
+- **DJ Sicmas**
+- **DJ Waeel**
+- **Marty McFly**

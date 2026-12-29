@@ -14,7 +14,7 @@ data_verified: false
 
 ![jigsaw 2005 opening party](../../assets/events/13483.jpg)
 
-- **Date:** Friday July 15th 2005
+- **Date:** Friday July 15th 2005 • 19:30
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Promoters:** Deuce
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11296/jigsaw_2005_opening_party_-_15_Jul.html
@@ -38,3 +38,11 @@ travis, pauly fatlace & visuals
 if you are an artist, producer, performer or dj this is a good opportunity to see what its all about and submit a demo. the first three jigsaw events will be breaks, hip hop and drum n bass so if you weant to be involved we need to hear from you soon
 
 - Source: Teknoscape eventguide #11296
+
+## Lineup
+
+- **Ampoule**
+- **James DXU**
+- **Pauly Fatlace**
+- **Scratch Foundation**
+- **Travis**

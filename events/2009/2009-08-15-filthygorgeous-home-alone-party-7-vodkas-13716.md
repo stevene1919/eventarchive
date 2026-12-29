@@ -3,12 +3,15 @@ id: 13716
 name: "Filthygorgeous- Home alone Party $7 vodkas!"
 year: 2009
 date: "2009-08-15"
+venues:
+  - "The Sapphire Bar"
 data_verified: false
 ---
 
 # Filthygorgeous- Home alone Party $7 vodkas!
 
 - **Date:** Saturday August 15th 2009
+- **Venue:** The Sapphire Bar (298 Hay Street, Subiaco, WA 6008)
 - **Links:** [Source](https://web.archive.org/web/20090815053733/http://www.teknoscape.com.au/eventguide/13022/Filthygorgeous-__Home_alone_Party_$7_vodkas!.html)
 
 ## Event Details
@@ -57,3 +60,10 @@ We are holding a CASTING CALL!! If you or any of your mate are interested in bec
 x
 
 - Source: Teknoscape eventguide #13022
+
+## Lineup
+
+- **Adam Frick**
+- **Jay Vee**
+- **Nathan Francis**
+- **Richie G**

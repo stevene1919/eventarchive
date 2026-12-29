@@ -10,7 +10,7 @@ data_verified: false
 
 # Battle Of The Brands
 
-- **Date:** Sunday June 4th 2006
+- **Date:** Sunday June 4th 2006 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11537/Battle_Of_The_Brands.html)
 
@@ -33,3 +33,9 @@ $10 / $5 loyalty before 11.30
 Starts 10 pm
 
 - Source: Teknoscape eventguide #11537
+
+## Lineup
+
+- **Breakaholics Anonymous**
+- **Japan4**
+- **Nyquist Freqs**

@@ -11,7 +11,7 @@ data_verified: false
 # The Boudica Sessions
 
 - **Date:** Friday March 15th 2013
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20130514111716/http://www.teknoscape.com.au/event/the-boudica-sessions/)
 
 ## Event Details

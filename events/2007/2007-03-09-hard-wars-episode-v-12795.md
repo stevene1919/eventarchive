@@ -28,3 +28,18 @@ Rise…139 James Street Northbridge 9226 0322
 www.rise.net.au
 
 - Source: Teknoscape eventguide #11795
+
+## Lineup
+
+- **DJ Weavy**
+- **Dair**
+- **Daze**
+- **Luminate**
+- **Matty Stovold**
+- **Mayhem**
+- **Rousa**
+- **ST**
+- **Simon Barwood**
+- **Techen**
+- **Todd Perry**
+- **Ziad**

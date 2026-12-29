@@ -38,3 +38,8 @@ Cnr Angove and Fitzgerald St, North Perth
 8PM - LATE
 
 - Source: Teknoscape eventguide #12877
+
+## Lineup
+
+- **MC Lowqui**
+- **State Of Mind**

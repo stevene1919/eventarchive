@@ -48,3 +48,28 @@ VENUE: The Funk Club at The Leederville Hotel
 COST: $10/$15
 
 - Source: Teknoscape eventguide #11322
+
+## Lineup
+
+- **Aporosa**
+- **Ben Taaffe**
+- **Claude Mono**
+- **DTM**
+- **Dan Stinton**
+- **Dart**
+- **Dr Gonzo**
+- **Drummie**
+- **Francesco**
+- **Funk Club House Band**
+- **Loco Ren**
+- **Mechanism**
+- **Microgroove**
+- **Mike Deruki**
+- **Nathan J**
+- **Paul Gamblin**
+- **Ragga Beats**
+- **Roc Riley**
+- **Simo T**
+- **Special Brew**
+- **The Sambanistas**
+- **Travis**

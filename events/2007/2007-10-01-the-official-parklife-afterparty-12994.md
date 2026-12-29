@@ -10,7 +10,7 @@ data_verified: false
 
 # The Official Parklife Afterparty
 
-- **Date:** Monday October 1st 2007
+- **Date:** Monday October 1st 2007 • 22:00
 - **Venue:** The Deen (90 Aberdeen Street, Northbridge, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12078/The_Official_Parklife_Afterparty.html)
 

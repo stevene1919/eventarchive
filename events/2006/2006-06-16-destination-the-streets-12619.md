@@ -30,3 +30,13 @@ Featuring: Desination? website launch
 Venue: Ambar
 
 - Source: Teknoscape eventguide #11526
+
+## Lineup
+
+- **Big Gav**
+- **Concept**
+- **Early J**
+- **Herbacide**
+- **Karlsav**
+- **Prizzy**
+- **Stylee**

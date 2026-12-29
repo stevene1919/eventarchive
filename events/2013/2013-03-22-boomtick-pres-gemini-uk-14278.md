@@ -19,3 +19,7 @@ data_verified: false
 Original listing: Boomtick pres GEMINI [UK]
 
 - Source: Teknoscape WordPress Calendar (2013-03-22, /event/boomtick-pres-gemini-uk/)
+
+## Lineup
+
+- **Gemini**

@@ -10,7 +10,7 @@ data_verified: false
 
 # Omega: Trancefixion
 
-- **Date:** Sunday March 27th 2005
+- **Date:** Sunday March 27th 2005 • 21:00
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11218/Omega-_Trancefixion_-_27_Mar.html
 https://web.archive.org/web/20050722021605/http://www.teknoscape.com.au/forums/archive/index.php/t-18677.html)
@@ -24,3 +24,11 @@ VIP Bar opens at 11pm (Main doors at 9pm) and will go through til stupid hours o
 Get in before 11pm for $10 entry ($15 after). This covers entry to both areas
 
 - Source: Teknoscape eventguide #11218
+
+## Lineup
+
+- **Cam-B**
+- **Lanithium**
+- **Neil Bamber**
+- **Sean**
+- **Ziad**

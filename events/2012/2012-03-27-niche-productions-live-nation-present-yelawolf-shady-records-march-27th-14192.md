@@ -21,3 +21,7 @@ Cost: $30+
 Organizer: Niche productions
 
 - Source: Teknoscape WordPress Calendar (2012-03-27)
+
+## Lineup
+
+- **Yelawolf**

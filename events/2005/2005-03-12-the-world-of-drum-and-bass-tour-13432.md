@@ -5,6 +5,9 @@ year: 2005
 date: "2005-03-12"
 venues:
   - "Heat Nightclub"
+promoters:
+  - "OeP"
+  - "Trafik"
 data_verified: false
 ---
 
@@ -12,6 +15,7 @@ data_verified: false
 
 - **Date:** Saturday March 12th 2005
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
+- **Promoters:** OeP, Trafik
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11163/The_World_of_Drum_and_Bass_Tour_-_12_Mar.html
 https://web.archive.org/web/20050722022305/http://www.teknoscape.com.au/forums/archive/index.php/t-18151.html)
 
@@ -43,3 +47,17 @@ For more info check the Trafik website for info or contacts
 http://trafikperth.com
 
 - Source: Teknoscape eventguide #11163
+
+## Lineup
+
+- **Armee**
+- **DJ SS**
+- **Frantik**
+- **Influx Datum**
+- **Jay Rippa**
+- **MC Assassin**
+- **MC Warren G**
+- **Mk1**
+- **Rintel**
+- **Rufkut**
+- **X-Sessiv**

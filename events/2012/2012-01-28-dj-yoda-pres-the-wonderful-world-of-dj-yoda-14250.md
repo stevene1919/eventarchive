@@ -10,7 +10,7 @@ data_verified: false
 
 # DJ yoda pres The Wonderful World of DJ Yoda
 
-- **Date:** Saturday January 28th 2012
+- **Date:** Saturday January 28th 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Links:** [Source 1](https://web.archive.org/web/20120426012637/http://www.teknoscape.com.au/events/2012-01/) · [Source 2](https://web.archive.org/web/20120405093257/http://www.teknoscape.com.au/forums/archive/index.php/t-54357.html)
 
@@ -35,3 +35,7 @@ Available at www.moshtix.com.au (http://www.moshtix.com.au) , 1300 GET TIX (438 
 Limited number of VIP tickets available for $40 through the Boomtick SHOP.
 
 - Source: Teknoscape WordPress Calendar (2012-01-28, /event/dj-yoda-pres-the-wonderful-world-of-dj-yoda/)
+
+## Lineup
+
+- **DJ Yoda**

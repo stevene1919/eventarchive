@@ -14,6 +14,8 @@ data_verified: false
 
 # Jungle Insurgency
 
+![Jungle Insurgency](../../assets/events/12282.gif)
+
 - **Date:** Friday October 20th 2000
 - **Venue:** The Drum Club
 - **Promoters:** The Drum Club

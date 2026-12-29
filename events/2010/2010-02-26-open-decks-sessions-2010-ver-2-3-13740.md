@@ -10,8 +10,8 @@ data_verified: false
 
 # Open Decks Sessions! 2010 Ver 2.3
 
-- **Date:** Friday February 26th 2010
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Date:** Friday February 26th 2010 • 20:00
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20100227053624/http://www.teknoscape.com.au/eventguide/13267/Open_Decks_Sessions!_2010_Ver_2.3.html)
 
 ## Event Details
@@ -46,3 +46,11 @@ MOUNT LAWLEY
 www.opendeckssessions.com.au
 
 - Source: Teknoscape eventguide #13267
+
+## Lineup
+
+- **DJ Bowser**
+- **DJ Specific**
+- **Green George**
+- **Harry B**
+- **Ph03n1x**

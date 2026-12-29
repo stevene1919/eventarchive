@@ -28,3 +28,11 @@ Loose Screwz
 George Gifford
 
 - Source: Teknoscape eventguide #11659
+
+## Lineup
+
+- **George Gifford**
+- **Loose Screwz**
+- **Miles**
+- **Mortal Realistiks**
+- **Philly**

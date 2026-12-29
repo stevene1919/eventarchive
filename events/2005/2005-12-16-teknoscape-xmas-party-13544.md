@@ -5,6 +5,8 @@ year: 2005
 date: "2005-12-16"
 venues:
   - "Heat Nightclub"
+promoters:
+  - "Teknoscape"
 data_verified: false
 ---
 
@@ -14,6 +16,7 @@ data_verified: false
 
 - **Date:** Friday December 16th 2005
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
+- **Promoters:** Teknoscape
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11410/Teknoscape_Xmas_Party.html)
 
 ## Event Details
@@ -39,3 +42,15 @@ santa@teknoscape.com.au
 get in for free before 12am.
 
 - Source: Teknoscape eventguide #11410
+
+## Lineup
+
+- **Armee**
+- **Flaunt**
+- **Kev**
+- **Kito**
+- **MC Tenacity**
+- **Mandy B.**
+- **Micah**
+- **Souljah**
+- **X-Sessiv**

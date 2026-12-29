@@ -35,3 +35,7 @@ A|~|T|~|I|~|S|~|M|~
 DISCLAIMER:  {move} encourages EVERYONE to please get down EARLY as once the house  is full , you'll be stuck outside waiting in line. (remember  Ras_G/Trus'Me/Paper plane project/every other gig at the Bird on a  Friday over the last 3 months). Don't be late!!
 
 - Source: Teknoscape eventguide #13727
+
+## Lineup
+
+- **LORN**

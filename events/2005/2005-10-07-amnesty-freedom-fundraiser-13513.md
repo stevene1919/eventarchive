@@ -8,7 +8,7 @@ data_verified: false
 
 # Amnesty Freedom Fundraiser
 
-- **Date:** Friday October 7th 2005
+- **Date:** Friday October 7th 2005 • 20:00
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11348/Amnesty_Freedom_Fundraiser_-_7_Oct.html)
 
 ## Event Details
@@ -28,3 +28,15 @@ Pauly fatlace
 8 ball and munchie-man
 
 - Source: Teknoscape eventguide #11348
+
+## Lineup
+
+- **8-Ball**
+- **Ben Mono**
+- **Ben Taaffe**
+- **Munchie**
+- **Pauly Fatlace**
+- **Ralphski**
+- **Raw Funk**
+- **Simone**
+- **Ursula Rucker**

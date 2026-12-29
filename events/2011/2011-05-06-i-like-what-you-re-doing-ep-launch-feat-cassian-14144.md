@@ -24,3 +24,7 @@ Cost: 20.00
 Organizer: Boomtick
 
 - Source: Teknoscape WordPress Calendar (2011-05-06)
+
+## Lineup
+
+- **Cassian**

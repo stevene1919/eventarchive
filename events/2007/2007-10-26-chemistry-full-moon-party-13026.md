@@ -35,3 +35,11 @@ Get ready for a night of
 dirty electro debauchery!
 
 - Source: Teknoscape eventguide #12127
+
+## Lineup
+
+- **Damian John**
+- **Gussigan**
+- **Hydrogen**
+- **NVS**
+- **Sketchism**

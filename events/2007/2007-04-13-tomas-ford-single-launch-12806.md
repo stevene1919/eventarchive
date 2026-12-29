@@ -20,3 +20,7 @@ Featuring: Tomás Ford Single Launch
 Venue: Bakery
 
 - Source: Teknoscape eventguide #11803
+
+## Lineup
+
+- **Tomás Ford**

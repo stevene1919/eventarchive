@@ -10,7 +10,7 @@ data_verified: false
 
 # Rythm & Dance Saturday Nights
 
-- **Date:** Saturday May 22nd 2010
+- **Date:** Saturday May 22nd 2010 • 21:00
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20100426182319/http://www.teknoscape.com.au/eventguide/13433/Rythm__and__Dance_Saturday_Nights.html)
 
@@ -27,3 +27,7 @@ So come party with your favourite female DJ Saturday for a huge night of pumping
 Doors open 9pm.
 
 - Source: Teknoscape eventguide #13433
+
+## Lineup
+
+- **Havana Brown**

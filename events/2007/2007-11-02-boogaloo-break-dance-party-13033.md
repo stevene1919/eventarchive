@@ -25,3 +25,9 @@ Price: $10, $8 Guild Members
 Enter event info here..
 
 - Source: Teknoscape eventguide #12133
+
+## Lineup
+
+- **Armee**
+- **DJ Finatik**
+- **Greg Packer**

@@ -12,7 +12,7 @@ data_verified: false
 
 ![Quantic Soul Orchestra](../../assets/events/13536.jpg)
 
-- **Date:** Saturday December 3rd 2005
+- **Date:** Saturday December 3rd 2005 • 21:00
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11401/Quantic_Soul_Orchestra.html)
 
@@ -40,3 +40,14 @@ Tickets available from :
 Planet 93287464 Mills: 93351945 78s 93226384 Beat 94465839
 
 - Source: Teknoscape eventguide #11401
+
+## Lineup
+
+- **Alice Russell**
+- **Cardboard City Collective**
+- **Mike Deruki**
+- **Quantic Soul Orchestra**
+- **Russ Dewbury**
+- **The Bamboos**
+- **Will Holland**
+- **Wrighteous**

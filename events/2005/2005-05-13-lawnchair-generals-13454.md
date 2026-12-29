@@ -32,3 +32,7 @@ Friday 13th May @ Geisha
 Tickets: $15 from Planet Video
 
 - Source: Teknoscape eventguide #11224
+
+## Lineup
+
+- **Lawnchair Generals**

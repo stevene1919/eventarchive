@@ -20,3 +20,7 @@ Featuring: Psidream
 Venue: The Bakery
 
 - Source: Teknoscape eventguide #11749
+
+## Lineup
+
+- **Psidream**

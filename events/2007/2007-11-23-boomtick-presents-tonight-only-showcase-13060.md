@@ -41,3 +41,10 @@ Tickets available now: $55 + BF
 Tickets available from Live Clothing, Planet Video, Mills, 78s, moshtix.com.au and inthemix.com.au
 
 - Source: Teknoscape eventguide #12124
+
+## Lineup
+
+- **Boys Noize**
+- **Switch**
+- **The Glimmers**
+- **Tim Deluxe**

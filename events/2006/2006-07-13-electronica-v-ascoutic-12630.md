@@ -10,7 +10,7 @@ data_verified: false
 
 ![Electronica v Ascoutic](../../assets/events/12630.jpg)
 
-- **Date:** Thursday July 13th 2006
+- **Date:** Thursday July 13th 2006 • 20:00
 - **Links:** [Source](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11564/Electronica_v_Ascoutic.html)
 
 ## Event Details
@@ -50,3 +50,10 @@ synths into live performance. ampoule draw on their experience in dance/ post pu
 ************************************
 
 - Source: Teknoscape eventguide #11564
+
+## Lineup
+
+- **Ampoule**
+- **James DXU**
+- **Steve Tallis**
+- **Tomás Ford**

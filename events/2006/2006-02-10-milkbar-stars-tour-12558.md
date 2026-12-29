@@ -34,3 +34,12 @@ ROSEMOUNT HOTEL
 $20 TICKETS ON DOOR
 
 - Source: Teknoscape eventguide #11434
+
+## Lineup
+
+- **Armee**
+- **Carlsani**
+- **DJ Bonez**
+- **Drapht**
+- **Muph & Plutonic**
+- **Pegz**

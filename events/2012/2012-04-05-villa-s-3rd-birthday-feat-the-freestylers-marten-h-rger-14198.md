@@ -24,3 +24,8 @@ Cost: $35+BF
 Organizer: Boomtick
 
 - Source: Teknoscape WordPress Calendar (2012-04-05)
+
+## Lineup
+
+- **Freestylers**
+- **Marten Hørger**

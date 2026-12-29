@@ -24,3 +24,10 @@ Nyquist Freqs feat MC Skatta
 more TBC....
 
 - Source: Teknoscape eventguide #11298
+
+## Lineup
+
+- **Flex**
+- **Micah**
+- **Nyquist Freqs**
+- **Skatta**

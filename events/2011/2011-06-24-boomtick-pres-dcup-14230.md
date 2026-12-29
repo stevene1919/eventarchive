@@ -19,3 +19,7 @@ data_verified: false
 Original listing: Boomtick pres. DCUP
 
 - Source: Teknoscape WordPress Calendar (2011-06-24, /event/boomtick-pres-dcup/)
+
+## Lineup
+
+- **DCUP**

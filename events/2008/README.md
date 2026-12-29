@@ -8,13 +8,13 @@ Total events: **364**
 | Thu 10 Jan 2008 | [Roller: The LAST Supper](./2008-01-10-roller-the-last-supper-11393.md) | Rosemount Hotel | Club Night |
 | Thu 10 Jan 2008 | [Spank Rock](./2008-01-10-spank-rock-13116.md) | Shape Bar |  |
 | Fri 11 Jan 2008 | [John Course](./2008-01-11-john-course-13117.md) | Capitol |  |
-| Sun 13 Jan 2008 | [The Sunday Beatox](./2008-01-13-the-sunday-beatox-13118.md) |  |  |
+| Sun 13 Jan 2008 | [The Sunday Beatox](./2008-01-13-the-sunday-beatox-13118.md) | Uber Bar |  |
 | Fri 18 Jan 2008 | [Breakaway](./2008-01-18-breakaway-13121.md) | Ambar |  |
 | Fri 18 Jan 2008 | [Summer Festival Guide CD Launch](./2008-01-18-summer-festival-guide-cd-launch-13120.md) | Metropolis Fremantle |  |
 | Fri 18 Jan 2008 | [Tommy Trash](./2008-01-18-tommy-trash-13119.md) | Capitol |  |
 | Sat 19 Jan 2008 | [Andrew Weatherall](./2008-01-19-andrew-weatherall-13123.md) | The Bakery |  |
 | Sat 19 Jan 2008 | [Tonight Only feat. Malente and Kid Kenobi,](./2008-01-19-tonight-only-feat-malente-and-kid-kenobi-13122.md) | Ambar |  |
-| Sun 20 Jan 2008 | [The Sunday Beatox](./2008-01-20-the-sunday-beatox-13124.md) |  |  |
+| Sun 20 Jan 2008 | [The Sunday Beatox](./2008-01-20-the-sunday-beatox-13124.md) | Uber Bar |  |
 | Fri 25 Jan 2008 | [Anthem](./2008-01-25-anthem-13127.md) | Rise Nightclub |  |
 | Fri 25 Jan 2008 | [Bass Kleph](./2008-01-25-bass-kleph-13128.md) | Ambar |  |
 | Fri 25 Jan 2008 | [Chris Fortier](./2008-01-25-chris-fortier-13125.md) | Shape Bar |  |
@@ -39,7 +39,7 @@ Total events: **364**
 | Sat 2 Feb 2008 | [Frisk](./2008-02-02-frisk-13145.md) | Bar Open |  |
 | Sat 2 Feb 2008 | [TickTocks Big Night Out](./2008-02-02-ticktocks-big-night-out-13146.md) | Shape Bar |  |
 | Sun 3 Feb 2008 | [Big Day Out 2008](./2008-02-03-big-day-out-2008-11387.md) | Claremont Showgrounds | Festival |
-| Sun 3 Feb 2008 | [The Sunday Beatox](./2008-02-03-the-sunday-beatox-13147.md) |  |  |
+| Sun 3 Feb 2008 | [The Sunday Beatox](./2008-02-03-the-sunday-beatox-13147.md) | Uber Bar |  |
 | Fri 8 Feb 2008 | [Hard Wars Episode VII](./2008-02-08-hard-wars-episode-vii-13149.md) | Rise Nightclub |  |
 | Fri 8 Feb 2008 | [High Contrast feat. MC Wrec @ Chinese Laundry](./2008-02-08-high-contrast-feat-mc-wrec-chinese-laundry-11397.md) | Chinese Laundry | Club Night |
 | Fri 8 Feb 2008 | [Klaus Heavyweight Hill](./2008-02-08-klaus-heavyweight-hill-13150.md) | Bar Open |  |
@@ -48,7 +48,7 @@ Total events: **364**
 | Fri 8 Feb 2008 | [Mekka - The Future of Drum&Bass](./2008-02-08-mekka-the-future-of-drum-bass-13152.md) | Club 234, Bar Open |  |
 | Sat 9 Feb 2008 | [All Black](./2008-02-09-all-black-11379.md) | Rosemount Hotel | Club Night |
 | Sat 9 Feb 2008 | [Ambars 7th and Micahs Birthday Bash](./2008-02-09-ambars-7th-and-micahs-birthday-bash-13153.md) | Ambar |  |
-| Sun 10 Feb 2008 | [The Sunday Beatox](./2008-02-10-the-sunday-beatox-13154.md) |  |  |
+| Sun 10 Feb 2008 | [The Sunday Beatox](./2008-02-10-the-sunday-beatox-13154.md) | Uber Bar |  |
 | Fri 15 Feb 2008 | [DJ Wag aka Yakooza](./2008-02-15-dj-wag-aka-yakooza-13156.md) | Rise Nightclub |  |
 | Fri 15 Feb 2008 | [Koma & Bones](./2008-02-15-koma-bones-13157.md) | Ambar |  |
 | Fri 15 Feb 2008 | [Mekka - MC Spex (Asian Dub Foundation)](./2008-02-15-mekka-mc-spex-asian-dub-foundation-13158.md) | Club 234, Bar Open |  |
@@ -62,27 +62,27 @@ Total events: **364**
 | Fri 22 Feb 2008 | [Cyanntific and NuTone](./2008-02-22-cyanntific-and-nutone-13168.md) | Shape Bar |  |
 | Fri 22 Feb 2008 | [Miles Dyson](./2008-02-22-miles-dyson-13164.md) | Ambar |  |
 | Fri 22 Feb 2008 | [Tektonic](./2008-02-22-tektonic-13165.md) | Rise Nightclub |  |
-| Fri 22 Feb 2008 | [The Cool Kids](./2008-02-22-the-cool-kids-13163.md) |  |  |
+| Fri 22 Feb 2008 | [The Cool Kids](./2008-02-22-the-cool-kids-13163.md) | The Manor (Leederville) |  |
 | Fri 22 Feb 2008 | [Vicious Cuts Summer Tour 2008](./2008-02-22-vicious-cuts-summer-tour-2008-13167.md) | Capitol |  |
 | Sat 23 Feb 2008 | [Therapy Sessions](./2008-02-23-therapy-sessions-13169.md) | Rosemount Hotel |  |
 | Sat 23 Feb 2008 | [What The Fuck - Funkagenda](./2008-02-23-what-the-fuck-funkagenda-13170.md) | Bar Open |  |
-| Sun 24 Feb 2008 | [The Sunday Beatox](./2008-02-24-the-sunday-beatox-13171.md) |  |  |
+| Sun 24 Feb 2008 | [The Sunday Beatox](./2008-02-24-the-sunday-beatox-13171.md) | Uber Bar |  |
 | Thu 28 Feb 2008 | [The Hour of Reprisal Tour 2008](./2008-02-28-the-hour-of-reprisal-tour-2008-13172.md) | Rosemount Hotel |  |
-| Fri 29 Feb 2008 | [Blender South Rakkas Crew](./2008-02-29-blender-south-rakkas-crew-13176.md) |  |  |
+| Fri 29 Feb 2008 | [Blender South Rakkas Crew](./2008-02-29-blender-south-rakkas-crew-13176.md) | The Manor (Leederville) |  |
 | Fri 29 Feb 2008 | [Bootleg](./2008-02-29-bootleg-13174.md) | Ambar |  |
 | Fri 29 Feb 2008 | [Ralph Lawson](./2008-02-29-ralph-lawson-13173.md) | Shape Bar |  |
 | Fri 29 Feb 2008 | [Skitzmix 28 Launch](./2008-02-29-skitzmix-28-launch-13177.md) | Rise Nightclub |  |
 | Fri 29 Feb 2008 | [The Freaks](./2008-02-29-the-freaks-13175.md) | Metropolis Fremantle |  |
 | Sat 1 Mar 2008 | [Future Soundz: Chapter 1](./2008-03-01-future-soundz-chapter-1-13178.md) | Norfolk Basement |  |
 | Sun 2 Mar 2008 | [Future Music Festival 2008](./2008-03-02-future-music-festival-2008-113.md) | Wellington Square | Festival |
-| Sun 2 Mar 2008 | [The Sunday Beatox](./2008-03-02-the-sunday-beatox-13179.md) |  |  |
+| Sun 2 Mar 2008 | [The Sunday Beatox](./2008-03-02-the-sunday-beatox-13179.md) | Uber Bar |  |
 | Sun 2 Mar 2008 | [Virus - Infected Mushroom](./2008-03-02-virus-infected-mushroom-11372.md) | Metro City | Club Show |
 | Fri 7 Mar 2008 | [Ben Watt](./2008-03-07-ben-watt-13180.md) | Shape Bar |  |
 | Fri 7 Mar 2008 | [Destiny](./2008-03-07-destiny-13181.md) | Rise Nightclub |  |
 | Sat 8 Mar 2008 | [Japan 4 featuring Nick Thayer](./2008-03-08-japan-4-featuring-nick-thayer-13182.md) | Ambar |  |
 | Sat 8 Mar 2008 | [WILD DAZE (Oz Daze 2)](./2008-03-08-wild-daze-oz-daze-2-136.md) |  | Other |
-| Sun 9 Mar 2008 | [Miles Dyson](./2008-03-09-miles-dyson-13183.md) |  |  |
-| Sun 9 Mar 2008 | [The Sunday Beatox](./2008-03-09-the-sunday-beatox-13184.md) |  |  |
+| Sun 9 Mar 2008 | [Miles Dyson](./2008-03-09-miles-dyson-13183.md) | Cottesloe Beach Hotel |  |
+| Sun 9 Mar 2008 | [The Sunday Beatox](./2008-03-09-the-sunday-beatox-13184.md) | Uber Bar |  |
 | Fri 14 Mar 2008 | [Alex Metric](./2008-03-14-alex-metric-13185.md) | Ambar |  |
 | Fri 14 Mar 2008 | [Scott Brown](./2008-03-14-scott-brown-13187.md) | Rise Nightclub |  |
 | Fri 14 Mar 2008 | [The Crookers](./2008-03-14-the-crookers-13186.md) | Metropolis Fremantle |  |
@@ -90,21 +90,21 @@ Total events: **364**
 | Sat 15 Mar 2008 | [Crazy Penis (Live)](./2008-03-15-crazy-penis-live-13188.md) | The Court Hotel |  |
 | Sat 15 Mar 2008 | [DJ Storm](./2008-03-15-dj-storm-13189.md) | Rise Nightclub |  |
 | Sat 15 Mar 2008 | [Japan 4](./2008-03-15-japan-4-13190.md) | Ambar |  |
-| Sun 16 Mar 2008 | [The Sunday Beatox](./2008-03-16-the-sunday-beatox-13191.md) |  |  |
+| Sun 16 Mar 2008 | [The Sunday Beatox](./2008-03-16-the-sunday-beatox-13191.md) | Uber Bar |  |
 | Thu 20 Mar 2008 | [Breakaway](./2008-03-20-breakaway-13198.md) | Ambar |  |
 | Thu 20 Mar 2008 | [Full Frequency](./2008-03-20-full-frequency-13193.md) | Capitol |  |
 | Thu 20 Mar 2008 | [Mekka Easter Special](./2008-03-20-mekka-easter-special-13197.md) | Bar Open |  |
 | Thu 20 Mar 2008 | [Roller Easter Thursday](./2008-03-20-roller-easter-thursday-13195.md) | Rosemount Hotel |  |
 | Thu 20 Mar 2008 | [Sean Tyas & Simon Patterson (Dogzilla)](./2008-03-20-sean-tyas-simon-patterson-dogzilla-13194.md) | Rise Nightclub |  |
-| Thu 20 Mar 2008 | [The Beat Collective Party](./2008-03-20-the-beat-collective-party-13196.md) |  |  |
+| Thu 20 Mar 2008 | [The Beat Collective Party](./2008-03-20-the-beat-collective-party-13196.md) | iVinyl |  |
 | Thu 20 Mar 2008 | [The Potbelleez](./2008-03-20-the-potbelleez-13192.md) | Metropolis Fremantle |  |
 | Sat 22 Mar 2008 | [Craze](./2008-03-22-craze-13199.md) | Ambar |  |
 | Sat 22 Mar 2008 | [Frisk Easter](./2008-03-22-frisk-easter-13200.md) | Bar Open |  |
 | Sun 23 Mar 2008 | [Break-A-Holics Anonymous](./2008-03-23-break-a-holics-anonymous-13201.md) | Ambar |  |
-| Sun 23 Mar 2008 | [Love 80s](./2008-03-23-love-80s-13202.md) |  |  |
+| Sun 23 Mar 2008 | [Love 80s](./2008-03-23-love-80s-13202.md) | Mint Nightclub |  |
 | Sun 23 Mar 2008 | [LTJ Bukem & MC Conrad](./2008-03-23-ltj-bukem-mc-conrad-13204.md) | Shape Bar |  |
 | Sun 23 Mar 2008 | [Royal Rumble 5](./2008-03-23-royal-rumble-5-13203.md) | Bar Open |  |
-| Sun 23 Mar 2008 | [The Sunday Beatox](./2008-03-23-the-sunday-beatox-13205.md) |  |  |
+| Sun 23 Mar 2008 | [The Sunday Beatox](./2008-03-23-the-sunday-beatox-13205.md) | Uber Bar |  |
 | Thu 27 Mar 2008 | [Air (Live at Kings Park)](./2008-03-27-air-live-at-kings-park-135.md) | Kings Park & Botanic Garden | Concert |
 | Thu 27 Mar 2008 | [Lucid Dreaming](./2008-03-27-lucid-dreaming-13206.md) |  |  |
 | Fri 28 Mar 2008 | [M.O.S. Electro House Sessions](./2008-03-28-m-o-s-electro-house-sessions-13209.md) | Capitol |  |
@@ -113,7 +113,7 @@ Total events: **364**
 | Fri 28 Mar 2008 | [The White Party](./2008-03-28-the-white-party-13207.md) | Rise Nightclub |  |
 | Sat 29 Mar 2008 | [Dj Relief](./2008-03-29-dj-relief-13211.md) |  |  |
 | Sat 29 Mar 2008 | [Japan 4](./2008-03-29-japan-4-13212.md) | Ambar |  |
-| Sun 30 Mar 2008 | [Beatox goes Friendly](./2008-03-30-beatox-goes-friendly-13213.md) |  |  |
+| Sun 30 Mar 2008 | [Beatox goes Friendly](./2008-03-30-beatox-goes-friendly-13213.md) | Uber Bar |  |
 | Fri 4 Apr 2008 | [BeXta](./2008-04-04-bexta-13214.md) | Rise Nightclub |  |
 | Fri 4 Apr 2008 | [Destination? N-Funk](./2008-04-04-destination-n-funk-13217.md) | Ambar |  |
 | Fri 4 Apr 2008 | [Mekka](./2008-04-04-mekka-13218.md) | Bar Open, Club 234 |  |
@@ -122,7 +122,7 @@ Total events: **364**
 | Sat 5 Apr 2008 | [Japan 4 featuring Jono Fernandez](./2008-04-05-japan-4-featuring-jono-fernandez-13219.md) | Ambar |  |
 | Sat 5 Apr 2008 | [Tick Tock](./2008-04-05-tick-tock-13220.md) | Shape Bar |  |
 | Sun 6 Apr 2008 | [V-more - The Official V-Festival Afterparty](./2008-04-06-v-more-the-official-v-festival-afterparty-13221.md) | Shape Bar |  |
-| Fri 11 Apr 2008 | [Blender 1st Bday](./2008-04-11-blender-1st-bday-13225.md) |  |  |
+| Fri 11 Apr 2008 | [Blender 1st Bday](./2008-04-11-blender-1st-bday-13225.md) | The Manor (Leederville) |  |
 | Fri 11 Apr 2008 | [Brooklyn Bounce Wild Bassline Tour](./2008-04-11-brooklyn-bounce-wild-bassline-tour-13224.md) | Rise Nightclub |  |
 | Fri 11 Apr 2008 | [Mekka Presents B2B Sessions](./2008-04-11-mekka-presents-b2b-sessions-13226.md) | Bar Open, Club 234 |  |
 | Fri 11 Apr 2008 | [Skool of Thought](./2008-04-11-skool-of-thought-13222.md) | Ambar |  |
@@ -133,7 +133,7 @@ Total events: **364**
 | Fri 18 Apr 2008 | [Breakaway](./2008-04-18-breakaway-13232.md) | Ambar |  |
 | Fri 18 Apr 2008 | [eMassiv!](./2008-04-18-emassiv-13231.md) |  |  |
 | Fri 18 Apr 2008 | [The Hard Sell Tour](./2008-04-18-the-hard-sell-tour-13230.md) | Metro City |  |
-| Sat 19 Apr 2008 | [All Ages After Party](./2008-04-19-all-ages-after-party-13234.md) |  |  |
+| Sat 19 Apr 2008 | [All Ages After Party](./2008-04-19-all-ages-after-party-13234.md) |  | All Ages (AA) |
 | Sat 19 Apr 2008 | [Japan 4](./2008-04-19-japan-4-13233.md) | Ambar |  |
 | Sat 19 Apr 2008 | [Pendulum LIVE (AA)](./2008-04-19-pendulum-live-aa-141.md) | Skate International | All Ages (AA) |
 | Sun 20 Apr 2008 | [Malibu Sunset Social](./2008-04-20-malibu-sunset-social-13235.md) |  |  |
@@ -144,7 +144,7 @@ Total events: **364**
 | Thu 24 Apr 2008 | [SuperStyleDeluxe and Capoeira Twins](./2008-04-24-superstyledeluxe-and-capoeira-twins-13238.md) | Ambar |  |
 | Fri 25 Apr 2008 | [Bronze - Becoz](./2008-04-25-bronze-becoz-13244.md) | Ambar |  |
 | Fri 25 Apr 2008 | [Heavyweight Soundz](./2008-04-25-heavyweight-soundz-11377.md) | Metro City | Club Night |
-| Fri 25 Apr 2008 | [Klever](./2008-04-25-klever-13242.md) |  |  |
+| Fri 25 Apr 2008 | [Klever](./2008-04-25-klever-13242.md) | The Manor (Leederville) |  |
 | Fri 25 Apr 2008 | [OneAM 2nd Birthday](./2008-04-25-oneam-2nd-birthday-13243.md) | Bar Open |  |
 | Fri 25 Apr 2008 | [Rock The Nation](./2008-04-25-rock-the-nation-13241.md) | Rise Nightclub |  |
 | Sat 26 Apr 2008 | [Japan 4](./2008-04-26-japan-4-13245.md) | Ambar |  |
@@ -160,7 +160,7 @@ Total events: **364**
 | Fri 9 May 2008 | [Ultimate Hardcore](./2008-05-09-ultimate-hardcore-13254.md) | Rise Nightclub |  |
 | Sat 10 May 2008 | [Japan 4](./2008-05-10-japan-4-13257.md) | Ambar |  |
 | Sat 10 May 2008 | [Regenr8 - -Trance/nrg showcase](./2008-05-10-regenr8-trance-nrg-showcase-13256.md) |  |  |
-| Sat 10 May 2008 | [Tick Tock Feat. Kato & Spruce Lee](./2008-05-10-tick-tock-feat-kato-spruce-lee-13258.md) |  |  |
+| Sat 10 May 2008 | [Tick Tock Feat. Kato & Spruce Lee](./2008-05-10-tick-tock-feat-kato-spruce-lee-13258.md) | The Manor (Leederville) |  |
 | Fri 16 May 2008 | [Beatrootz II: The Return of the Beatz](./2008-05-16-beatrootz-ii-the-return-of-the-beatz-13262.md) | Rosemount Hotel |  |
 | Fri 16 May 2008 | [Generationext](./2008-05-16-generationext-13260.md) | Rise Nightclub |  |
 | Fri 16 May 2008 | [Lee Burridge](./2008-05-16-lee-burridge-13259.md) | Ambar |  |
@@ -178,8 +178,8 @@ Total events: **364**
 | Sat 31 May 2008 | [Japan4](./2008-05-31-japan4-13275.md) | Ambar |  |
 | Sat 31 May 2008 | [M.I.K.E./Push and Marcus Schossow](./2008-05-31-m-i-k-e-push-and-marcus-schossow-13273.md) | Rise Nightclub |  |
 | Sat 31 May 2008 | [Minimal X-Posure](./2008-05-31-minimal-x-posure-13274.md) | Velvet Lounge |  |
-| Sun 1 Jun 2008 | [Love 80s](./2008-06-01-love-80s-13280.md) |  |  |
-| Sun 1 Jun 2008 | [Peanut Butter Wolf (Stones Throw Records)](./2008-06-01-peanut-butter-wolf-stones-throw-records-13279.md) |  |  |
+| Sun 1 Jun 2008 | [Love 80s](./2008-06-01-love-80s-13280.md) | Mint Nightclub |  |
+| Sun 1 Jun 2008 | [Peanut Butter Wolf (Stones Throw Records)](./2008-06-01-peanut-butter-wolf-stones-throw-records-13279.md) | The Manor (Leederville) |  |
 | Sun 1 Jun 2008 | [Rock The Foundation](./2008-06-01-rock-the-foundation-13277.md) | Rise Nightclub |  |
 | Sun 1 Jun 2008 | [Stupid Sundays feat. STUPID FRESH (UK)](./2008-06-01-stupid-sundays-feat-stupid-fresh-uk-13276.md) | Ambar |  |
 | Sun 1 Jun 2008 | [We Love. . .Ministry of Sound](./2008-06-01-we-love-ministry-of-sound-13278.md) | Metro City, Capitol, The Bakery |  |
@@ -194,7 +194,7 @@ Total events: **364**
 | Fri 13 Jun 2008 | [Armin Only 2008](./2008-06-13-armin-only-2008-11359.md) | Metro City | Tour |
 | Fri 13 Jun 2008 | [Ben Morris (Kink, Famous)](./2008-06-13-ben-morris-kink-famous-13291.md) | Bar Open |  |
 | Fri 13 Jun 2008 | [Destination? Cosmic](./2008-06-13-destination-cosmic-13292.md) | Ambar |  |
-| Fri 13 Jun 2008 | [Nightmare at The Manor Part II](./2008-06-13-nightmare-at-the-manor-part-ii-13289.md) |  |  |
+| Fri 13 Jun 2008 | [Nightmare at The Manor Part II](./2008-06-13-nightmare-at-the-manor-part-ii-13289.md) | The Manor (Leederville) |  |
 | Fri 13 Jun 2008 | [Nightmare On James Street](./2008-06-13-nightmare-on-james-street-13290.md) | Rise Nightclub |  |
 | Fri 13 Jun 2008 | [RTRFM Fremantle Winter Music Festival](./2008-06-13-rtrfm-fremantle-winter-music-festival-13293.md) | Norfolk Basement |  |
 | Sat 14 Jun 2008 | [Japan4](./2008-06-14-japan4-13295.md) | Ambar |  |
@@ -209,7 +209,7 @@ Total events: **364**
 | Fri 27 Jun 2008 | [GOLD - BoomticksWebsite Launch Party](./2008-06-27-gold-boomtickswebsite-launch-party-13306.md) | Ambar |  |
 | Fri 27 Jun 2008 | [Habitat presents James Talk](./2008-06-27-habitat-presents-james-talk-13305.md) | Bar Open |  |
 | Fri 27 Jun 2008 | [JOOP & MaRLo](./2008-06-27-joop-marlo-13307.md) | Rise Nightclub |  |
-| Fri 27 Jun 2008 | [KID CUDI - Day N Night - Cleveland/Brooklyn](./2008-06-27-kid-cudi-day-n-night-cleveland-brooklyn-13303.md) |  |  |
+| Fri 27 Jun 2008 | [KID CUDI - Day N Night - Cleveland/Brooklyn](./2008-06-27-kid-cudi-day-n-night-cleveland-brooklyn-13303.md) | The Manor (Leederville) |  |
 | Fri 27 Jun 2008 | [OneAM](./2008-06-27-oneam-13304.md) | Bar Open, Club 234 |  |
 | Sat 28 Jun 2008 | [Bourgeois Bogan Presents Tick Tock](./2008-06-28-bourgeois-bogan-presents-tick-tock-13312.md) | Shape Bar |  |
 | Sat 28 Jun 2008 | [Japan4 feat. Dopamine](./2008-06-28-japan4-feat-dopamine-13308.md) | Ambar |  |
@@ -230,7 +230,7 @@ Total events: **364**
 | Fri 11 Jul 2008 | [THE CUBE](./2008-07-11-the-cube-13324.md) | Shape Bar |  |
 | Sat 12 Jul 2008 | [Japan 4](./2008-07-12-japan-4-13326.md) | Ambar |  |
 | Sat 12 Jul 2008 | [Therapy Sessions](./2008-07-12-therapy-sessions-13325.md) | The Bakery |  |
-| Fri 18 Jul 2008 | [Blender presents - Perth Producers Showcase](./2008-07-18-blender-presents-perth-producers-showcase-13331.md) |  |  |
+| Fri 18 Jul 2008 | [Blender presents - Perth Producers Showcase](./2008-07-18-blender-presents-perth-producers-showcase-13331.md) | The Manor (Leederville) |  |
 | Fri 18 Jul 2008 | [Destination? Turn It Up! feat. KID DUB (UK)](./2008-07-18-destination-turn-it-up-feat-kid-dub-uk-13329.md) | Ambar |  |
 | Fri 18 Jul 2008 | [From Bedroom To Bigroom (Series 9 ) Heat 2](./2008-07-18-from-bedroom-to-bigroom-series-9-heat-2-13330.md) | Rise Nightclub |  |
 | Fri 18 Jul 2008 | [Retek - Minimal/Techno](./2008-07-18-retek-minimal-techno-13327.md) | Bar Open |  |
@@ -264,7 +264,7 @@ Total events: **364**
 | Fri 22 Aug 2008 | [From Bedroom To Bigroom (Series 9) Final](./2008-08-22-from-bedroom-to-bigroom-series-9-final-13359.md) | Rise Nightclub |  |
 | Fri 22 Aug 2008 | [Habitat presents Lutzenkirchen (3hr set)](./2008-08-22-habitat-presents-lutzenkirchen-3hr-set-13355.md) | Bar Open |  |
 | Fri 22 Aug 2008 | [Retek - Future .:. Minimal .:. Rhythms](./2008-08-22-retek-future-minimal-rhythms-13358.md) | Bar Open |  |
-| Fri 22 Aug 2008 | [TREASURE FINGERS](./2008-08-22-treasure-fingers-13357.md) |  |  |
+| Fri 22 Aug 2008 | [TREASURE FINGERS](./2008-08-22-treasure-fingers-13357.md) | The Manor (Leederville) |  |
 | Sat 23 Aug 2008 | [Japan 4 - Micahs Going Away Bash!](./2008-08-23-japan-4-micahs-going-away-bash-13361.md) | Ambar |  |
 | Sat 23 Aug 2008 | [MUFFLER](./2008-08-23-muffler-13360.md) | Hyde Park Hotel |  |
 | Fri 29 Aug 2008 | [Bass Boutique III](./2008-08-29-bass-boutique-iii-13364.md) | Norfolk Basement |  |
@@ -284,8 +284,8 @@ Total events: **364**
 | Thu 11 Sep 2008 | [Shapeshifter 2008 Australian Tour](./2008-09-11-shapeshifter-2008-australian-tour-13376.md) | Rosemount Hotel |  |
 | Fri 12 Sep 2008 | [Democracy pres. Another Fine Mess](./2008-09-12-democracy-pres-another-fine-mess-13378.md) | Ambar |  |
 | Fri 12 Sep 2008 | [Marcel Woods (NL) & Re-Ward (NL)](./2008-09-12-marcel-woods-nl-re-ward-nl-13379.md) | Rise Nightclub |  |
-| Fri 12 Sep 2008 | [SOMEONE SAY DUBSTEp pres. ZED BIAS](./2008-09-12-someone-say-dubstep-pres-zed-bias-13377.md) |  |  |
-| Sat 13 Sep 2008 | [Earthdance 2008 ~ 12th to 14th Sept](./2008-09-13-earthdance-2008-12th-to-14th-sept-13381.md) | Marshall Rock |  |
+| Fri 12 Sep 2008 | [SOMEONE SAY DUBSTEp pres. ZED BIAS](./2008-09-12-someone-say-dubstep-pres-zed-bias-13377.md) | The Manor (Leederville) |  |
+| Sat 13 Sep 2008 | [Earthdance 2008 ~ 12th to 14th Sept](./2008-09-13-earthdance-2008-12th-to-14th-sept-13381.md) | Marshall Rock | Festival |
 | Sat 13 Sep 2008 | [Japan 4](./2008-09-13-japan-4-13382.md) | Ambar |  |
 | Sat 13 Sep 2008 | [New Generation present Residents Rinse Out](./2008-09-13-new-generation-present-residents-rinse-out-13380.md) | Maxx Nightclub |  |
 | Fri 19 Sep 2008 | [Blutonium Boy & DJ Neo](./2008-09-19-blutonium-boy-dj-neo-13383.md) | Rise Nightclub |  |
@@ -309,12 +309,12 @@ Total events: **364**
 | Fri 3 Oct 2008 | [RREGULA THE RETURN](./2008-10-03-rregula-the-return-151.md) | Shape Bar | Club Night |
 | Sat 4 Oct 2008 | [Japan 4 feat. James Taylor](./2008-10-04-japan-4-feat-james-taylor-13402.md) | Ambar |  |
 | Sat 4 Oct 2008 | [The Class of 85 TRACKSUIT PARTY](./2008-10-04-the-class-of-85-tracksuit-party-13403.md) | Velvet Lounge |  |
-| Sat 4 Oct 2008 | [The Gaslamp Killer](./2008-10-04-the-gaslamp-killer-13401.md) |  |  |
+| Sat 4 Oct 2008 | [The Gaslamp Killer](./2008-10-04-the-gaslamp-killer-13401.md) | Deville's Pad |  |
 | Fri 10 Oct 2008 | [Classic](./2008-10-10-classic-13406.md) | Rise Nightclub |  |
 | Fri 10 Oct 2008 | [Destination? Presents Twocker (UK)](./2008-10-10-destination-presents-twocker-uk-13407.md) | Ambar |  |
 | Fri 10 Oct 2008 | [Godskitchen 2008](./2008-10-10-godskitchen-2008-11331.md) | Metro City | Tour |
 | Fri 10 Oct 2008 | [Habitat presents Yousef (3hr set)](./2008-10-10-habitat-presents-yousef-3hr-set-13404.md) | Bar Open |  |
-| Fri 10 Oct 2008 | [Stylus](./2008-10-10-stylus-13405.md) |  |  |
+| Fri 10 Oct 2008 | [Stylus](./2008-10-10-stylus-13405.md) | Mojo's Bar |  |
 | Sat 11 Oct 2008 | [Boomtick pres. Japan 4 feat. Hugga Thugg](./2008-10-11-boomtick-pres-japan-4-feat-hugga-thugg-13408.md) | Ambar |  |
 | Sat 11 Oct 2008 | [Platinum Beatz 2](./2008-10-11-platinum-beatz-2-13409.md) | Maxx Nightclub |  |
 | Tue 28 Oct 2008 | [Parklife 2008](./2008-10-28-parklife-2008-130.md) | Wellington Square | Festival |
@@ -363,7 +363,7 @@ Total events: **364**
 | Fri 26 Dec 2008 | [The Official Breakfest After Party](./2008-12-26-the-official-breakfest-after-party-13619.md) | Ambar |  |
 | Sat 27 Dec 2008 | [The Last Japan 4 for 2008](./2008-12-27-the-last-japan-4-for-2008-13621.md) | Ambar |  |
 | Wed 31 Dec 2008 | [2009...Bring It On!](./2008-12-31-2009-bring-it-on-13624.md) | Rise Nightclub |  |
-| Wed 31 Dec 2008 | [Club Retro vs Pop Life](./2008-12-31-club-retro-vs-pop-life-13625.md) |  |  |
+| Wed 31 Dec 2008 | [Club Retro vs Pop Life](./2008-12-31-club-retro-vs-pop-life-13625.md) | Mint Nightclub |  |
 | Wed 31 Dec 2008 | [New Years Eve](./2008-12-31-new-years-eve-13623.md) |  |  |
 | Wed 31 Dec 2008 | [New Years Eve at Ambar](./2008-12-31-new-years-eve-at-ambar-13622.md) | Ambar |  |
 | Wed 31 Dec 2008 | [Origin 08/09](./2008-12-31-origin-08-09-11374.md) | Bassendean Oval | Festival |

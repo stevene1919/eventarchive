@@ -26,3 +26,8 @@ Cost: 20
 Organizer: Habitat Inc
 
 - Source: Teknoscape WordPress Calendar (2012-03-10)
+
+## Lineup
+
+- **Anthony Pappa**
+- **Rollin Connection**

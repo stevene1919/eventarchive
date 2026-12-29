@@ -16,3 +16,8 @@ data_verified: false
 Original listing: Force Majeure feat. Nick Thayer + Butter Party
 
 - Source: Teknoscape WordPress Calendar (2011-04-08, /event/force-majeure-feat-nick-thayer-butter-party/)
+
+## Lineup
+
+- **Butter Party**
+- **Nick Thayer**

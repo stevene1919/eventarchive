@@ -20,14 +20,25 @@ data_verified: false
 
 ## Event Details
 
-A Day At The Deen  
-Jan 1st 2007
-
+Day At The Deen  
+New years day is slowly creeping upon us once again and to celebrate this calendar event Loaded Dice will be bringing you a stellar line up which is not to be forgotten! The main aim is to give the heads of Perth a valid excuse to PARTY on and on and on into the night.  
+Seeing as its New years LD thought they would bring an array of styles. Be it from Breaks to Party from Tech to Party and back again all styles will be complimented including the smoother stuff for softer boys and Girls!  
+The International Line up includes:  
 DJ MARKY (BRAZIL)  
 STAMINA MC (UK)  
 SHIMON (UK)  
 KENNY KEN (UK)  
-GROOVE DIGGERZ (UK)
+GROOVE DIGGERZ (UK)  
+Online Tickets:  
+www.ts-tix.com  
+The show kicks off at 2pm at the Deen and the cost is a mere $45 plus bf!  
+HEAVYWEIGHT DOUBLE PACK include: 1 X TICKET TO DAY AT THE DEEN & 1 X TICKET TO HEAVYWEIGHT SOUNDZ FEAT ANDY C & MC GQ + MORE Are $100 + B/F AVAILABLE FROM 24TH NOVEMBER 06!  
+Outlets Include:  
+MILLS RECORDS, FREO 9335 1945  
+PLANET VIDEO, MT LAWLEY 9328 7464  
+NARCISSIST CLOTHING, PERTH 9221 6864
+
+- Source: Teknoscape eventguide archive
 
 ## Lineup
 

@@ -10,7 +10,7 @@ data_verified: false
 
 # The Official Breakfest After Party
 
-- **Date:** Wednesday December 26th 2007
+- **Date:** Wednesday December 26th 2007 • 23:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12222/The_Official_Breakfest_After_Party.html)
 

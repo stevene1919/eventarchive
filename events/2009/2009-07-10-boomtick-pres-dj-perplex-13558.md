@@ -46,3 +46,11 @@ Door Sales: $12
 See more on the Boomtick Website
 
 - Source: Teknoscape eventguide #12938
+
+## Lineup
+
+- **DJ Perplex**
+- **Marty McFly**
+- **Philly**
+- **Tee El**
+- **Zeke**

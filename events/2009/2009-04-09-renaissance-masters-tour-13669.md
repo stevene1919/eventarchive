@@ -54,3 +54,8 @@ In 2009, Spencer has already stacked up forthcoming singles on Rekids, Buzzin' F
 Spencer is an experienced and adaptable dj that knows how to warm up for big names intelligently as well as rock a main room in his own right, anywhere in the world. Now, with his production and remixing skills developing at a rapid rate, and releases on some of the worlds best underground house labels, the package is complete.
 
 - Source: Teknoscape eventguide #12786
+
+## Lineup
+
+- **Satoshi Tomiie**
+- **Spencer Parker**

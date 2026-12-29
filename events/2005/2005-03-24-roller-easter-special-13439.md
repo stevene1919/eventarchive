@@ -13,6 +13,22 @@ data_verified: false
 
 ## Event Details
 
-Original listing: Roller Easter Special - 24 Mar
+Roller Easter Special - 24 Mar  
+Featuring:  
+Greg Packer, Rachel Claudio & MC Assassin PLUS the Resonance  
+This night is going to be as huge as last year if not BIGGER!!  
+We've decided to keep the focus local cause that's what roller's all about, so we've got the best DJ/MC line up in Perth, some might say Australia, in Greg Packer with Assassin & Rachel and one of the excellent new emerging live acts in the Resonance.  
+Also making an appearance on the night will be Kent & Blend bringing you the roller sound early in the evening.  
+Add to this the prospect of a packed house both inside and out creating an awesome vibe & roller is definately the place to be to kick off your Maunday Thursday 2005 in style!!  
+Make sure you catch a cab and make sure you get down nice & early if you wanna grab a table.  
+Thread:  
+http://www.teknoscape.com.au/forums/showthread.php?t=18855
 
-- Source: Teknoscape eventguide #11223
+- Source: Teknoscape eventguide archive
+
+## Lineup
+
+- **Greg Packer**
+- **MC Assassin**
+- **Rachel Claudio**
+- **The Resonance**

@@ -7,6 +7,7 @@ event_type: "All Ages (AA)"
 venues:
   - "Wonderland Complex"
 promoters:
+  - "F.O.R.C.E"
   - "Loaded Dice"
 age_restriction: "All Ages"
 data_verified: true
@@ -18,7 +19,7 @@ data_verified: true
 
 - **Date:** Friday July 8th 2005 • 21:00 — 06:00 (+1)
 - **Venue:** Wonderland Complex (375 Marshall Road, Beechboro, WA 6063)
-- **Promoters:** Loaded Dice
+- **Promoters:** F.O.R.C.E, Loaded Dice
 - **Type:** All Ages (AA)
 - **Age Restriction:** All Ages
 - **Links:** [Source 1](https://web.archive.org/web/20060914152756/http://www.teknoscape.com.au/eventguide/11282/Wonderland_all_ages_-__8_Jul.html) · [Source 2](https://web.archive.org/web/20100303041916/http://www.forcewa.com:80/past_events.html) · [Source 3](https://web.archive.org/web/20050723083228/http://www.teknoscape.com.au/forums/archive/index.php/t-20664.html)

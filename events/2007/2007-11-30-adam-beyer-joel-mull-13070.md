@@ -43,3 +43,8 @@ www.ts-tix.com
 )
 
 - Source: Teknoscape eventguide #12077
+
+## Lineup
+
+- **Adam Beyer**
+- **Joel Mull**

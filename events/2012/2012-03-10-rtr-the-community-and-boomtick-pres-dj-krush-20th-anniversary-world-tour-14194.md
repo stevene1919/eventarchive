@@ -12,7 +12,7 @@ data_verified: false
 
 # RTR, The Community and Boomtick pres. DJ Krush 20th Anniversary World Tour
 
-- **Date:** Saturday March 10th 2012
+- **Date:** Saturday March 10th 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source 1](https://web.archive.org/web/20120404045233/http://www.teknoscape.com.au/event/rtr-the-community-and-boomtick-pres-dj-krush-20th-anniversary-world-tour/) · [Source 2](https://web.archive.org/web/20120405085831/http://www.teknoscape.com.au/forums/archive/index.php/t-54834.html)
@@ -42,3 +42,7 @@ Two-time WAMI nominated Diger Rokwell is the chameleon of Perth creative scene. 
 The Community gents round things of
 
 - Source: Teknoscape WordPress Calendar (2012-03-10)
+
+## Lineup
+
+- **DJ Krush**

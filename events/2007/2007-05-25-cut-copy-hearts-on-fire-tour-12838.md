@@ -5,6 +5,7 @@ year: 2007
 date: "2007-05-25"
 venues:
   - "Capitol"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -12,6 +13,7 @@ data_verified: false
 
 - **Date:** Friday May 25th 2007
 - **Venue:** Capitol (393 Murray Street, Perth WA 6000)
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11895/Cut_Copy_-_Hearts_on_Fire_tour.html)
 
 ## Event Details
@@ -34,3 +36,8 @@ www.ticketek.com.au
 http://www.inthemix.com.au
 
 - Source: Teknoscape eventguide #11895
+
+## Lineup
+
+- **Cut Copy**
+- **Mercy Arms**

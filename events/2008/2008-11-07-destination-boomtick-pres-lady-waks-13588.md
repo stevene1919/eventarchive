@@ -12,7 +12,7 @@ data_verified: false
 
 # Destination & Boomtick pres. Lady Waks
 
-- **Date:** Friday November 7th 2008
+- **Date:** Friday November 7th 2008 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source](https://web.archive.org/web/20081107071730/http://www.teknoscape.com.au/eventguide/12607/Destination__and__Boomtick_pres._Lady_Waks.html)
@@ -37,3 +37,10 @@ will be making a highly anticipated return to Australia this November – don’
 Check out Lady Waks on Boomtick.com.au
 
 - Source: Teknoscape eventguide #12607
+
+## Lineup
+
+- **Diistortion**
+- **Lady Waks**
+- **Marty McFly**
+- **Micah**

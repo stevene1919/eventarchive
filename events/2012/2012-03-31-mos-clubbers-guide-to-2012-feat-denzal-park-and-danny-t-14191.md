@@ -12,7 +12,7 @@ data_verified: false
 
 # MoS Clubbers Guide to 2012 feat Denzal Park and Danny T
 
-- **Date:** Saturday March 31st 2012
+- **Date:** Saturday March 31st 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source 1](https://web.archive.org/web/20120404043737/http://www.teknoscape.com.au/event/mos-clubbers-guide-to-2012-feat-denzal-park-and-danny-t/) · [Source 2](https://web.archive.org/web/20120405075212/http://www.teknoscape.com.au/forums/archive/index.php/t-54940.html)
@@ -40,3 +40,8 @@ Available at www.moshtix.com.au (http://www.moshtix.com.au/), 1300 GET TIX (438 
 Limited number of VIP tickets for $35+BF only available through Moshtix.
 
 - Source: Teknoscape WordPress Calendar (2012-03-31)
+
+## Lineup
+
+- **Danny T**
+- **Denzal Park**

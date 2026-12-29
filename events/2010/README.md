@@ -14,15 +14,15 @@ Total events: **89**
 | Fri 26 Feb 2010 | [LOKALS OF LIQUID FUNK](./2010-02-26-lokals-of-liquid-funk-13744.md) | Bar 138 |  |
 | Fri 26 Feb 2010 | [Open Decks Sessions! 2010 Ver 2.3](./2010-02-26-open-decks-sessions-2010-ver-2-3-13740.md) | Velvet Lounge |  |
 | Fri 26 Feb 2010 | [ReGrooved: Launch Party](./2010-02-26-regrooved-launch-party-13743.md) |  |  |
-| Sat 27 Feb 2010 | [FILYGORGEOUS- PRE PARTY](./2010-02-27-filygorgeous-pre-party-13746.md) |  |  |
+| Sat 27 Feb 2010 | [FILYGORGEOUS- PRE PARTY](./2010-02-27-filygorgeous-pre-party-13746.md) | The Sapphire Bar |  |
 | Sat 27 Feb 2010 | [Revolution](./2010-02-27-revolution-13745.md) | Rise Nightclub |  |
 | Sun 28 Feb 2010 | [fork.](./2010-02-28-fork-13748.md) | Geisha Nightclub |  |
 | Sun 28 Feb 2010 | [Future Music Festival 2010](./2010-02-28-future-music-festival-2010-111.md) | Ascot Racecourse | Festival |
 | Sun 28 Feb 2010 | [Lisa Lashes](./2010-02-28-lisa-lashes-13747.md) | Rise Nightclub |  |
-| Sun 28 Feb 2010 | [Official Future Music 2010 Afterparty!](./2010-02-28-official-future-music-2010-afterparty-13749.md) |  |  |
+| Sun 28 Feb 2010 | [Official Future Music 2010 Afterparty!](./2010-02-28-official-future-music-2010-afterparty-13749.md) | The Sapphire Bar |  |
 | Fri 5 Mar 2010 | [Force Majeure feat. Plaza de Funk (UK) & DJ Fhurst](./2010-03-05-force-majeure-feat-plaza-de-funk-uk-dj-fhurst-13752.md) | Ambar |  |
 | Fri 5 Mar 2010 | [Scott Brown](./2010-03-05-scott-brown-13751.md) | Rise Nightclub |  |
-| Fri 5 Mar 2010 | [The Gaslamp Killer :: Fri_05_March :: Devilles Pad](./2010-03-05-the-gaslamp-killer-fri-05-march-devilles-pad-13750.md) |  |  |
+| Fri 5 Mar 2010 | [The Gaslamp Killer :: Fri_05_March :: Devilles Pad](./2010-03-05-the-gaslamp-killer-fri-05-march-devilles-pad-13750.md) | Deville's Pad |  |
 | Sat 6 Mar 2010 | [JIM RIVERS // Global Underground Nubreed](./2010-03-06-jim-rivers-global-underground-nubreed-13754.md) | Shape Bar |  |
 | Sat 6 Mar 2010 | [Revolution presents... Travis Eddy](./2010-03-06-revolution-presents-travis-eddy-13753.md) | Rise Nightclub |  |
 | Fri 12 Mar 2010 | [Boomtick pres. Noob & Matt Walsh](./2010-03-12-boomtick-pres-noob-matt-walsh-13757.md) | Ambar |  |
@@ -65,7 +65,7 @@ Total events: **89**
 | Fri 27 Aug 2010 | [B.E.D : Breaks, Electro & Dubstep](./2010-08-27-b-e-d-breaks-electro-dubstep-13792.md) |  |  |
 | Fri 27 Aug 2010 | [Lee Coombs - Light and Dark](./2010-08-27-lee-coombs-light-and-dark-13790.md) | Ambar |  |
 | Fri 27 Aug 2010 | [Ministry of Sound Trance Nation Tour](./2010-08-27-ministry-of-sound-trance-nation-tour-13791.md) | Rise Nightclub |  |
-| Fri 27 Aug 2010 | [Rottofest 2010](./2010-08-27-rottofest-2010-13789.md) |  |  |
+| Fri 27 Aug 2010 | [Rottofest 2010](./2010-08-27-rottofest-2010-13789.md) | Rottnest Island |  |
 | Fri 27 Aug 2010 | [The Harem - Opening Party @ Geisha](./2010-08-27-the-harem-opening-party-geisha-13793.md) | Geisha Nightclub |  |
 | Sat 28 Aug 2010 | [Twins Party!](./2010-08-28-twins-party-13794.md) | Metro City |  |
 | Wed 1 Sep 2010 | [Rob Sparx (UK)](./2010-09-01-rob-sparx-uk-13795.md) | Bar Open |  |

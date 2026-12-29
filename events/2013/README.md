@@ -1,6 +1,6 @@
 # Events — 2013
 
-Total events: **64**
+Total events: **65**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -58,6 +58,7 @@ Total events: **64**
 | Sat 13 Jul 2013 | [CLASSIC DnB BOAT PARTY](./2013-07-13-classic-dnb-boat-party-11918.md) | Barrack Street Jetty - Pier 1 | Boat Party |
 | Sat 24 Aug 2013 | [REWIND THE VIBE feat. ULTRA-SONIC (UK) & Perth Old Skool DJ's](./2013-08-24-rewind-the-vibe-feat-ultra-sonic-uk-perth-old-skool-dj-s-240.md) | Gilkisons Dance Studio | Club Night |
 | Fri 30 Aug 2013 | [Inhibit 7th Birthday](./2013-08-30-inhibit-7th-birthday-245.md) | Shape Bar | Club Night |
+| Sat 31 Aug 2013 | [Reset Edge Of Reality](./2013-08-31-reset-edge-of-reality-14299.md) | Malaga Warehouse | All Ages (AA) |
 | Sat 5 Oct 2013 | [ELECTRIFIED - ILLUMINATE UV / Glow Ball feat. Proteus (Fin) & Sharkey (UK)](./2013-10-05-electrified-illuminate-uv-glow-ball-feat-proteus-fin-sharkey-uk-239.md) | Gilkisons Dance Studio | Club Night |
 | 30 Nov – 1 Dec 2013 | [Stereosonic 2013](./2013-11-30-stereosonic-2013-1535.md) | Claremont Showgrounds | Festival |
 | Thu 5 Dec 2013 | [A night with NOISIA & FOREIGN BEGGARS](./2013-12-05-a-night-with-noisia-foreign-beggars-238.md) | The Hi-Fi | Club Show |

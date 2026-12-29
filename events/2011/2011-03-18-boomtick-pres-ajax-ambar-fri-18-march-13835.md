@@ -21,3 +21,7 @@ Featuring: Ajax, Bacich, Philly Blunt, Time Travel Agent
 Venue: Ambar
 
 - Source: Teknoscape eventguide #13728
+
+## Lineup
+
+- **Ajax**

@@ -3,12 +3,15 @@ id: 13279
 name: "Peanut Butter Wolf (Stones Throw Records)"
 year: 2008
 date: "2008-06-01"
+venues:
+  - "The Manor (Leederville)"
 data_verified: false
 ---
 
 # Peanut Butter Wolf (Stones Throw Records)
 
 - **Date:** Sunday June 1st 2008 • 21:30 — 02:00 (+1)
+- **Venue:** The Manor (Leederville) (742 Newcastle Street, Leederville, WA 6007)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12421/Peanut_Butter_Wolf_(Stones_Throw_Records).html)
 
 ## Event Details
@@ -38,3 +41,9 @@ In  1996, Peanut Butter Wolf founded Stones Throw Records. Charizma’s posthumo
 Lately, PB Wolf has moved away from producing  (save the odd remix or compilation track) to build the Stones Throw label and to  travel as a DJ to Europe, Japan, Australia, Canada, and across the US. Through  his willingness to experiment and provide Stones Throw’s artists with musical  carte blanche, he has overseen the releases of Lootpack’s Soundpieces,  Quasimoto’s The Unseen, Breakestra’s Live Mix, Yesterdays New Quintet’s Angles  Without Edges, Madlib's Shades of Blue, and Jaylib's Champion  Sound.
 
 - Source: Teknoscape eventguide #12421
+
+## Lineup
+
+- **Charlie Bucket**
+- **Dan The Man**
+- **Peanut Butter Wolf**

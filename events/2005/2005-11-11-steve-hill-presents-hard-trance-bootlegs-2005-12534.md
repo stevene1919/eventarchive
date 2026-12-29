@@ -26,10 +26,21 @@ https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventgui
 
 ## Event Details
 
-Steve Hill presents Hard Trance Bootlegs 2005  
-Friday 11th November 2005  
-Rise / Masif  
-Rise... 139 James Street Northbridge
+Steve Hill  
+Masif Hard Trance Bootlegs  
+Steve Hill (UK, NZ, Sydney) "King of Euphoric Hard Dance"  
+aka Mr Bishi, Kumara, Voltswagen, Neon Lights  
+The man needs no introduction! In just over 7 years Steve has released over 100 productions sold over 250,000 singles, had his productions feature on over 1 million compilation and completed 7 world tours.  
+Steve's performances have become the thing of legend. His enthusiasm for the music is infectious! His fearless approach to business and pleasure has made him a respected figure in the scene.  
+Friday 11th November  
+Free DVD for the first 200 people thru the door.  
+Door sales only: 10pm  6am  
+Members (+1) $5 before 11pm; $10 thereafter  
+Non-members $10 before 11pm; $15 thereafter  
+Rise: 139 James Street Northbridge  9226 0322  
+www.rise.net.au
+
+- Source: Teknoscape eventguide archive
 
 ## Lineup
 

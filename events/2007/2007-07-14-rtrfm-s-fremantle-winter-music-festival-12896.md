@@ -10,7 +10,7 @@ data_verified: false
 
 # RTRFM’s Fremantle Winter Music Festival
 
-- **Date:** Saturday July 14th 2007
+- **Date:** Saturday July 14th 2007 • 18:00
 - **Venue:** Norfolk Basement (47 South Terrace, Fremantle, WA 6160)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11947/RTRFM’s_Fremantle_Winter_Music_Festival.html)
 

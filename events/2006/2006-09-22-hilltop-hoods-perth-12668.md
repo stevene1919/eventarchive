@@ -27,3 +27,8 @@ Friday 22nd September - Club Capitol, Perth
 $29+bf
 
 - Source: Teknoscape eventguide #11590
+
+## Lineup
+
+- **Hilltop Hoods**
+- **Mystro**

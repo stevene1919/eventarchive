@@ -33,3 +33,9 @@ Roller's 6th Birthday
 Thursday 8th December @ The Rosemount
 
 - Source: Teknoscape eventguide #11405
+
+## Lineup
+
+- **Greg Packer**
+- **Kito**
+- **MC Shureshock**

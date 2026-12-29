@@ -7,14 +7,18 @@ venues:
   - "The Globe Nightclub"
 promoters:
   - "Awarehouse"
+age_restriction: "18+"
 data_verified: false
 ---
 
 # Awarehouse Returns
 
+![Awarehouse Returns](../../assets/events/13956.jpg)
+
 - **Date:** Saturday May 25th 2002
 - **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000)
 - **Promoters:** Awarehouse
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100406030351/http://www.teknoscape.com.au/events/past02.html)
 
 ## Event Details

@@ -12,7 +12,7 @@ data_verified: false
 
 # Boomtick pres. Calvertron
 
-- **Date:** Friday November 18th 2011
+- **Date:** Friday November 18th 2011 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source 1](https://web.archive.org/web/20111111040112/http://www.teknoscape.com.au/events/month/) · [Source 2](https://web.archive.org/web/20120405085418/http://www.teknoscape.com.au/forums/archive/index.php/t-54023.html)
@@ -39,3 +39,7 @@ Available Tuesday 11 October
  (http://www.facebook.com/event.php?eid=293363647357030)
 
 - Source: Teknoscape WordPress Calendar (2011-11-18, /event/3436/)
+
+## Lineup
+
+- **Calvertron**

@@ -20,3 +20,11 @@ Featuring: Hickey/ Prodje/ Kitpop/ Delete Delete/Craig Hollwood)
 Venue: Bar 138 (138 Barrack Street) City Centre. Google map it ;)
 
 - Source: Teknoscape eventguide #12672
+
+## Lineup
+
+- **Craig Hollywood**
+- **Delete Delete**
+- **Hickey**
+- **Kit Pop**
+- **Prodje**

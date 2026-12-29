@@ -12,7 +12,7 @@ data_verified: false
 
 ![Ministry of Sound Electro House Sessions](../../assets/events/13022.jpg)
 
-- **Date:** Friday October 26th 2007
+- **Date:** Friday October 26th 2007 • 21:00
 - **Venue:** Capitol (393 Murray Street, Perth WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12098/Ministry_of_Sound_Electro_House_Sessions.html)
 
@@ -46,3 +46,10 @@ info@vegasmode.com.au
 www.unmanageablemusic.com
 
 - Source: Teknoscape eventguide #12098
+
+## Lineup
+
+- **Stafford Brothers**
+- **Tom Stephan**
+- **Tommy Trash**
+- **Yousef**

@@ -32,3 +32,9 @@ For his Street Scriptures Tour GURU will bring a more personal style to audience
 SONAR is proud to tour GURU, DJ DOO WOP and SOLAR because they stand apart in their ability to appeal to the mainstream and yet stay true to Hip Hop’s cultural roots. DATES AND DETAILS COMING SOON.
 
 - Source: Teknoscape eventguide #11266
+
+## Lineup
+
+- **DJ Doo Wop**
+- **Guru**
+- **Solar**

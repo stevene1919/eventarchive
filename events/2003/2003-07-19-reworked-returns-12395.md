@@ -4,6 +4,8 @@ name: "Reworked Returns"
 year: 2003
 date: "2003-07-19"
 event_type: "All Ages (AA)"
+venues:
+  - "Vertigo"
 age_restriction: "All Ages"
 data_verified: false
 ---
@@ -13,6 +15,7 @@ data_verified: false
 ![Reworked Returns](../../assets/events/12395.jpg)
 
 - **Date:** Saturday July 19th 2003 • 21:00 —  (+1)
+- **Venue:** Vertigo (87 Forsyth Street, O'Connor, WA 6163)
 - **Type:** All Ages (AA)
 - **Age Restriction:** All Ages
 - **Links:** [Source 1](https://web.archive.org/web/20050426133816/http://www.influencez.net/past_events.php?year=03) · [Source 2](https://hutchosravepage.com/review2003.htm)

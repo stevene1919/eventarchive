@@ -27,3 +27,9 @@ Ill Bill was the main voice behind the now disbanded Non Phixion, and is current
 His next project is a solo album on Uncle Howie Records entitled "The Hour Of Reprisal", slated for an early 2008 release. The album boasts appearances from Necro, Tech N9ne, Cypress Hill, Everlast, Bad Brains, Soulfly, Madball, Sick Jacken, Jedi Mind Tricks, Killswitch Engage, Immortal Technique, Q-Unique and Raekwon. It also features production by DJ Muggs, MoSS, Large Professor, T-Ray, DJ Lethal, DJ Premier, and Bill himself. He is also scheduled to release collabo albums with Raekwon, Jeru The Damaja, Sean Price, Crooked I and Vinnie Paz.
 
 - Source: Teknoscape eventguide #12274
+
+## Lineup
+
+- **Big Left**
+- **DJ Eclipse**
+- **Ill Bill**

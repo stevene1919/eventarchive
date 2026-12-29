@@ -24,20 +24,13 @@ data_verified: false
 
 ## Event Details
 
-Trancemit vs Theory  
-Friday 3rd August 2001  
-Presented by Nexus in conjunction with  
-Agentmad.  
-Ben Sims [UK]  
-What can be said about  
-Ben Sims  
-that you wouldn’t already have heard … a master 3 deck DJ‚ Ben Sims is considered one of the most unique and inspiring techno DJ’s in the world. He returns to Perth for a 3 hour-3 deck workout …  
-Puff  
-Mrw  
-Tickets: $25+BF.  
-Venue: Ambar Nightclub.
+Trancemit vs Hardgroove (2000-07-21) at Players Nightclub
 
-- Source: Teknoscape eventguide #10621
+-== Trancemit vs Hardgroove : [Fri 21st Jul 00] ==-  
+DJ's :- Ben Sims(UK), Puff, Mr.W.  
+Delirium/Trancemit presented this Techno/Hardgroove night - another in a long line of these parties by this very busy promotions team. Worth checking out always. Players/Limelight was the venue for this 18+ event. I was told it was well supported and a good night...I forgot! Anyone?
+
+- Source: Hutcho's Rave Page (review2000.htm)
 
 ## Lineup
 

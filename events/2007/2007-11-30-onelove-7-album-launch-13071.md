@@ -30,3 +30,9 @@ Accolades for Kaz’s work have been abundant with an ASCAP Award for Dance Reco
 The future for Kaz is exciting, and even more so for his audience, as he continues on his epic journey through dance music. With Kaz you don’t just get a DJ playing your favourite tracks for 2 hours, his impact is far greater. He doesn’t aspire to be like anyone else rather become someone that people aspire to, and in doing so has created an exclusive style all of his own, presenting sets that are unpredictable and edgy as he blends together a variety of genres rather than sticking to the rules.
 
 - Source: Teknoscape eventguide #12116
+
+## Lineup
+
+- **Acid Jacks**
+- **Deck Z**
+- **Kaz James**

@@ -11,7 +11,7 @@ data_verified: false
 # Minimal X-Posure
 
 - **Date:** Saturday September 29th 2007
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12092/Minimal_X-Posure.html)
 
 ## Event Details

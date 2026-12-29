@@ -36,3 +36,20 @@ add to this a local live-up stacked full of chainsaw wielding musical maniacs:
 all this in a scarily suitable space, tricked out with overpowering visuals, terrifyingly turgid inflatable art and all sorts of scary surprises. yours for only $35… look out for earlybird tickets and package deals with bourgeois bogans in wonderland and santas revenge… limited capacity… get in early so yr not left for dead…
 
 - Source: Teknoscape eventguide #11407
+
+## Lineup
+
+- **8-Ball**
+- **Deph One**
+- **James DXU**
+- **Max-a-billion**
+- **Mickey Dubwise**
+- **Munchie**
+- **Pauly Fatlace**
+- **Radicals**
+- **Rawhyde**
+- **Rommel**
+- **Teschnik**
+- **Tha Beetslappaz**
+- **The Resonance**
+- **Turbine 37**

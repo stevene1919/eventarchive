@@ -23,11 +23,22 @@ https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/p
 
 ## Event Details
 
-Tour at The Globe Nightclub featuring Luke Slater, Andy Morris, and Chris Coco.
+DJ Magazine Australian Tour featuring Luke Slater/Andy Morris/Chris  
+Coco - Sunday September 27 (Queens Birthday Long Weekend).  
+Expect a big party, big sound andlightshow, special decor and  
+some special surprises. More details in the coming weeks.  
+Techno Room Featuring:  
+LUKE SLATER(UK)  
+MRW - PUFF  
+TROY - JFOS  
+House Room Featuring:  
+ANDY MORRIS(UK) - CHRIS COCO(UK)  
+CHAD D - DAVE JACKSON  
+KREICE - FLEX  
+Tickets: $22+bf up to Sept 20th. $29 there after.  
+Venue: Globe Nightclub.
 
-- Date: Sunday, 27 September 1998  
-- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000  
-- Age: 18+
+- Source: Teknoscape past98 archive
 
 ## Lineup
 

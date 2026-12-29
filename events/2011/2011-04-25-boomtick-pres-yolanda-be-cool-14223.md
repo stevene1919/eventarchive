@@ -19,3 +19,7 @@ data_verified: false
 Original listing: Boomtick pres. Yolanda Be Cool
 
 - Source: Teknoscape WordPress Calendar (2011-04-25, /event/boomtick-pres-yolanda-be-cool/)
+
+## Lineup
+
+- **Yolanda Be Cool**

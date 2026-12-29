@@ -21,3 +21,11 @@ Featuring: Charlie Bucket, Special Package, Armee, Rob Maze, Aswon
 Venue: Bar Open Downstairs Club 234 William St Nth Bridge
 
 - Source: Teknoscape eventguide #12073
+
+## Lineup
+
+- **Armee**
+- **Aswon**
+- **Charlie Bucket**
+- **Rob Maze**
+- **Special Package**

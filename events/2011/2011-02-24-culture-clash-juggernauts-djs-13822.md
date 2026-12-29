@@ -3,12 +3,15 @@ id: 13822
 name: "Culture Clash: Juggernauts DJS"
 year: 2011
 date: "2011-02-24"
+venues:
+  - "The Newport Hotel"
 data_verified: false
 ---
 
 # Culture Clash: Juggernauts DJS
 
 - **Date:** Thursday February 24th 2011
+- **Venue:** The Newport Hotel (2 South Terrace, Fremantle, WA 6160)
 - **Links:** [Source](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13720/Culture_Clash-_Juggernauts_DJS.html)
 
 ## Event Details
@@ -30,3 +33,7 @@ Paris
 and are now are ready to have some fun in their homeland.
 
 - Source: Teknoscape eventguide #13720
+
+## Lineup
+
+- **Midnight Juggernauts**

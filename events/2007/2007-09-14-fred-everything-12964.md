@@ -33,3 +33,7 @@ Tickets can be purchased from Planet Video, 78 Records or at
 www.inthemix.com.au
 
 - Source: Teknoscape eventguide #12051
+
+## Lineup
+
+- **Fred Everything**

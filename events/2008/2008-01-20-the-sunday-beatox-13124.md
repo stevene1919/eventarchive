@@ -3,12 +3,15 @@ id: 13124
 name: "The Sunday Beatox"
 year: 2008
 date: "2008-01-20"
+venues:
+  - "Uber Bar"
 data_verified: false
 ---
 
 # The Sunday Beatox
 
-- **Date:** Sunday January 20th 2008
+- **Date:** Sunday January 20th 2008 • 14:00
+- **Venue:** Uber Bar (774 Albany Highway, East Victoria Park, WA 6101)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12233/The_Sunday_Beatox.html
 https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12249/The_Sunday_Beatox.html)
 
@@ -24,3 +27,9 @@ Laying down the vibes of Breakbeat with a sprinkle of Tech House, Garage and eve
 If your in for an 'intelligent Sunday Arvo' with great crew and great music look no further....
 
 - Source: Teknoscape eventguide #12233
+
+## Lineup
+
+- **Alba**
+- **Dazz K**
+- **Menis**

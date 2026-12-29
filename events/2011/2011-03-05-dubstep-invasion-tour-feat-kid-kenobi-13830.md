@@ -21,3 +21,7 @@ Featuring: Kid Kenobi, DYP, Rekab, Micah
 Venue: Ambar
 
 - Source: Teknoscape eventguide #13723
+
+## Lineup
+
+- **Kid Kenobi**

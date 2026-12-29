@@ -6,6 +6,7 @@ date: "1998-06-13"
 event_type: "Club Night"
 promoters:
   - "Yummy Crew"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -16,6 +17,7 @@ data_verified: true
 - **Date:** Saturday June 13th 1998
 - **Promoters:** Yummy Crew
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm
 https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 

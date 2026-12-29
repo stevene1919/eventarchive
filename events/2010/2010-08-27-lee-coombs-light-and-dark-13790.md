@@ -34,3 +34,11 @@ and
 Moshtix
 
 - Source: Teknoscape eventguide #13541
+
+## Lineup
+
+- **Ben Mac**
+- **Kill Dyl**
+- **Lee Coombs**
+- **Prizzy**
+- **Tee El**

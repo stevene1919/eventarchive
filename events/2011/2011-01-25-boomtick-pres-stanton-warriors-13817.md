@@ -49,3 +49,7 @@ Full details available here
 .
 
 - Source: Teknoscape eventguide #13653
+
+## Lineup
+
+- **Stanton Warriors**

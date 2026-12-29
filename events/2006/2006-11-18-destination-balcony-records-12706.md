@@ -35,3 +35,8 @@ Featuring : Signal Drivers, Karlsav, Taxman, Markey, Hoppy
 Venue :  Odessey, Lord Forrest Hotel, Bunbury
 
 - Source: Teknoscape eventguide #11686
+
+## Lineup
+
+- **Karlsav**
+- **Signal Drivers**

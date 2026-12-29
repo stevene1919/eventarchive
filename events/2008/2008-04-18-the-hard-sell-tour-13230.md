@@ -10,7 +10,7 @@ data_verified: false
 
 # The Hard Sell Tour
 
-- **Date:** Friday April 18th 2008
+- **Date:** Friday April 18th 2008 • 22:00
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12300/The_Hard_Sell_Tour.html)
 
@@ -31,3 +31,8 @@ Don't miss this rare appearance by two of California's most cutting-edge DJs.
 Local Support to be announced.
 
 - Source: Teknoscape eventguide #12300
+
+## Lineup
+
+- **Cut Chemist**
+- **DJ Shadow**

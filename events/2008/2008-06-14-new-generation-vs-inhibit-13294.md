@@ -10,7 +10,7 @@ data_verified: false
 
 # New Generation vs Inhibit
 
-- **Date:** Saturday June 14th 2008
+- **Date:** Saturday June 14th 2008 • 22:00
 - **Venue:** Maxx Nightclub (49 Boas Avenue, Joondalup, WA 6027)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12411/New_Generation_vs_Inhibit.html)
 
@@ -36,3 +36,10 @@ Mc's:
 J.Rippa - Webbz - Bear - Pugz
 
 - Source: Teknoscape eventguide #12411
+
+## Lineup
+
+- **Dub Alley**
+- **Illusiv**
+- **Rowdy**
+- **Skinny**

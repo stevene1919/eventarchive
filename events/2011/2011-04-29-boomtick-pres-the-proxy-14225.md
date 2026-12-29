@@ -19,3 +19,7 @@ data_verified: false
 Original listing: Boomtick pres. The Proxy
 
 - Source: Teknoscape WordPress Calendar (2011-04-29, /event/boomtick-pres-the-proxy/)
+
+## Lineup
+
+- **Proxy**

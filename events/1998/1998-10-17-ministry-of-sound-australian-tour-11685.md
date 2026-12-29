@@ -6,6 +6,7 @@ date: "1998-10-17"
 event_type: "Tour"
 promoters:
   - "Ministry of Sound"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -16,6 +17,7 @@ data_verified: true
 - **Date:** Saturday October 17th 1998
 - **Promoters:** Ministry of Sound
 - **Type:** Tour
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm
 https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 

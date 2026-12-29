@@ -12,6 +12,8 @@ data_verified: true
 
 # Jazz + Bass Sessions Tour
 
+![Jazz + Bass Sessions Tour](../../assets/events/11625.jpg)
+
 - **Date:** Saturday May 16th 1998
 - **Venue:** The Factory Nightclub (413-417 Murray Street, Perth, WA 6000)
 - **Type:** Tour

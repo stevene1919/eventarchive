@@ -38,3 +38,7 @@ Turntables, guitar, theremin, live VJ
 come & get ya eardrums blasted - all aother bands are Death Metal / Hardcore
 
 - Source: Teknoscape eventguide #12427
+
+## Lineup
+
+- **Masonik**

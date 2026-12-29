@@ -24,3 +24,10 @@ Cost: $55
 Organizer: Origin NYE
 
 - Source: Teknoscape WordPress Calendar (2013-04-24)
+
+## Lineup
+
+- **Baauer**
+- **Eats Everything**
+- **Mosca**
+- **ShockOne**

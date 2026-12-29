@@ -24,3 +24,11 @@ Price: &12 or $8
 Get ready for another mammothly satisfying NyQuist Club Sandwich, with more sauce and filling than a McFeast, with extra beatroot to boot! A night stuffed with all you favourite NyQuist FreQs solo and in da trio. Smirkingly satisfying...
 
 - Source: Teknoscape eventguide #11945
+
+## Lineup
+
+- **Beauty School Drop Out**
+- **Buda**
+- **Nyquist Freqs**
+- **Prizzy**
+- **Wish**

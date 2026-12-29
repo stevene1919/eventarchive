@@ -19,3 +19,8 @@ data_verified: false
 Original listing: Boomtick pres STANTON WARRIORS [UK] + FAR TOO LOUD [UK]
 
 - Source: Teknoscape WordPress Calendar (2013-03-31, /event/boomtick-pres-stanton-warriors-uk-far-too-loud-uk/)
+
+## Lineup
+
+- **Far Too Loud**
+- **Stanton Warriors**

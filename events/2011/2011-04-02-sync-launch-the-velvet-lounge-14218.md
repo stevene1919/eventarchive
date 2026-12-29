@@ -11,7 +11,7 @@ data_verified: false
 # SYNC launch @ The Velvet Lounge
 
 - **Date:** Saturday April 2nd 2011
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20110504070735/http://www.teknoscape.com.au/events/2011-04/)
 
 ## Event Details

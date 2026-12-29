@@ -8,7 +8,7 @@ data_verified: false
 
 # Transmission Black Magic
 
-- **Date:** Friday May 27th 2005
+- **Date:** Friday May 27th 2005 • 22:00 — 06:00 (+1)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11251/Transmission_Black_Magic_-_27_May.html)
 
 ## Event Details
@@ -24,3 +24,9 @@ Members (+1) $15 before 11pm $20 thereafter
 Non-members $20 before 11pm $25 thereafter
 
 - Source: Teknoscape eventguide #11251
+
+## Lineup
+
+- **DJ Zany**
+- **Dave 202**
+- **Steve Hill**

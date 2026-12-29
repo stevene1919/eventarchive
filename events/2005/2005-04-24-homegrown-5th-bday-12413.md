@@ -35,7 +35,7 @@ Club Night at HEAT NIGHTCLUB.
 
 ### Main Room
 
-*Hosted by: Jay Rippa, MC Assassin, RuffyGee*
+*Hosted by: Jay Rippa, MC Assassin, MC Ruffy Gee*
 
 - `2005-04-24` **Frantik**
 - `2005-04-24` **Gusto**

@@ -7,14 +7,18 @@ venues:
   - "Heat Nightclub"
 promoters:
   - "Omega"
+age_restriction: "18+"
 data_verified: false
 ---
 
 # Omega: Abstraction - First Birthday
 
+![Omega: Abstraction - First Birthday](../../assets/events/14070.jpg)
+
 - **Date:** Saturday February 7th 2004
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Omega
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100519124642/http://www.teknoscape.com.au/events/past.html)
 
 ## Event Details

@@ -26,3 +26,7 @@ Cost: $15
 Organizer: Boomtick
 
 - Source: Teknoscape WordPress Calendar (2013-05-04)
+
+## Lineup
+
+- **Surecut Kids**

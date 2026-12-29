@@ -5,6 +5,7 @@ year: 2005
 date: "2005-10-01"
 venues:
   - "Heat Nightclub"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -12,8 +13,9 @@ data_verified: false
 
 ![Bedrock Original Tour](../../assets/events/13511.jpg)
 
-- **Date:** Saturday October 1st 2005
+- **Date:** Saturday October 1st 2005 • 22:00
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11301/Bedrock_Original_Tour_-_1_Oct.html)
 
 ## Event Details
@@ -44,3 +46,12 @@ Venue: Heat Nightclub (187 Stirling Street, Perth)
 Date: 1st October 2005, Doors open 10pm!
 
 - Source: Teknoscape eventguide #11301
+
+## Lineup
+
+- **Chad D**
+- **Kriece**
+- **Luke Fair**
+- **Neil Bamber**
+- **Sean Chee**
+- **Ziad**

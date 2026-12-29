@@ -25,3 +25,11 @@ Venue: Shape
 Price: $5 before 11pm; $10 thereafter
 
 - Source: Teknoscape eventguide #12962
+
+## Lineup
+
+- **Dair**
+- **Muller**
+- **Proximity Effect**
+- **Q-Bik**
+- **Rekab**

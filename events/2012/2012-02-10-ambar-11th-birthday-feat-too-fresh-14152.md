@@ -24,3 +24,7 @@ Cost: 15.00 presales
 Organizer: Boomtick
 
 - Source: Teknoscape WordPress Calendar (2012-02-10)
+
+## Lineup
+
+- **Too Fresh**

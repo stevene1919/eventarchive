@@ -12,7 +12,7 @@ data_verified: false
 
 # AC Slater : Guest List Only Show!
 
-- **Date:** Saturday February 18th 2012
+- **Date:** Saturday February 18th 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source 1](https://web.archive.org/web/20120426012404/http://www.teknoscape.com.au/event/ac-slater-guest-list-only-show/) · [Source 2](https://web.archive.org/web/20120405080642/http://www.teknoscape.com.au/forums/archive/index.php/t-54760.html)
@@ -48,3 +48,7 @@ There will not be door sales for this event.
 :thumbsup:
 
 - Source: Teknoscape WordPress Calendar (2012-02-18)
+
+## Lineup
+
+- **AC Slater**

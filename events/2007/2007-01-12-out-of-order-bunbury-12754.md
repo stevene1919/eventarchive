@@ -17,3 +17,7 @@ Featuring: Psidream
 Venue: The Odessey
 
 - Source: Teknoscape eventguide #11748
+
+## Lineup
+
+- **Psidream**

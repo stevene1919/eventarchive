@@ -21,3 +21,7 @@ Featuring: SLAM, Flex, AarinF, Richard Lee
 Venue: Geisha Bar
 
 - Source: Teknoscape eventguide #13679
+
+## Lineup
+
+- **Slam**

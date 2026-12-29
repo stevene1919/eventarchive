@@ -1,11 +1,12 @@
 # Events — 2005
 
-Total events: **225**
+Total events: **227**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
 | Sat 1 Jan 2005 | [Sunshine People 2005](./2005-01-01-sunshine-people-2005-35.md) | Mulberry Estate | Festival |
 | Fri 7 Jan 2005 | [Omega: Trancefixion](./2005-01-07-omega-trancefixion-13410.md) |  |  |
+| Sat 8 Jan 2005 | [MaD BBQ](./2005-01-08-mad-bbq-14290.md) | Malaga Warehouse | Warehouse Party |
 | Sat 8 Jan 2005 | [PENDULUM present IN THE FIRE : The Official Pendulum Album Preview Party 2005](./2005-01-08-pendulum-present-in-the-fire-the-official-pendulum-album-preview-party-2-36.md) | Heat Nightclub | Launch |
 | Sun 9 Jan 2005 | [Summadayze 2005](./2005-01-09-summadayze-2005-37.md) | Supreme Court Gardens | Festival |
 | Sun 9 Jan 2005 | [Tsunami Dance Aid](./2005-01-09-tsunami-dance-aid-12538.md) | Rise Nightclub | Club Night |
@@ -68,16 +69,17 @@ Total events: **225**
 | Fri 1 Apr 2005 | [Phil K Y4K Tour](./2005-04-01-phil-k-y4k-tour-13443.md) | Heat Nightclub |  |
 | Sat 2 Apr 2005 | [The Loose Cannons](./2005-04-02-the-loose-cannons-13444.md) |  |  |
 | Fri 8 Apr 2005 | [A Cautionary Tale](./2005-04-08-a-cautionary-tale-12416.md) | Heat Nightclub | Club Night |
+| Sat 9 Apr 2005 | [MaD BBQ III](./2005-04-09-mad-bbq-iii-14291.md) | Malaga Warehouse | Warehouse Party |
 | Sat 9 Apr 2005 | [Trafik's 2nd Birthday](./2005-04-09-trafik-s-2nd-birthday-13445.md) |  |  |
 | Thu 14 Apr 2005 | [Dave Miller Album Launch](./2005-04-14-dave-miller-album-launch-13446.md) |  |  |
-| Fri 15 Apr 2005 | [RESET](./2005-04-15-reset-12415.md) |  | All Ages (AA) |
+| Fri 15 Apr 2005 | [RESET](./2005-04-15-reset-12415.md) | The Temple (Balcatta) | All Ages (AA) |
 | Fri 15 Apr 2005 | [Ultra-Sonic](./2005-04-15-ultra-sonic-12543.md) | Rise Nightclub | Club Night |
 | Sat 16 Apr 2005 | [Explicit Lyrics / 8km MC Comp](./2005-04-16-explicit-lyrics-8km-mc-comp-13447.md) |  |  |
 | Tue 19 Apr 2005 | [Matty B](./2005-04-19-matty-b-13448.md) |  |  |
 | Fri 22 Apr 2005 | [Kai Tracid (Tracid Traxxx)](./2005-04-22-kai-tracid-tracid-traxxx-12533.md) | Rise Nightclub | Club Night |
 | Sat 23 Apr 2005 | [Shy Fx & Mc Skibadee](./2005-04-23-shy-fx-mc-skibadee-12414.md) | Heat Nightclub | Club Night |
 | Sat 23 Apr 2005 | [Synthetic Beats CD Launch Party](./2005-04-23-synthetic-beats-cd-launch-party-13449.md) | Ambar |  |
-| Sun 24 Apr 2005 | [360](./2005-04-24-360-13450.md) |  |  |
+| Sun 24 Apr 2005 | [360](./2005-04-24-360-13450.md) | Metro City |  |
 | Sun 24 Apr 2005 | [Anne Savage [UK]](./2005-04-24-anne-savage-uk-12465.md) | Rise Nightclub | Club Night |
 | Sun 24 Apr 2005 | [HOMEGROWN 5th BDAY!](./2005-04-24-homegrown-5th-bday-12413.md) | Heat Nightclub | Club Night |
 | Sun 24 Apr 2005 | [Secret Vibes](./2005-04-24-secret-vibes-47.md) | Bush SW WA | Doof |
@@ -123,7 +125,7 @@ Total events: **225**
 | Fri 8 Jul 2005 | [Wonderland (AA)](./2005-07-08-wonderland-aa-64.md) | Wonderland Complex | All Ages (AA) |
 | Sat 9 Jul 2005 | [GROOVERIDER](./2005-07-09-grooverider-1434.md) | Ambar | Club Night |
 | Sat 9 Jul 2005 | [Lounge Lovin'](./2005-07-09-lounge-lovin-13480.md) |  |  |
-| Fri 15 Jul 2005 | [Dekwrekka *all ages*](./2005-07-15-dekwrekka-all-ages-13481.md) |  |  |
+| Fri 15 Jul 2005 | [Dekwrekka *all ages*](./2005-07-15-dekwrekka-all-ages-13481.md) |  | All Ages (AA) |
 | Fri 15 Jul 2005 | [jigsaw 2005 opening party](./2005-07-15-jigsaw-2005-opening-party-13483.md) | The Bakery |  |
 | Fri 15 Jul 2005 | [Nick Skitz](./2005-07-15-nick-skitz-12516.md) | Rise Nightclub | Club Night |
 | Fri 15 Jul 2005 | [Plastic Surgery](./2005-07-15-plastic-surgery-13482.md) | The Church Nightclub |  |
@@ -141,11 +143,11 @@ Total events: **225**
 | Fri 12 Aug 2005 | [Agnelli & Nelson](./2005-08-12-agnelli-nelson-1435.md) | Rise Nightclub | Club Night |
 | Fri 12 Aug 2005 | [Chris Lum](./2005-08-12-chris-lum-13492.md) |  |  |
 | Sat 13 Aug 2005 | [Bass Sessions 1](./2005-08-13-bass-sessions-1-1436.md) | Ambar, Gilkisons Dance Studio | Club Night |
-| Sat 13 Aug 2005 | [Pendulum *All ages*](./2005-08-13-pendulum-all-ages-13493.md) |  |  |
+| Sat 13 Aug 2005 | [Pendulum *All ages*](./2005-08-13-pendulum-all-ages-13493.md) |  | All Ages (AA) |
 | Fri 19 Aug 2005 | [INTRST8>10](./2005-08-19-intrst8-10-13495.md) |  |  |
 | Fri 19 Aug 2005 | [Radiothon Opening Party](./2005-08-19-radiothon-opening-party-13496.md) | Leederville Hotel |  |
 | Fri 19 Aug 2005 | [Re-Rewind: UK Garage Reunion](./2005-08-19-re-rewind-uk-garage-reunion-13494.md) | Ambar |  |
-| Fri 26 Aug 2005 | [BackFlash](./2005-08-26-backflash-13497.md) |  |  |
+| Fri 26 Aug 2005 | [BackFlash](./2005-08-26-backflash-13497.md) | The Sapphire Bar |  |
 | Fri 26 Aug 2005 | [Déjà Vu](./2005-08-26-deja-vu-12490.md) | Rise Nightclub | Club Night |
 | Fri 26 Aug 2005 | [Jigsaw 01](./2005-08-26-jigsaw-01-13498.md) |  |  |
 | Sat 27 Aug 2005 | [Mix Master Mike](./2005-08-27-mix-master-mike-13499.md) |  |  |
@@ -181,7 +183,7 @@ Total events: **225**
 | Fri 28 Oct 2005 | [Ministry of Sound The Annual Tour](./2005-10-28-ministry-of-sound-the-annual-tour-1442.md) | Metro City, Old Berlin, Rise Nightclub | Tour |
 | Fri 28 Oct 2005 | [Monster Mash](./2005-10-28-monster-mash-13519.md) | Heat Nightclub |  |
 | Sat 29 Oct 2005 | [Fat Freddys Drop](./2005-10-29-fat-freddys-drop-13521.md) |  |  |
-| Sat 29 Oct 2005 | [Fundamental 3 *All ages](./2005-10-29-fundamental-3-all-ages-13522.md) |  |  |
+| Sat 29 Oct 2005 | [Fundamental 3 *All ages](./2005-10-29-fundamental-3-all-ages-13522.md) |  | All Ages (AA) |
 | Sat 29 Oct 2005 | [Hydrophonik](./2005-10-29-hydrophonik-13520.md) |  |  |
 | Fri 4 Nov 2005 | [Rogue DJs](./2005-11-04-rogue-djs-13523.md) |  |  |
 | Fri 11 Nov 2005 | [Raw Fusion Sound System](./2005-11-11-raw-fusion-sound-system-13524.md) | Ambar |  |
@@ -197,7 +199,7 @@ Total events: **225**
 | Fri 25 Nov 2005 | [The Punters Choice](./2005-11-25-the-punters-choice-13531.md) | Ambar |  |
 | Sat 26 Nov 2005 | [Subcultre Festival](./2005-11-26-subcultre-festival-1444.md) | Belmont Park Racecourse | Festival |
 | Fri 2 Dec 2005 | [Amber Savage](./2005-12-02-amber-savage-12476.md) | Rise Nightclub | Club Night |
-| Fri 2 Dec 2005 | [Energise *All ages](./2005-12-02-energise-all-ages-13533.md) | Cleaver Tce Warehouse |  |
+| Fri 2 Dec 2005 | [Energise *All ages](./2005-12-02-energise-all-ages-13533.md) | Cleaver Tce Warehouse | All Ages (AA) |
 | Fri 2 Dec 2005 | [Habitat Electro featuring DJ Sveta](./2005-12-02-habitat-electro-featuring-dj-sveta-13534.md) | Ambar |  |
 | Fri 2 Dec 2005 | [Omega: Abstraction](./2005-12-02-omega-abstraction-1504.md) | Heat Nightclub | Club Show |
 | Fri 2 Dec 2005 | [Tru$t Fund Babie$](./2005-12-02-tru-t-fund-babie-13532.md) |  |  |
@@ -227,5 +229,5 @@ Total events: **225**
 | Sat 31 Dec 2005 | [Battle Of The Bands](./2005-12-31-battle-of-the-bands-13553.md) | Ambar |  |
 | Sat 31 Dec 2005 | [calyx and dom & roland](./2005-12-31-calyx-and-dom-roland-1448.md) | Heat Nightclub | Club Night |
 | Sat 31 Dec 2005 | [Countdown 2006](./2005-12-31-countdown-2006-13554.md) | Leederville Hotel |  |
-| Sat 31 Dec 2005 | [Exodus - all ages](./2005-12-31-exodus-all-ages-13555.md) | Old Berlin |  |
+| Sat 31 Dec 2005 | [Exodus - all ages](./2005-12-31-exodus-all-ages-13555.md) | Old Berlin | All Ages (AA) |
 | Sat 31 Dec 2005 | [The Jigsaw NYE Massacre](./2005-12-31-the-jigsaw-nye-massacre-13552.md) | The Bakery |  |

@@ -26,12 +26,28 @@ https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/p
 
 ## Event Details
 
-Club Night at PICA featuring Derrick Carter, Jon Hardy, Dave Jackson, Dan The Man, Rudy, Martin L, Chad D, and Emmanuel.
+26th Dec '98  
+After the success of Ministry of Sound, Delirium are to present their  
+traditional Boxing Day Science Fiction event. This event will be HUGE and like last year a 2000 plus crowd is expected.  
+Details as to when tickets go on sale will be released soon.  
+Featuring Room 1:  
+DERRICK CARTER (Chicago) -  JON HARDY (Sydney)  
+Support:  
+DAN THE MAN - DAVE JaCKSON  
+RUDY - MARTIN L  
+CHAD D - EMMANUEL  
+Featuring Room 2:  
+OLIVER LIEB (Germany)  
+Germany's finest in an exclusive LIVE performance.  
+SPACE DJ'z  
+UK's 4-deck techno terrorists  
+JASE FROM OUTTA SPACE - NU-23  
+MRW - PUFF  
+TROY - KRIECE  
+Tickets: $30+bf, After December 12 tickets will be $35+bf  
+Venue: Perth Institute of Contempory Arts (51 James Street Northbridge).
 
-- Date: Saturday, 26 December 1998  
-- Venue: PICA, 51 James Street, Northbridge, WA 6003  
-- Presented by: Delirium  
-- Age: 18+
+- Source: Teknoscape past98 archive
 
 ## Lineup
 

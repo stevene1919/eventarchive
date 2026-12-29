@@ -21,3 +21,7 @@ Cost: $15
 Organizer: Soul Project
 
 - Source: Teknoscape WordPress Calendar (2011-10-01)
+
+## Lineup
+
+- **Sonny Fodera**

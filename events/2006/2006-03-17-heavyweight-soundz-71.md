@@ -8,6 +8,7 @@ venues:
   - "Capitol"
 promoters:
   - "Loaded Dice"
+  - "inthemix.com.au"
 age_restriction: "18+"
 data_verified: false
 ---
@@ -16,7 +17,7 @@ data_verified: false
 
 - **Date:** Friday March 17th 2006 • 22:00 — 05:00 (+1)
 - **Venue:** Capitol (393 Murray Street, Perth WA 6000)
-- **Promoters:** Loaded Dice
+- **Promoters:** Loaded Dice, inthemix.com.au
 - **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20090107025608/http://www.teknoscape.com.au/eventguide/11454/Heavyweight_Soundz.html) · [Source 2](https://web.archive.org/web/20060918020344/http://www.teknoscape.com.au/?action=expand&id=119)

@@ -53,3 +53,10 @@ For more information:
 www.ministryofsound.com
 
 - Source: Teknoscape eventguide #11883
+
+## Lineup
+
+- **Derrick May**
+- **James Zabiela**
+- **Nic Fanciulli**
+- **Shapeshifter**

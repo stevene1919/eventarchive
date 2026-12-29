@@ -35,3 +35,11 @@ Upstairs Shape Bar 237 Hay St East Perth
 $5 Before 11 / $10 After
 
 - Source: Teknoscape eventguide #12643
+
+## Lineup
+
+- **Greg Packer**
+- **Phetsta**
+- **Sardi**
+- **ShockOne**
+- **X-Sessiv**

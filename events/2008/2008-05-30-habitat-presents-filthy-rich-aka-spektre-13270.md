@@ -48,3 +48,12 @@ Rich is also one half of the uber-cool production outfit Spektre with Paul Maddo
 - Mike Monday
 
 - Source: Teknoscape eventguide #12412
+
+## Lineup
+
+- **Cody**
+- **Filthy Rich**
+- **Flex**
+- **Fritz**
+- **Sean Chee**
+- **Travis**

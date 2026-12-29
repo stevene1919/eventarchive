@@ -3,12 +3,16 @@ id: 13234
 name: "All Ages After Party"
 year: 2008
 date: "2008-04-19"
+event_type: "All Ages (AA)"
+age_restriction: "All Ages"
 data_verified: false
 ---
 
 # All Ages After Party
 
 - **Date:** Saturday April 19th 2008 • 22:00 — 06:00 (+1)
+- **Type:** All Ages (AA)
+- **Age Restriction:** All Ages
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12381/All_Ages_After_Party.html)
 
 ## Event Details
@@ -48,3 +52,12 @@ F.O.R.C.E.
 ENTERTAINMENT
 
 - Source: Teknoscape eventguide #12381
+
+## Lineup
+
+- **Access**
+- **Bastian**
+- **Dair**
+- **Hutcho**
+- **Inspekt**
+- **Nitrous**

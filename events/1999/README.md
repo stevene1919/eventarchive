@@ -34,7 +34,7 @@ Total events: **191**
 | Fri 26 Feb 1999 | [Back II Life](./1999-02-26-back-ii-life-11430.md) | Greenwich Bar | Club Night |
 | Sat 27 Feb 1999 | [Breakbeat v1.1](./1999-02-27-breakbeat-v1-1-11432.md) | Players Nightclub | Club Night |
 | Sat 27 Feb 1999 | [Deep Drum](./1999-02-27-deep-drum-11433.md) | Il Trovatore | Club Night |
-| Sat 27 Feb 1999 | [Return to the Source](./1999-02-27-return-to-the-source-11431.md) | Awarehouse | Club Night |
+| Sat 27 Feb 1999 | [Return to the Source](./1999-02-27-return-to-the-source-11431.md) | Awarehouse | Warehouse Party |
 | Sun 28 Feb 1999 | [Fifth Dimension](./1999-02-28-fifth-dimension-11434.md) | Gravity Nightclub | Club Night |
 | Thu 4 Mar 1999 | [Renaissance](./1999-03-04-renaissance-12089.md) |  | Club Night |
 | Sat 6 Mar 1999 | [Renaissance Australian Tour](./1999-03-06-renaissance-australian-tour-11435.md) | The Globe Nightclub | Tour |
@@ -113,7 +113,7 @@ Total events: **191**
 | Sat 28 Aug 1999 | [Wild and Lethal Fashion/Dance Party](./1999-08-28-wild-and-lethal-fashion-dance-party-11506.md) | Jack Sue Gallery | Club Night |
 | Wed 1 Sep 1999 | [Plush](./1999-09-01-plush-11508.md) | Redheads Nightclub | Club Night |
 | Thu 2 Sep 1999 | [Bassik Training](./1999-09-02-bassik-training-11509.md) | The Red Sea Nightclub | Club Night |
-| Sat 4 Sep 1999 | [Liberator](./1999-09-04-liberator-11510.md) | Awarehouse | Club Night |
+| Sat 4 Sep 1999 | [Liberator](./1999-09-04-liberator-11510.md) | Awarehouse | Warehouse Party |
 | Thu 9 Sep 1999 | [Deep Down International Part 1](./1999-09-09-deep-down-international-part-1-11511.md) | Greenwich Bar | Club Night |
 | Fri 10 Sep 1999 | [Electronic](./1999-09-10-electronic-11512.md) | Redheads Nightclub | Club Night |
 | Sat 11 Sep 1999 | [Loaded Dice](./1999-09-11-loaded-dice-11514.md) | Players Nightclub | Club Night |
@@ -141,7 +141,7 @@ Total events: **191**
 | Sat 9 Oct 1999 | [Sabotage](./1999-10-09-sabotage-11534.md) | Detour Nightclub | Club Night |
 | Sat 16 Oct 1999 | [Justin Robertson](./1999-10-16-justin-robertson-11536.md) | Fuel Bar & Cafe | Club Night |
 | Thu 21 Oct 1999 | [Stungun](./1999-10-21-stungun-11537.md) | Greenwich Bar | Launch |
-| Sat 23 Oct 1999 | [Deep Drum 5](./1999-10-23-deep-drum-5-11538.md) | 339 Hay Street | Club Night |
+| Sat 23 Oct 1999 | [Deep Drum 5](./1999-10-23-deep-drum-5-11538.md) | 339 Hay Street | Warehouse Party |
 | Sat 23 Oct 1999 | [Dynamix](./1999-10-23-dynamix-11539.md) | Osborne Park Warehouse | Warehouse Party |
 | Sat 23 Oct 1999 | [Transform](./1999-10-23-transform-11540.md) | Perth City Farm | Warehouse Party |
 | Mon 25 Oct 1999 | [Battle For Bedroom DJ Supremacy](./1999-10-25-battle-for-bedroom-dj-supremacy-11541.md) | Hyde Park Hotel | Club Night |

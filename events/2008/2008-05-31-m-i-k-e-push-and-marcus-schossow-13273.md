@@ -37,3 +37,8 @@ Non-members $10 before 11pm, $20 thereafter.
 Rise…139 James Street Northbridge 9226 0322 www.rise.net.au
 
 - Source: Teknoscape eventguide #12399
+
+## Lineup
+
+- **M.I.K.E. Push**
+- **Marcus Schössow**

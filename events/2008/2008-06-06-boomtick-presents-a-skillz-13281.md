@@ -12,7 +12,7 @@ data_verified: false
 
 # Boomtick presents A-Skillz
 
-- **Date:** Friday June 6th 2008
+- **Date:** Friday June 6th 2008 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12395/Boomtick_presents_A-Skillz.html)
@@ -39,3 +39,11 @@ Tickets: $25+BF
 Available 29 March 2008 from Planet Video, Mills, 78s, Moshtix outlets andonline from moshtix.com.au and inthemix.com.au
 
 - Source: Teknoscape eventguide #12395
+
+## Lineup
+
+- **A.Skillz**
+- **Blend**
+- **Fdel**
+- **Marty McFly**
+- **Philly**

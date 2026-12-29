@@ -7,6 +7,7 @@ event_type: "Club Show"
 venues:
   - "The Hi-Fi"
 promoters:
+  - "Stereosonic"
   - "THE WALL"
   - "Totem Onelove Group"
 age_restriction: "18+"
@@ -19,7 +20,7 @@ data_verified: true
 
 - **Date:** Thursday December 5th 2013 • 21:00 — 01:00 (+1)
 - **Venue:** The Hi-Fi (122 Lang Road, Moore Park, NSW 2021)
-- **Promoters:** THE WALL, Totem Onelove Group
+- **Promoters:** Stereosonic, THE WALL, Totem Onelove Group
 - **Type:** Club Show
 - **Age Restriction:** 18+
 - **Links:** [Facebook](https://www.facebook.com/events/219142744931199/)

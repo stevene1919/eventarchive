@@ -12,7 +12,7 @@ data_verified: false
 
 ![Playskool Launch Night](../../assets/events/13528.jpg)
 
-- **Date:** Wednesday November 23rd 2005
+- **Date:** Wednesday November 23rd 2005 • 21:00 — 23:00
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11382/Playskool_Launch_Night.html)
 

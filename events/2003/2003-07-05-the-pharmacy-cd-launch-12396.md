@@ -4,6 +4,8 @@ name: "The Pharmacy CD Launch"
 year: 2003
 date: "2003-07-05"
 event_type: "Club Night"
+venues:
+  - "Rise Nightclub"
 promoters:
   - "Cybergroove"
 data_verified: false
@@ -12,6 +14,7 @@ data_verified: false
 # The Pharmacy CD Launch
 
 - **Date:** Saturday July 5th 2003 •  —  (+1)
+- **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Promoters:** Cybergroove
 - **Type:** Club Night
 - **Links:** [Source](https://web.archive.org/web/20050426133816/http://www.influencez.net/past_events.php?year=03)

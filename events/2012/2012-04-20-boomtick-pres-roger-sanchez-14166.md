@@ -12,7 +12,7 @@ data_verified: false
 
 # Boomtick pres Roger Sanchez
 
-- **Date:** Friday April 20th 2012
+- **Date:** Friday April 20th 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source 1](https://web.archive.org/web/20120426012855/http://www.teknoscape.com.au/event/boomtick-pres-roger-sanchez/) · [Source 2](https://web.archive.org/web/20120405083538/http://www.teknoscape.com.au/forums/archive/index.php/t-54977.html)
@@ -44,3 +44,7 @@ Extremely limited VIP tickets available for $45 from the Boomtick SHOP.
  (http://www.facebook.com/events/382927088402023)
 
 - Source: Teknoscape WordPress Calendar (2012-04-20)
+
+## Lineup
+
+- **Roger Sanchez**

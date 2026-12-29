@@ -24,3 +24,7 @@ Cost: $35+bf | $50 VIP
 Organizer: Boomtick
 
 - Source: Teknoscape WordPress Calendar (2012-10-06)
+
+## Lineup
+
+- **Paul Oakenfold**

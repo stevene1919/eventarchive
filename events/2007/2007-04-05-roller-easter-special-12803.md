@@ -20,3 +20,8 @@ Featuring: Greg Packer & Lady Free
 Venue: Rosemount
 
 - Source: Teknoscape eventguide #11819
+
+## Lineup
+
+- **Greg Packer**
+- **Lady Free**

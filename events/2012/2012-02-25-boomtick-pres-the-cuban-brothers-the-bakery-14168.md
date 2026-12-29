@@ -12,7 +12,7 @@ data_verified: false
 
 # Boomtick pres The Cuban Brothers : The Bakery :
 
-- **Date:** Saturday February 25th 2012
+- **Date:** Saturday February 25th 2012 • 21:00
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Promoters:** Boomtick Events
 - **Links:** [Source 1](https://web.archive.org/web/20120426012444/http://www.teknoscape.com.au/event/boomtick-pres-the-cuban-brothers-the-bakery/) · [Source 2](https://web.archive.org/web/20120405082053/http://www.teknoscape.com.au/forums/archive/index.php/t-54640.html)
@@ -40,3 +40,7 @@ Tickets: $25+BF on sale 9 January 2012.
 Available from www.nowbaking.com.au (http://www.nowbaking.com.au) and at www.moshtix.com.au (http://www.moshtix.com.au) , 1300 GET TIX (438 849), Moshtix outlets and the Boomtick iPhone App.
 
 - Source: Teknoscape WordPress Calendar (2012-02-25)
+
+## Lineup
+
+- **The Cuban Brothers**

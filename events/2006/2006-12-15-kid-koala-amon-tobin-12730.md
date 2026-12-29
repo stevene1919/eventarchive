@@ -10,7 +10,7 @@ data_verified: false
 
 # Kid Koala & Amon Tobin
 
-- **Date:** Friday December 15th 2006
+- **Date:** Friday December 15th 2006 • 20:00
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11723/Kid_Koala__and__Amon_Tobin.html)
 
@@ -30,3 +30,8 @@ FRIDAY DEC 15
 The Bakery ARTRAGE Complex
 
 - Source: Teknoscape eventguide #11723
+
+## Lineup
+
+- **Amon Tobin**
+- **Kid Koala**

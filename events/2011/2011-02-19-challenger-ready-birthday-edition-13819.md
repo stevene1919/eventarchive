@@ -10,7 +10,7 @@ data_verified: false
 
 # Challenger Ready? Birthday Edition
 
-- **Date:** Saturday February 19th 2011
+- **Date:** Saturday February 19th 2011 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13718/Challenger_Ready?_Birthday_Edition.html
 https://web.archive.org/web/20110228031829/http://www.teknoscape.com.au/forums/archive/index.php/t-51703.html)

@@ -34,3 +34,7 @@ Non-members $10 before 11pm, $15 thereafter.
 Rise: 139 James Street Northbridge www.rise.net.au
 
 - Source: Teknoscape eventguide #12047
+
+## Lineup
+
+- **Steve Hill**

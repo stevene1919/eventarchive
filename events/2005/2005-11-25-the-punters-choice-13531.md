@@ -31,3 +31,10 @@ email me your details if you are keen to be in the next one!
 doolie@inthemix.com.au
 
 - Source: Teknoscape eventguide #11390
+
+## Lineup
+
+- **DJ Cam**
+- **Grunge**
+- **Mono Lisa**
+- **Schmee-J**

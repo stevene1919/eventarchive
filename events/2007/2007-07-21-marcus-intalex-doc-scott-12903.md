@@ -40,3 +40,8 @@ Rise: 139 James Street Northbridge
 www.rise.net.au
 
 - Source: Teknoscape eventguide #11946
+
+## Lineup
+
+- **Doc Scott**
+- **Marcus Intalex**

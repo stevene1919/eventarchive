@@ -11,7 +11,7 @@ data_verified: false
 # Open Decks Sessions!
 
 - **Date:** Thursday August 27th 2009
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20090815053733/http://www.teknoscape.com.au/eventguide/12981/Open_Decks_Sessions!.html)
 
 ## Event Details

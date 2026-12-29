@@ -21,3 +21,7 @@ Cost: $25+BF
 Organizer: Tick Tock
 
 - Source: Teknoscape WordPress Calendar (2011-10-05)
+
+## Lineup
+
+- **Bloc Party**

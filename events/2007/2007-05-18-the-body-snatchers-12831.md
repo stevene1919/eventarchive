@@ -48,3 +48,8 @@ Presented by Foreshadows Productions
 www.foreshadowsproductions.com
 
 - Source: Teknoscape eventguide #11877
+
+## Lineup
+
+- **30Hz**
+- **Baobinga**

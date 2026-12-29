@@ -38,3 +38,17 @@ SUNDAY JUNE 4TH, 2006
 HEAT NIGHTCLUB
 
 - Source: Teknoscape eventguide #11516
+
+## Lineup
+
+- **Acia Amani**
+- **Cleveland Watkiss**
+- **DJ Patife**
+- **Dart**
+- **Greg Packer**
+- **Gusto**
+- **Kent**
+- **Mystique**
+- **Rintel**
+- **Rommel**
+- **Rufkut**

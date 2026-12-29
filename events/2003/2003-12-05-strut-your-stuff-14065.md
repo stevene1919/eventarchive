@@ -5,6 +5,7 @@ year: 2003
 date: "2003-12-05"
 promoters:
   - "The Church"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -12,13 +13,25 @@ data_verified: false
 
 - **Date:** Friday December 5th 2003
 - **Promoters:** The Church
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100405232352/http://www.teknoscape.com.au/events/past03.html)
 
 ## Event Details
 
+Friday 5th December 2003  
 Presented by the Church.  
 DJ Spinna (NYC)  
-Russ Dewbury (UK)
+Russ Dewbury (UK)  
+Big Ear Chad  
+Wrightous  
+DTM  
+James A  
+Bilsby  
+Pawel  
+Ben M  
+Momas  
+Tickets: $27+BF.  
+Venue: The Office.
 
 - Source: Teknoscape past03 archive
 

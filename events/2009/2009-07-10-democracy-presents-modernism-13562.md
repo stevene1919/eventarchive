@@ -41,3 +41,11 @@ Nina Van Dyke
 Free Entry before 11pm $10 thereafter.
 
 - Source: Teknoscape eventguide #12967
+
+## Lineup
+
+- **Aarin Fraser**
+- **Joe Starwarz**
+- **Kid Deep**
+- **Nina Van Dyk**
+- **Sean Chee**

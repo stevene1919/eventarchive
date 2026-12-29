@@ -16,3 +16,7 @@ data_verified: false
 Original listing: Japan 4 ft SAVAGE SKULLS [SWE]
 
 - Source: Teknoscape WordPress Calendar (2013-03-09, /event/japan-4-ft-savage-skulls-swe/)
+
+## Lineup
+
+- **Savage Skulls**

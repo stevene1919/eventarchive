@@ -45,3 +45,9 @@ http://myspace.com/dirtylaundryaustralia
 Malibu and Pernod Ricard Pacific encourage a responsible attitude to the consumption of alcohol and actively discourage abuse and inappropriate consumption.
 
 - Source: Teknoscape eventguide #12357
+
+## Lineup
+
+- **Dirty Laundry**
+- **Mind Electric**
+- **The Potbelleez**

@@ -7,6 +7,7 @@ venues:
   - "Metropolis Fremantle"
 promoters:
   - "Limelite"
+  - "inthemix.com.au"
 data_verified: false
 ---
 
@@ -16,7 +17,7 @@ data_verified: false
 
 - **Date:** Friday July 24th 2009
 - **Venue:** Metropolis Fremantle (58 South Terrace, Fremantle, WA 6160)
-- **Promoters:** Limelite
+- **Promoters:** Limelite, inthemix.com.au
 - **Links:** [Source](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12949/Limelite_Pres._ITM50_Feat._Timmy_Trumpet__and__Tenzin.html)
 
 ## Event Details
@@ -38,3 +39,8 @@ The year so far has seen Timmy go one better, mesmerizing “Zouk” Singapore a
 He remains one of Limelite’s favorite sons and drops into town with the now infamous 2009 Summafieldayze “Pjanoo” youtube clip permanently etched in everyone’s memories.
 
 - Source: Teknoscape eventguide #12949
+
+## Lineup
+
+- **Tenzin**
+- **Timmy Trumpet**

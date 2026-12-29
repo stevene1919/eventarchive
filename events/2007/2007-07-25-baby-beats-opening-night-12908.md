@@ -20,3 +20,13 @@ Featuring: Mono Lisa, Angel, Mali, Carla, Jaz, Endeva and MC Hyclass
 Venue: Heat Nightclub - 187 Stirling Street, Perth
 
 - Source: Teknoscape eventguide #11997
+
+## Lineup
+
+- **Angel**
+- **Carla**
+- **Endeva**
+- **Jaz**
+- **MC Hyclass**
+- **Mali**
+- **Mono Lisa**

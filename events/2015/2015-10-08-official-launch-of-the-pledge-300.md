@@ -12,7 +12,7 @@ data_verified: false
 
 # Official Launch of The Pledge
 
-- **Date:** Thursday October 8th 2015 • 22:00 — 06:00 (+1)
+- **Date:** Thursday October 8th 2015 • 21:00 — 04:00 (+1)
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
 - **Type:** Launch
 - **Age Restriction:** 18+

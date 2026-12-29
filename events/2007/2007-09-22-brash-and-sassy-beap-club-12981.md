@@ -40,3 +40,9 @@ The full BEAP Club program, featuring electronica from Australia and beyond, can
 BEAP CLUB PROGRAM GUIDE
 
 - Source: Teknoscape eventguide #12061
+
+## Lineup
+
+- **Birds of Paradise**
+- **Brash and Sassy**
+- **Future Frog**

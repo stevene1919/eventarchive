@@ -12,7 +12,7 @@ data_verified: false
 
 # Boomtick pres Digitalism and Adrian Lux
 
-- **Date:** Friday May 18th 2012
+- **Date:** Friday May 18th 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source 1](https://web.archive.org/web/20120722104535/http://www.teknoscape.com.au/event/boomtick-pres-digitalism-and-adrian-lux/) · [Source 2](https://web.archive.org/web/20120405085909/http://www.teknoscape.com.au/forums/archive/index.php/t-55087.html)
@@ -41,3 +41,8 @@ Extremely limited VIP tickets available for $45 from the Boomtick SHOP (http://w
  (http://www.facebook.com/events/389823737696985/)
 
 - Source: Teknoscape WordPress Calendar (2012-05-18)
+
+## Lineup
+
+- **Adrian Lux**
+- **Digitalism**

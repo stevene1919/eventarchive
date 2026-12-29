@@ -24,3 +24,9 @@ Cost: $20
 Organizer: Habitat Inc
 
 - Source: Teknoscape WordPress Calendar (2012-05-06)
+
+## Lineup
+
+- **Alex Niggemann**
+- **George FitzGerald**
+- **James Zabiela**

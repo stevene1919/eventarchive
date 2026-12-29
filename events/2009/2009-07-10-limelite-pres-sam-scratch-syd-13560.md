@@ -36,3 +36,9 @@ https://www.jammusic.com.au/
 http://www.myspace.com/djsamscratch
 
 - Source: Teknoscape eventguide #12950
+
+## Lineup
+
+- **Mel Bee**
+- **Sam Scratch**
+- **Zelimir**

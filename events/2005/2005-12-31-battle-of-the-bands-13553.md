@@ -12,7 +12,7 @@ data_verified: false
 
 ![Battle Of The Bands](../../assets/events/13553.jpg)
 
-- **Date:** Saturday December 31st 2005
+- **Date:** Saturday December 31st 2005 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11413/Battle_Of_The_Bands.html)
 
@@ -34,3 +34,12 @@ $15 / $10 loyalty
 Starts 10 pm
 
 - Source: Teknoscape eventguide #11413
+
+## Lineup
+
+- **Bass Affinity**
+- **Breakaholics Anonymous**
+- **Japan4**
+- **Nyquist Freqs**
+- **Signal Drivers**
+- **Sublow**

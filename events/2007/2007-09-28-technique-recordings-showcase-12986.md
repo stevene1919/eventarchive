@@ -20,3 +20,11 @@ Featuring: Skyver + Djon (Adelaide) , Phetsta and Rregula (Bad Robot)
 Venue: Bar Open Upstairs 234 William St Northbridge
 
 - Source: Teknoscape eventguide #12067
+
+## Lineup
+
+- **Bad Robot**
+- **Djon**
+- **Phetsta**
+- **Rregula**
+- **Skyver**

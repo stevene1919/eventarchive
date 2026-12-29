@@ -24,3 +24,8 @@ Cost: 20.00
 Organizer: Boomtick
 
 - Source: Teknoscape WordPress Calendar (2011-10-07)
+
+## Lineup
+
+- **Karton**
+- **Kraymon**

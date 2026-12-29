@@ -10,7 +10,7 @@ data_verified: false
 
 # Host presents Sauce @ Geisha
 
-- **Date:** Friday July 17th 2009
+- **Date:** Friday July 17th 2009 • 22:00
 - **Venue:** Geisha Nightclub (135A James Street, Northbridge, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12964/Host_presents_Sauce_at_Geisha.html)
 
@@ -30,3 +30,12 @@ www.geishabar.com.au
 http://www.facebook.com/album.php?aid=-3&id=747947569#/event.php?eid=108727959047&ref=ts
 
 - Source: Teknoscape eventguide #12964
+
+## Lineup
+
+- **Cam Duff**
+- **Darren J**
+- **Declan**
+- **Nhat**
+- **SA_spec**
+- **Suric**

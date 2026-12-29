@@ -7,6 +7,7 @@ venues:
   - "Heat Nightclub"
 promoters:
   - "Trafik"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -15,15 +16,33 @@ data_verified: false
 - **Date:** Saturday March 13th 2004
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Trafik
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100519124642/http://www.teknoscape.com.au/events/past.html)
 
 ## Event Details
 
+Saturday 13 March 2004  
 Presented by ATM & Trafik.  
 Mystique  
-Muller
+Muller  
+Uisce  
+AJM  
+Sardi  
+Diamond d  
+Frantik  
+Rufkut  
+Armee  
+Orkyd  
+Concept  
+Dart  
+Skoa  
+Rintel  
+Kent  
+Waru  
+Tickets: $8 before 12 / $10 after.  
+Venue: Heat.
 
-- Source: Teknoscape past archive (2004)
+- Source: Teknoscape past archive
 
 ## Lineup
 

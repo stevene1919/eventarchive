@@ -3,18 +3,37 @@ id: 14100
 name: "Seduktion House"
 year: 2004
 date: "2004-07-07"
+age_restriction: "18+"
 data_verified: false
 ---
 
 # Seduktion House
 
 - **Date:** Wednesday July 7th 2004
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100519124642/http://www.teknoscape.com.au/events/past.html)
 
 ## Event Details
 
+Wednesday 7 July 2004  
 Running every wednesday, and first nite opened will be on the 7th July.  
 RESIDENTS:  
-DJS SANDRO, DAN TRAN
+DJS SANDRO, DAN TRAN  
+REGULAR GUESTS on rotation:  
+Riki, Kenny L  
+Luke Lovette, Max Landy  
+Saul Bliss, Rush  
+Tickets: Venue: 5 Aberdeen St East Perth.
 
-- Source: Teknoscape past archive (2004)
+- Source: Teknoscape past archive
+
+## Lineup
+
+- **Dan Tran**
+- **Kenny L**
+- **Luke Lovett**
+- **Max Landy**
+- **Riki**
+- **Rush**
+- **Sandro**
+- **Saul Bliss**

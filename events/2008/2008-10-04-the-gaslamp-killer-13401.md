@@ -3,12 +3,15 @@ id: 13401
 name: "The Gaslamp Killer"
 year: 2008
 date: "2008-10-04"
+venues:
+  - "Deville's Pad"
 data_verified: false
 ---
 
 # The Gaslamp Killer
 
 - **Date:** Saturday October 4th 2008
+- **Venue:** Deville's Pad (Unit 1/3 Aberdeen Street, Perth WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12553/The_Gaslamp_Killer.html)
 
 ## Event Details
@@ -32,3 +35,7 @@ Helping to bring the party and representing some of Perth's own {move}er's and C
 Huge! hope to see you there... on the volcanic dancefloor of course!
 
 - Source: Teknoscape eventguide #12553
+
+## Lineup
+
+- **The Gaslamp Killer**

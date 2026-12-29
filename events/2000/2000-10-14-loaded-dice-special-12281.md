@@ -4,6 +4,8 @@ name: "Loaded Dice Special"
 year: 2000
 date: "2000-10-14"
 event_type: "Club Night"
+venues:
+  - "Metro City"
 promoters:
   - "Loaded Dice"
 data_verified: false
@@ -11,7 +13,8 @@ data_verified: false
 
 # Loaded Dice Special
 
-- **Date:** Saturday October 14th 2000
+- **Date:** Saturday October 14th 2000 • 21:00
+- **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Loaded Dice
 - **Type:** Club Night
 - **Links:** [Source](https://hutchosravepage.com/review2000.htm)

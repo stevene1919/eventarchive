@@ -12,7 +12,7 @@ data_verified: false
 
 ![Seriously Sound System 2005](../../assets/events/13546.jpg)
 
-- **Date:** Saturday December 17th 2005
+- **Date:** Saturday December 17th 2005 • 14:00 — 22:00
 - **Venue:** Hyde Park Hotel (331 Bulwer Street, North Perth, WA 6006)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11404/Seriously_Sound_System_2005.html)
 
@@ -33,3 +33,22 @@ Seriously Sound System 2005
 December 17th ~ Hyde Park
 
 - Source: Teknoscape eventguide #11404
+
+## Lineup
+
+- **Bobby Blackbird & The Bluejays**
+- **Carr Krash**
+- **Dan The Man**
+- **Dart**
+- **Dave Clark**
+- **Fat Fluid Sound System**
+- **James A**
+- **Jimmy the Lips Murphy**
+- **Lysistrata**
+- **Mama Cass**
+- **Micah**
+- **Mike Deruki**
+- **Ralphski**
+- **Randa K**
+- **Rumproller**
+- **Sardi**

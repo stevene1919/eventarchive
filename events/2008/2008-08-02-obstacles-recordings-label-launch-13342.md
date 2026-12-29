@@ -17,3 +17,12 @@ Featuring: Nina V, Nhat, Bokchoy, Aarin F, Progress Inn & Travis
 Venue: Seven Seas lounge, 677 Beaufort Street, Mount Lawley
 
 - Source: Teknoscape eventguide #12503
+
+## Lineup
+
+- **Aarin Fraser**
+- **Bokchoy**
+- **Nhat**
+- **Nina V**
+- **Progress Inn**
+- **Travis**

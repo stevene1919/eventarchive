@@ -11,7 +11,7 @@ data_verified: false
 # Pineapple Lounge turns 1
 
 - **Date:** Saturday February 19th 2011
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13724/Pineapple_Lounge_turns_1_.html
 https://web.archive.org/web/20110228031431/http://www.teknoscape.com.au/forums/archive/index.php/t-51738.html)
 
@@ -46,3 +46,10 @@ www.pineappleloungerecords
 .com
 
 - Source: Teknoscape eventguide #13724
+
+## Lineup
+
+- **Cottonmouth**
+- **Dyp**
+- **Killer Industries**
+- **Lo-Key Fu**

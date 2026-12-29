@@ -38,3 +38,10 @@ Promotional links /
 nevereverland.com.au/  modularpeople.com
 
 - Source: Teknoscape eventguide #12102
+
+## Lineup
+
+- **Cut Copy**
+- **Daft Punk**
+- **Kavinsky**
+- **Sebastian**

@@ -26,3 +26,7 @@ Cost: $15
 Organizer: Big Ape
 
 - Source: Teknoscape WordPress Calendar (2012-02-11)
+
+## Lineup
+
+- **Dem Slackers**

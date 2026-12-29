@@ -34,3 +34,7 @@ With their highly anticipated forthcoming release ‘Against the Grain’ and an
 Tickets  $20 + bf presale / $15 loyalty
 
 - Source: Teknoscape eventguide #11253
+
+## Lineup
+
+- **The Breakfastaz**

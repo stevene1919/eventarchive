@@ -150,7 +150,7 @@ Total events: **187**
 | Sat 7 Oct 2000 | [Plastic Club Tour Returns](./2000-10-07-plastic-club-tour-returns-12278.md) | The Globe Nightclub | Tour |
 | Sat 7 Oct 2000 | [UK Breaks Special](./2000-10-07-uk-breaks-special-12279.md) | Geisha Nightclub | Club Night |
 | Sat 14 Oct 2000 | [Euphoria](./2000-10-14-euphoria-12280.md) | Gilkisons Dance Studio | Club Night |
-| Sat 14 Oct 2000 | [Loaded Dice Special](./2000-10-14-loaded-dice-special-12281.md) |  | Club Night |
+| Sat 14 Oct 2000 | [Loaded Dice Special](./2000-10-14-loaded-dice-special-12281.md) | Metro City | Club Night |
 | Fri 20 Oct 2000 | [Jungle Insurgency](./2000-10-20-jungle-insurgency-12282.md) | The Drum Club | Club Night |
 | Fri 20 Oct 2000 | [Rise Special Event](./2000-10-20-rise-special-event-12283.md) | Rise Nightclub | Club Night |
 | Sat 21 Oct 2000 | [Geisha Special Event](./2000-10-21-geisha-special-event-12287.md) | Geisha Nightclub | Club Night |
@@ -189,5 +189,5 @@ Total events: **187**
 | Sun 31 Dec 2000 | [Intensity](./2000-12-31-intensity-12312.md) | Swan Barracks | All Ages (AA) |
 | Sun 31 Dec 2000 | [Paramount 2001](./2000-12-31-paramount-2001-12316.md) | Paramount Nightclub | Club Night |
 | Sun 31 Dec 2000 | [Rise 2000-2001](./2000-12-31-rise-2000-2001-12314.md) | Rise Nightclub | Club Night |
-| Sun 31 Dec 2000 | [Science Fiction 2000](./2000-12-31-science-fiction-2000-12313.md) | Belmont Park Racecourse | Club Night |
+| Sun 31 Dec 2000 | [Science Fiction 2000](./2000-12-31-science-fiction-2000-12313.md) | Belmont Park Racecourse | Festival |
 | Sun 31 Dec 2000 | [SunDance](./2000-12-31-sundance-12317.md) | Leederville Hotel | Club Night |

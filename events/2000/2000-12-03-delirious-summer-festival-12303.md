@@ -14,6 +14,8 @@ data_verified: false
 
 # Delirious Summer Festival
 
+![Delirious Summer Festival](../../assets/events/12303.gif)
+
 - **Date:** Sunday December 3rd 2000
 - **Venue:** Belvoir Amphitheatre (1177 Great Northern Highway, Upper Swan WA 6069)
 - **Promoters:** Delirium

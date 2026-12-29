@@ -33,3 +33,7 @@ Double Pax are VERY limited and will be snapped up in a FLASH.....
 available through Planet Video and Mills Records only!!
 
 - Source: Teknoscape eventguide #11383
+
+## Lineup
+
+- **Sasha**

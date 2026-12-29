@@ -14,7 +14,7 @@ data_verified: false
 
 ![Raw Fusion Sound System](../../assets/events/13524.jpg)
 
-- **Date:** Friday November 11th 2005
+- **Date:** Friday November 11th 2005 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** RTRFM
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11363/Raw_Fusion_Sound_System.html)
@@ -39,3 +39,12 @@ This time around Mats is bringing his favourite MC, AAron Phiri of the newly for
 His love of music led him to Stockholm, Sweden in 1990 where he was signed to WEA at the age of 17. He earned himself a reputation as a prolific free style emcee (ask him to rhyme about anything go on!) which  led him to introduce a rap curriculum in a Swedish high school......
 
 - Source: Teknoscape eventguide #11363
+
+## Lineup
+
+- **Aaron Phiri**
+- **Ben Elliott**
+- **Ben M**
+- **Mad Mats**
+- **Mike Deruki**
+- **Pmi**

@@ -26,3 +26,7 @@ Cost: $15
 Organizer: Big Ape
 
 - Source: Teknoscape WordPress Calendar (2012-01-28)
+
+## Lineup
+
+- **Deathface**

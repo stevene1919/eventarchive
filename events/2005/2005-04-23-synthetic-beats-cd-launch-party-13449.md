@@ -10,7 +10,7 @@ data_verified: false
 
 # Synthetic Beats CD Launch Party
 
-- **Date:** Saturday April 23rd 2005
+- **Date:** Saturday April 23rd 2005 • 21:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11227/Synthetic_Beats_CD_Launch_Party_-_23_Apr.html
 https://web.archive.org/web/20050722021018/http://www.teknoscape.com.au/forums/archive/index.php/t-19128.html)
@@ -42,3 +42,21 @@ GOOSE
 TRAVIS
 
 - Source: Teknoscape eventguide #11227
+
+## Lineup
+
+- **Alpha Kilo Tango**
+- **Andrew Utting**
+- **Dan Greco**
+- **E.N**
+- **Ele-mental**
+- **Goose**
+- **Leon M**
+- **Leonard**
+- **Mandy B.**
+- **Mirko (AU)**
+- **Philly**
+- **Prizzy**
+- **Signal Drivers**
+- **Syda**
+- **Travis**

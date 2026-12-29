@@ -23,3 +23,7 @@ Cost: $30
 Organizer: The Operatives and Grizzled
 
 - Source: Teknoscape WordPress Calendar (2012-03-24)
+
+## Lineup
+
+- **Opiuo**

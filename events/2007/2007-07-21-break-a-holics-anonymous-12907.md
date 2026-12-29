@@ -24,3 +24,11 @@ Price: $12 // $8
 That's right! Another edition of BAA and this time the FunkMaster is hitting the decks with fellow Breakaholics Marty McFly and Flex. Be sure to get in for this one as these lads are sure to get the party started in the biggest and craziest of ways!
 
 - Source: Teknoscape eventguide #11982
+
+## Lineup
+
+- **Ben Mac**
+- **FMT**
+- **Flex**
+- **Marty McFly**
+- **Prizzy**

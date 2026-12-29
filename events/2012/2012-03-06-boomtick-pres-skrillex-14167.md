@@ -42,3 +42,7 @@ Available at MOSHTIX (https://www.moshtix.com.au/event.aspx?id=55438) , 1300 GET
 1200 - close: Mr Ed
 
 - Source: Teknoscape WordPress Calendar (2012-03-06)
+
+## Lineup
+
+- **Skrillex**

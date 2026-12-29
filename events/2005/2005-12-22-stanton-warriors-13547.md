@@ -34,3 +34,15 @@ Date: Thurs 22nd December 2005. Venue: Heat Nightclub, 187 Stirling Street, Pert
 Time: 10pm-6am. Tickets: $30 +bf. Outlets: Planet Video, Mount Lawley / DJ Factory, Northbridge / Mills, Fremantle / Narcissist Clothing, Barrack Street, Perth / Heat Nightclub, 187 Stirling Street, Perth / online at heatseeker.com.au
 
 - Source: Teknoscape eventguide #11400
+
+## Lineup
+
+- **8-Ball**
+- **Armee**
+- **Dazz K**
+- **Fdel**
+- **Gully**
+- **Nyquist Freqs**
+- **Pauly Fatlace**
+- **Signal Drivers**
+- **Stanton Warriors**

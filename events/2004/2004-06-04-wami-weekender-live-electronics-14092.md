@@ -7,6 +7,7 @@ venues:
   - "The Bakery"
 promoters:
   - "Deuce"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -15,15 +16,23 @@ data_verified: false
 - **Date:** Friday June 4th 2004
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Promoters:** Deuce
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100519124642/http://www.teknoscape.com.au/events/past.html)
 
 ## Event Details
 
+Friday 4 June 2004  
 Presented by deuce.  
 carr krash  
-dave miller
+dave miller  
+ele-mental  
+ether  
+rawbone  
+the resonance  
+Tickets: $10 entry.  
+Venue: the bakery (artrage complex).
 
-- Source: Teknoscape past archive (2004)
+- Source: Teknoscape past archive
 
 ## Lineup
 

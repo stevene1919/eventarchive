@@ -11,7 +11,7 @@ data_verified: false
 # Minimal X-Posure
 
 - **Date:** Saturday May 31st 2008 • 21:00 — 02:00 (+1)
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12420/_Minimal_X-Posure.html)
 
 ## Event Details
@@ -52,3 +52,8 @@ To subscribe to the MX mailing list,  please email
 admin@minimalxposure.com
 
 - Source: Teknoscape eventguide #12420
+
+## Lineup
+
+- **Mia Sonos**
+- **Stina Thomas**

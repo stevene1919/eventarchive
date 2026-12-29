@@ -18,7 +18,7 @@ data_verified: false
 ![Bushido - Warrior Bass](../../assets/events/12187.jpg)
 
 - **Date:** Saturday April 8th 2000 • 22:00 — 06:00 (+1)
-- **Venue:** Calibre Nightclub (146 Roe Street, Northbridge, WA 6003)
+- **Venue:** Calibre Nightclub (9 Belmont Avenue, Belmont, WA 6104)
 - **Promoters:** Calibre Nightclub, Junglist Productions
 - **Type:** Club Night
 - **Age Restriction:** 18+

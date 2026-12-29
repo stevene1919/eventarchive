@@ -35,3 +35,15 @@ Venue: Heat Nightclub
 (187 Stirling St, Perth)
 
 - Source: Teknoscape eventguide #11549
+
+## Lineup
+
+- **DJ Aim**
+- **Dair**
+- **Diistortion**
+- **Leroy**
+- **MC Assassin**
+- **Menis**
+- **Pauly Fatlace**
+- **Syda**
+- **Treebsy**

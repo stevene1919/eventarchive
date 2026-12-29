@@ -8,7 +8,7 @@ data_verified: false
 
 # Fat Freddys Drop
 
-- **Date:** Saturday October 29th 2005
+- **Date:** Saturday October 29th 2005 • 20:00 — 00:00 (+1)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11358/Fat_Freddys_Drop_.html)
 
 ## Event Details
@@ -26,3 +26,10 @@ www.heatseeker.com.au
 , 78s, Mills, Beat, Planet
 
 - Source: Teknoscape eventguide #11358
+
+## Lineup
+
+- **Brother B**
+- **Fat Freddy's Drop**
+- **Mike Deruki**
+- **The Sunshine Brothers**

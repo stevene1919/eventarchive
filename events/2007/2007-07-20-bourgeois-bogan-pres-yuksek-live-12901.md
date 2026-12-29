@@ -65,3 +65,9 @@ Fit Pack
 A crazy experiment? A strange accident? Questions are obsolete in the almost unlikely formation of this new band - storm from sex panther on vox, petro aka petrosex & silkie krusher on synths/beats & andrew ryan from fall electric & adam said galore on very noisy bass, with awesome collision of styles drawn with heavy electro & Baile funk beats and performed with the energy and grit of rock verging on bar brawl excitement...watch out!
 
 - Source: Teknoscape eventguide #11973
+
+## Lineup
+
+- **Fit Pack**
+- **Oki Doki**
+- **Yuksek**

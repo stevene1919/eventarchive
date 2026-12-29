@@ -40,3 +40,13 @@ Combine all this busyness with Pete’s duties as co-founder and co-owner of BPM
 International men of mystery and purveyors of absolutely top shelf tunes, the PUNQ DJ’s rarely stop moving and never stop progressing. Try to imagine a cheeky, four-legged, sambucca soaked mixing machine whirling through the clubs of the world creating total tits-out, bottom-end mayhem, and you’re getting close. Lock up the bar and your daughters – the PUNQ DJ’s are on their way!
 
 - Source: Teknoscape eventguide #11555
+
+## Lineup
+
+- **Flex**
+- **Fritz**
+- **Jamie Kaye**
+- **Jimmy B.**
+- **Law**
+- **PUNQ DJs**
+- **Tone**

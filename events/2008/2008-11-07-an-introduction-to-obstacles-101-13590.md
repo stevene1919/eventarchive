@@ -10,7 +10,7 @@ data_verified: false
 
 # An Introduction To Obstacles 101
 
-- **Date:** Friday November 7th 2008
+- **Date:** Friday November 7th 2008 • 20:00 — 00:00 (+1)
 - **Venue:** Bar 138 (138 Barrack Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20081107071730/http://www.teknoscape.com.au/eventguide/12613/An_Introduction_To_Obstacles_101.html)
 
@@ -33,3 +33,10 @@ www.myspace.com/obstaclesrecordings
 Presented to you by innercitybeatz.com
 
 - Source: Teknoscape eventguide #12613
+
+## Lineup
+
+- **Balance**
+- **Marcello Kretzer**
+- **Richard Lee**
+- **Sven**

@@ -28,3 +28,9 @@ He'll be rocking out the 459 bar with his essential 80's selections - you don't 
 Unlike the massive roller easter party that many have been talking about since last Thursday - this one's set to rock til 1am. Not quite a dawn service but almost.
 
 - Source: Teknoscape eventguide #12362
+
+## Lineup
+
+- **Greg Packer**
+- **Phetsta**
+- **ShockOne**

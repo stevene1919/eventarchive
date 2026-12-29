@@ -39,3 +39,12 @@ Ben also hosts his own radio show in Sydney with fellow DJ James Taylor every Fr
 Ben is everything that is fresh, exciting and invigorating about Australias new breed of djs.. One to watch
 
 - Source: Teknoscape eventguide #12432
+
+## Lineup
+
+- **Ben Morris**
+- **Flex**
+- **Fritz**
+- **Gobbleskin**
+- **Mali**
+- **Sir Lancelot**

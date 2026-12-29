@@ -12,7 +12,7 @@ data_verified: false
 
 ![Masonik @ Pica Bar](../../assets/events/12965.jpg)
 
-- **Date:** Friday September 14th 2007
+- **Date:** Friday September 14th 2007 • 20:00
 - **Venue:** PICA (51 James Street, Northbridge, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12066/Masonik_at_Pica_Bar.html)
 
@@ -39,3 +39,7 @@ Beats - Bass - Guitar - Theremin - Turntables - Gramophone - VJ Projections
 www.myspace.com/masonik
 
 - Source: Teknoscape eventguide #12066
+
+## Lineup
+
+- **Masonik**

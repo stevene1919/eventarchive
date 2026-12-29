@@ -12,7 +12,7 @@ data_verified: false
 
 # Boomtick pres. Ashley Beedle
 
-- **Date:** Friday February 6th 2009
+- **Date:** Friday February 6th 2009 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source](https://web.archive.org/web/20090121185255/http://www.teknoscape.com.au/eventguide/12698/Boomtick_pres._Ashley_Beedle.html)
@@ -45,3 +45,8 @@ Boomtick website
 for more details!
 
 - Source: Teknoscape eventguide #12698
+
+## Lineup
+
+- **Ashley Beedle**
+- **Tom Middleton**

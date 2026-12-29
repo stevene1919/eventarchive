@@ -11,7 +11,7 @@ data_verified: false
 # Pineapple Lounge October
 
 - **Date:** Saturday October 15th 2011
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source 1](https://web.archive.org/web/20111111044131/http://www.teknoscape.com.au/event/pineapple-lounge-october/) · [Source 2](https://web.archive.org/web/20120405084901/http://www.teknoscape.com.au/forums/archive/index.php/t-53997.html)
 
 ## Event Details

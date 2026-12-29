@@ -11,7 +11,7 @@ data_verified: false
 # EbbnFlows 2nd Birthday Party
 
 - **Date:** Saturday May 19th 2007 • 19:30 — 02:00 (+1)
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11875/EbbnFlows_2nd_Birthday_Party.html)
 
 ## Event Details
@@ -36,3 +36,7 @@ VISUALS FROM DUB ALLEY SHOWCASE WILL BE BACK AGAIN!
 So make sure you pencil this one into ur diary because its sure to be a biggun! More details TBA + Artist Bios to follow soon.
 
 - Source: Teknoscape eventguide #11875
+
+## Lineup
+
+- **Mark 7**

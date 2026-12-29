@@ -12,7 +12,7 @@ data_verified: false
 
 # Boomtick pres Ado + Modek
 
-- **Date:** Friday February 17th 2012
+- **Date:** Friday February 17th 2012 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source 1](https://web.archive.org/web/20120426012033/http://www.teknoscape.com.au/event/boomtick-pres-ado-modek/) · [Source 2](https://web.archive.org/web/20120405085410/http://www.teknoscape.com.au/forums/archive/index.php/t-54761.html)
@@ -45,3 +45,8 @@ Guarantee your entry with a $15 presale from the Boomtick iPhone App or Boomtick
  (http://www.facebook.com/events/164106623697779)
 
 - Source: Teknoscape WordPress Calendar (2012-02-17)
+
+## Lineup
+
+- **Ado**
+- **Modek**

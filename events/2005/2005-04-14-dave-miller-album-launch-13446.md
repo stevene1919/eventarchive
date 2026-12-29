@@ -26,3 +26,8 @@ Behind the Flying Scotsman
 (near the corner of Beaufort & Walcott Street, Mt Lawley, Perth, Australia). See map
 
 - Source: Teknoscape eventguide #11237
+
+## Lineup
+
+- **David Miller**
+- **Pablo Dali**

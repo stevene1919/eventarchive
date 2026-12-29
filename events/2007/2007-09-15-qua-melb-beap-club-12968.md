@@ -27,3 +27,10 @@ The full BEAP Club program, featuring electronica from Australia and beyond, can
 BEAP CLUB PROGRAM GUIDE
 
 - Source: Teknoscape eventguide #12058
+
+## Lineup
+
+- **At Waugh With Gieles**
+- **Qua**
+- **Stina**
+- **Torq Mada**

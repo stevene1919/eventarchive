@@ -10,7 +10,7 @@ data_verified: false
 
 # Stupid Sundays feat. STUPID FRESH (UK)
 
-- **Date:** Sunday June 1st 2008
+- **Date:** Sunday June 1st 2008 • 21:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12403/Stupid_Sundays_feat._STUPID_FRESH_(UK).html)
 
@@ -66,3 +66,7 @@ When: Sunday 01 June, 9pm
 Cost: $15. Presale tickets available from inthemix.com.au and door sales.
 
 - Source: Teknoscape eventguide #12403
+
+## Lineup
+
+- **Stupid Fresh**

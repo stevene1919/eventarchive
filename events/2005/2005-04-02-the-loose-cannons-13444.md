@@ -26,3 +26,7 @@ Tickets : $15/$10 loyalty.
 Door sales only.
 
 - Source: Teknoscape eventguide #11221
+
+## Lineup
+
+- **Loose Cannons**

@@ -27,14 +27,24 @@ https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/p
 
 ## Event Details
 
-Boxing Day event at The Embassy Ballroom headlined by Carl Cox (UK) and Darren Emerson (UK), with Dave Jackson playing jungle in the side room.
+26th Dec '97  
+Featuring:  
+CARL COX  
+Carl Cox needs little introduction. From the early warehouse days in the deeppdark past of acid house, through the hardcore whistle  
+posse years, to a new era as champion of the techno scene, Coxhas always been at the forefront of his field.  
+DARREN EMERSON  
+Darren Emerson is probably best known for his exploits with the electro-funk outfit, Underworld, howerever Darren has many other facets to his career as international DJ and label owner.  
+Supports:  
+MR WHIPPY - PUFF  
+TROY - JFOS  
+nu23 - CSU  
+MIGGY - NELSON  
+DAVE JACKSON - RUDY  
+CHAD D - KREICE  
+Tickets: $28+BF, after 19 Dec $35+BF  
+Venue: Embassy Ballroom
 
-- Date: Friday, 26 December 1997  
-- Time: 9:00 PM – late  
-- Venue: The Embassy Ballroom, 240 Adelaide Terrace, Perth  
-- Age: 18+  
-- Presented by: Delirium & Nexus  
-- Entry: $28+BF (before 19 Dec) / $35+BF
+- Source: Teknoscape past97 archive
 
 ## Lineup
 

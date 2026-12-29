@@ -12,7 +12,7 @@ data_verified: false
 
 # Make the Face feat Kid Kenobi + Surecut Kids
 
-- **Date:** Saturday April 28th 2012
+- **Date:** Saturday April 28th 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source 1](https://web.archive.org/web/20120426013103/http://www.teknoscape.com.au/event/make-the-face-feat-kid-kenobi-surecut-kids/) · [Source 2](https://web.archive.org/web/20120405083013/http://www.teknoscape.com.au/forums/archive/index.php/t-55065.html)
@@ -43,3 +43,8 @@ Available at MOSHTIX (http://http//www.moshtix.com.au/event.aspx?id=55641) , 130
 Extremely limited number of $20 VIP presales (no booking fee) available only through the Boomtick SHOP (http://www.boomtick.com.au/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=347&category_id=6&option=com_virtuemart&Itemid=134).
 
 - Source: Teknoscape WordPress Calendar (2012-04-28)
+
+## Lineup
+
+- **Kid Kenobi**
+- **Surecut Kids**

@@ -40,3 +40,11 @@ Moshtix
 | On the Door
 
 - Source: Teknoscape eventguide #13553
+
+## Lineup
+
+- **Bacich**
+- **Darren J**
+- **James Francis**
+- **Lee Burridge**
+- **Oli**

@@ -6,6 +6,7 @@ date: "1998-08-01"
 event_type: "Club Night"
 venues:
   - "Regal Theatre"
+age_restriction: "18+"
 data_verified: true
 ---
 
@@ -16,15 +17,27 @@ data_verified: true
 - **Date:** Saturday August 1st 1998
 - **Venue:** Regal Theatre (474 Hay Street, Subiaco, WA 6008)
 - **Type:** Club Night
+- **Age Restriction:** 18+
 - **Links:** [Source](http://hutchosravepage.com/review98.htm
 https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 
-Club Night at Regal Theatre featuring DJ Influence, Internatty, Brian Gee, Greg Packer, DJ Zig-Zag, Splink-E, and Corruption.
+1st Aug '98  
+A night of jungle and old-skool grooves.  
+Featuring:  
+DJ INFLUENCE  
+Direct from London town Dj Influence has been tearing up the UK rave scene  
+for 5 years now. Playing regularly alongside Dj's such as HYPE, Randall, Kenny Ken, Andy C to name  
+but a few.  
+Support:  
+INTERNATTY - BRIAN G  
+GREG PACKER - ZIG ZAG  
+SPLINK-E - CORRUPTION  
+Tickets: $12  
+Venue: Regal Theatre ( Cnr Hay St & Rokeby Road, Subiaco).
 
-- Date: Saturday, 1 August 1998  
-- Venue: Regal Theatre, 474 Hay Street, Subiaco, WA 6008
+- Source: Teknoscape past98 archive
 
 ## Lineup
 

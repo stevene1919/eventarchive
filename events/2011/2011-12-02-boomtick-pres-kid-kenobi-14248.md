@@ -12,7 +12,7 @@ data_verified: false
 
 # Boomtick pres Kid Kenobi
 
-- **Date:** Friday December 2nd 2011
+- **Date:** Friday December 2nd 2011 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source 1](https://web.archive.org/web/20111111041807/http://www.teknoscape.com.au/events/upcoming/) · [Source 2](https://web.archive.org/web/20120405084438/http://www.teknoscape.com.au/forums/archive/index.php/t-54086.html)
@@ -38,3 +38,7 @@ Guarantee your entry with a discounted $15 presale from the Boomtick iPhone App!
  (http://www.facebook.com/event.php?eid=289578444393940)
 
 - Source: Teknoscape WordPress Calendar (2011-12-02, /event/boomtick-pres-kid-kenobi/)
+
+## Lineup
+
+- **Kid Kenobi**

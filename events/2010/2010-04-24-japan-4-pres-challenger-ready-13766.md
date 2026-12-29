@@ -35,3 +35,13 @@ Featuring: Fdel, Tee El & Dead Easy, Oli & Len Bones, Micah & Darren J and Mono 
 Door Sales: $12 // $8
 
 - Source: Teknoscape eventguide #13422
+
+## Lineup
+
+- **Darren J**
+- **Dead Easy**
+- **Fdel**
+- **Len Bones**
+- **Micah**
+- **Oli**
+- **Tee El**

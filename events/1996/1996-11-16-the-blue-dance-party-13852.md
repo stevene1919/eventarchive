@@ -3,8 +3,10 @@ id: 13852
 name: "The BLUE Dance Party"
 year: 1996
 date: "1996-11-16"
+event_type: "All Ages (AA)"
 venues:
   - "Murdoch Uni Tavern"
+age_restriction: "All Ages & 18+"
 data_verified: false
 ---
 
@@ -12,6 +14,8 @@ data_verified: false
 
 - **Date:** Saturday November 16th 1996
 - **Venue:** Murdoch Uni Tavern (Murdoch University, South Street, Murdoch WA 6150)
+- **Type:** All Ages (AA)
+- **Age Restriction:** All Ages & 18+
 - **Links:** [Source](https://web.archive.org/web/20100609175944/http://www.teknoscape.com.au/events/past96.html)
 
 ## Event Details

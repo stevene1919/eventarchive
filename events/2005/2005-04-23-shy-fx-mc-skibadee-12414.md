@@ -66,7 +66,7 @@ Also check out the range of tshirts and accesories from Trafik, Broken Beats, an
 
 ### Main Room
 
-*Hosted by: MC Skibadee, Jay Rippa, MC Assassin, RuffyGee*
+*Hosted by: MC Skibadee, Jay Rippa, MC Assassin, MC Ruffy Gee*
 
 - `2005-04-23` **Shy FX**
 - `2005-04-23` **Rufkut** B2B **Frantik B2B Armee** [VS]

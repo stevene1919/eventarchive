@@ -65,7 +65,7 @@ Total events: **77**
 | Fri 28 Nov 1997 | [Reunion 3](./1997-11-28-reunion-3-12081.md) | DC's Nightclub, Gravity Nightclub | Club Night |
 | Sat 29 Nov 1997 | [Reunion III 88-93](./1997-11-29-reunion-iii-88-93-12026.md) | Gravity Nightclub, DC's Nightclub | Club Night |
 | Sat 6 Dec 1997 | ["Vision"](./1997-12-06-vision-12028.md) | Gravity Nightclub | Club Night |
-| Sat 6 Dec 1997 | [Top Secret 2](./1997-12-06-top-secret-2-12027.md) |  | Warehouse Party |
+| Sat 6 Dec 1997 | [Top Secret 2](./1997-12-06-top-secret-2-12027.md) | Players Nightclub | Warehouse Party |
 | Sun 7 Dec 1997 | [DJ Vibes](./1997-12-07-dj-vibes-12029.md) | Club Atlantis | Club Night |
 | Sat 13 Dec 1997 | [Choice](./1997-12-13-choice-12031.md) | Club 418 | Club Night |
 | Sat 13 Dec 1997 | [EMAS - Ground Zero](./1997-12-13-emas-ground-zero-12030.md) | Gilkisons Dance Studio | Club Night |

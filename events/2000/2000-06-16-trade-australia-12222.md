@@ -14,7 +14,7 @@ data_verified: false
 
 # Trade Australia
 
-- **Date:** Friday June 16th 2000
+- **Date:** Friday June 16th 2000 • 22:00 — 06:00 (+1)
 - **Venue:** Metropolis Concert Club (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Spectrum
 - **Type:** Club Night

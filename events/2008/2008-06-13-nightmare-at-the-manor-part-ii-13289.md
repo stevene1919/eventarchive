@@ -3,12 +3,15 @@ id: 13289
 name: "Nightmare at The Manor Part II"
 year: 2008
 date: "2008-06-13"
+venues:
+  - "The Manor (Leederville)"
 data_verified: false
 ---
 
 # Nightmare at The Manor Part II
 
 - **Date:** Friday June 13th 2008
+- **Venue:** The Manor (Leederville) (742 Newcastle Street, Leederville, WA 6007)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12422/Nightmare_at_The_Manor_Part_II.html)
 
 ## Event Details
@@ -51,3 +54,11 @@ FAMILY
 Murray St Perth
 
 - Source: Teknoscape eventguide #12422
+
+## Lineup
+
+- **Biscuit**
+- **Clouds**
+- **Jony Tek**
+- **Kit Pop**
+- **Zeke**

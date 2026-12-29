@@ -19,12 +19,39 @@ data_verified: false
 
 ## Event Details
 
-Club Night at Secret Location.
+Underground Movement * All ages - 12 Feb  
+MaD Productions & Xstatic Events present:  
+Underground Movement  
+Saturday 12th Feb 2005  
+@ a Secret Location  
+Forget the politics, forget the hype, forget the bullshit!!! Sick of all the shit that has been coming along with events lately? We hear ya! MaD productions & Perths newest crew Xstatic Events, join forces to bring you a fresh event guaranteed, to change all that. This event isnt about money or about flashy flyers and bullshit hype, its about having a fucking awesome party, with kick as DJs, twisted lights, psycadelic décor, brain shaking sounds, and most of all you guys  
+the friendly party people!  
+We arent interested in making money, we just want to give back to the scene what many have taken away. To add weight to that statement, any proceeds we do make will be given to charity to help the victims of the Tsunami disaster. So come dance for a good cause and rekindle the spirit of true Perth Rave. Peace, Love, Unity, Respect. (PLUR)  
+DJz PLAYING  
+HARDCORE / HARD TRANCE / HARD DANCE / PSY TRANCE  
+ROUSA  
+HUTCHO (WINNER PDMA BEST HARDCORE DJ)  
+FREESTYLE (WINNER PDMA BEST HARD DANCE DJ) B2B DAVE STUART  
+MENIS  
+ZEAL  
+DRUID OF PSY  
+DAZE B2B DELUSION  
+DARKSIDE B2B MAYHEM  
+PSYCHE  
+Venue location details provided by:  
+Map: Collect one from Outside The Entertainment Centre, Wellington Street Perth, near the round-a-bout between 7.30pm & 9pm on the night of the event  
+or By ringing our pre-recorded info line on 0424332136 after 8pm on the night.  
+Venue located less than 15minutes from Perth City Centre & is a large underground style building. Carefully selected to rekindle that old vibe!  
+Entry Cost:  
+$5 before 9pm  (get there early to get in cheap!)  
+$10 after 9pm  
+This is an All Ages Gig with a 15+ recommendation.  
+Features tight but polite licensed security  No attitudes welcome.  
+It is an alcohol & Drug Free Event.  
+R.O.A.R. Doors open 8pm  Late  
+This is a charity event proceeds go to Tsunami Aid Organizations
 
-- Date: Saturday 12/02/05  
-- Venue: Secret Location  
-- Time: 8pm till Late  
-- Tickets: $5 before 9pm � $10 after 9pm
+- Source: Teknoscape eventguide archive
 
 ## Lineup
 

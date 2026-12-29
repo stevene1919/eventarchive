@@ -17,3 +17,12 @@ Featuring: Nik K, Tom Foss, DJ Gear, Jumpin Josh, Claude Mono, Ritmo +more
 Venue: SoCo Cargo, Roe St Northbridge
 
 - Source: Teknoscape eventguide #12171
+
+## Lineup
+
+- **Claude Mono**
+- **Gear**
+- **Jumpin Josh**
+- **Nik K**
+- **Ritmo**
+- **Tom Foss**

@@ -11,7 +11,7 @@ data_verified: false
 # Open Decks Sessions! - First Birthday!
 
 - **Date:** Friday April 30th 2010
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20100426182319/http://www.teknoscape.com.au/eventguide/13395/Open_Decks_Sessions!_-_First_Birthday!.html)
 
 ## Event Details

@@ -43,3 +43,14 @@ Boat is the 150 Capacity AHS Departing Barrack Street Jetty at 8pm and Returning
 3 Dates - 3 Hours - 3 Musical Journeys
 
 - Source: Teknoscape eventguide #13681
+
+## Lineup
+
+- **Dair**
+- **Hutcho**
+- **Kev**
+- **Menis**
+- **Mental**
+- **NVS**
+- **Rewind**
+- **Rousa**

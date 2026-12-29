@@ -21,3 +21,11 @@ Featuring: Bad Robot, Sardi, Rintel, Gusto, Dart
 Venue: BAR OPEN UPSTAIRS CLUB 234
 
 - Source: Teknoscape eventguide #12257
+
+## Lineup
+
+- **Bad Robot**
+- **Dart**
+- **Gusto**
+- **Rintel**
+- **Sardi**

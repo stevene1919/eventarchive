@@ -12,7 +12,7 @@ data_verified: false
 
 # SuperStyleDeluxe and Capoeira Twins
 
-- **Date:** Thursday April 24th 2008
+- **Date:** Thursday April 24th 2008 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12343/SuperStyleDeluxe_and_Capoeira_Twins.html)
@@ -33,3 +33,11 @@ Come and witness The Capoeira Twins Perth debut complimented by the super stylin
 Door Sales Only: $15
 
 - Source: Teknoscape eventguide #12343
+
+## Lineup
+
+- **Ben Mac**
+- **Capoeira Twins**
+- **Marty McFly**
+- **Micah**
+- **Superstyle Deluxe**

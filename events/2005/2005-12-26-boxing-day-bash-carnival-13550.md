@@ -5,6 +5,8 @@ year: 2005
 date: "2005-12-26"
 venues:
   - "Heat Nightclub"
+promoters:
+  - "Trafik"
 data_verified: false
 ---
 
@@ -12,8 +14,9 @@ data_verified: false
 
 ![Boxing Day Bash Carnival](../../assets/events/13550.jpg)
 
-- **Date:** Monday December 26th 2005
+- **Date:** Monday December 26th 2005 • 22:00
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
+- **Promoters:** Trafik
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11399/Boxing_Day_Bash_Carnival.html)
 
 ## Event Details
@@ -63,3 +66,7 @@ Oh yeah, and did we mention we’ve got Pendulum in the house? Plus an all-star 
 Date: Boxing Day Mon 26th December 2005. Venue: Heat Nightclub, 187 Stirling Street, Perth. Time: 10pm-late. Tickets: $25 + bf. Outlets: Planet Video, Mount Lawley / DJ Factory, Northbridge / Mills, Fremantle / Narcissist Clothing, Barrack Street, Perth / Heat Nightclub, 187 Stirling Street, Perth / online at heatseeker.com.au
 
 - Source: Teknoscape eventguide #11399
+
+## Lineup
+
+- **Pendulum**

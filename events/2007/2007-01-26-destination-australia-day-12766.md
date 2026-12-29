@@ -20,3 +20,8 @@ Featuring: Dirty D and Bitrok
 Venue: Ambar
 
 - Source: Teknoscape eventguide #11756
+
+## Lineup
+
+- **Bitrok**
+- **Dirty D**

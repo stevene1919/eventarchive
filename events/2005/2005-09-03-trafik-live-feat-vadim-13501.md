@@ -7,6 +7,7 @@ venues:
   - "Heat Nightclub"
 promoters:
   - "Trafik"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -15,6 +16,7 @@ data_verified: false
 - **Date:** Saturday September 3rd 2005 • 22:00 — 06:00 (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Trafik
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11313/Trafik_Live_Feat_Vadim_-_3_Sep.html)
 
 ## Event Details
@@ -76,3 +78,13 @@ Heat Nightclub. Online at
 www.heatseeker.com.au
 
 - Source: Teknoscape eventguide #11313
+
+## Lineup
+
+- **DJ Vadim**
+- **Highnoon**
+- **Kantankruz**
+- **Rawhyde**
+- **Skirmish**
+- **Weez**
+- **X-Sessiv**

@@ -4,6 +4,8 @@ name: "Wet n Wild After Party"
 year: 2002
 date: "2002-02-23"
 event_type: "All Ages (AA)"
+venues:
+  - "Pickering Brook Sports Club"
 promoters:
   - "MFI"
 age_restriction: "All Ages"
@@ -13,6 +15,7 @@ data_verified: false
 # Wet n Wild After Party
 
 - **Date:** Saturday February 23rd 2002 • 23:00 —  (+1)
+- **Venue:** Pickering Brook Sports Club (35 Weston Road, Pickering Brook, WA 6076)
 - **Promoters:** MFI
 - **Type:** All Ages (AA)
 - **Age Restriction:** All Ages

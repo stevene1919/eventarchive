@@ -34,3 +34,10 @@ Piper also merged his music and production skills with a long time friend Elroy,
 by the main Australian & International tastemakers.
 
 - Source: Teknoscape eventguide #12113
+
+## Lineup
+
+- **Chris Fraser**
+- **Deck Z**
+- **Elroy**
+- **Tom Piper**

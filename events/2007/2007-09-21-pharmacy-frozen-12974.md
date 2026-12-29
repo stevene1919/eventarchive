@@ -38,3 +38,8 @@ Rise: 139 James Street Northbridge
 9226 0322 www.rise.net.au
 
 - Source: Teknoscape eventguide #12042
+
+## Lineup
+
+- **Scot Project**
+- **Vandall**

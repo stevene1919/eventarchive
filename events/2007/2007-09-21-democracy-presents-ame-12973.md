@@ -37,3 +37,11 @@ Ben Jam (UK)
 Steffan Gooch
 
 - Source: Teknoscape eventguide #12038
+
+## Lineup
+
+- **Ben Jam**
+- **Daniel Vid**
+- **Kriece**
+- **Steffan Gooch**
+- **Âme**

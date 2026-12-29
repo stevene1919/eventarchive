@@ -26,16 +26,17 @@ data_verified: true
 
 ## Event Details
 
-Omega:Abstraction  
-Saturday 8th February 2003  
-Presented by Omega.  
-Ondy  
+Omega: Abstraction  
+Saturday 10th May 2003  
+Killian  
 Big A  
 Akira  
-Tickets: Free b4 9 $3.00 after.  
+Tiger  
+Ondy  
+Tickets: $5 entry.  
 Venue: Leederville Hotel.
 
-- Source: Teknoscape eventguide #10411
+- Source: Teknoscape past03 archive
 
 ## Lineup
 

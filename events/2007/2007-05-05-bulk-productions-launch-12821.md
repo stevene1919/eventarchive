@@ -20,3 +20,9 @@ Featuring: Bad Robot, Muller, Sardi
 Venue: Rosemount
 
 - Source: Teknoscape eventguide #11866
+
+## Lineup
+
+- **Bad Robot**
+- **Muller**
+- **Sardi**

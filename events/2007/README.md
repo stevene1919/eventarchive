@@ -1,6 +1,6 @@
 # Events — 2007
 
-Total events: **394**
+Total events: **395**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -33,17 +33,17 @@ Total events: **394**
 | Fri 9 Feb 2007 | [Evil as Feck Final](./2007-02-09-evil-as-feck-final-12775.md) |  |  |
 | Fri 9 Feb 2007 | [Nine: Break & Enter](./2007-02-09-nine-break-enter-12774.md) | The Nine |  |
 | Fri 9 Feb 2007 | [The White Party](./2007-02-09-the-white-party-12772.md) | Rise Nightclub |  |
-| Sat 10 Feb 2007 | [Blue Bolt (all ages)](./2007-02-10-blue-bolt-all-ages-12776.md) |  |  |
+| Sat 10 Feb 2007 | [Blue Bolt (all ages)](./2007-02-10-blue-bolt-all-ages-12776.md) |  | All Ages (AA) |
 | Sat 10 Feb 2007 | [Therapy Sessions](./2007-02-10-therapy-sessions-118.md) | Heat Nightclub | Club Night |
-| Thu 15 Feb 2007 | [True Live & Macromantics](./2007-02-15-true-live-macromantics-12777.md) |  |  |
+| Thu 15 Feb 2007 | [True Live & Macromantics](./2007-02-15-true-live-macromantics-12777.md) | Beck's Verandah (Perth Concert Hall) |  |
 | Fri 16 Feb 2007 | [Destination? Valentines](./2007-02-16-destination-valentines-12780.md) | Ambar |  |
 | Fri 16 Feb 2007 | [Nine: Ladies Night](./2007-02-16-nine-ladies-night-12779.md) | The Nine |  |
 | Fri 16 Feb 2007 | [Peaktime Tune Therapy](./2007-02-16-peaktime-tune-therapy-12778.md) | Rise Nightclub |  |
 | Sat 17 Feb 2007 | [James Taylor](./2007-02-17-james-taylor-12783.md) | Ambar |  |
-| Sat 17 Feb 2007 | [Jenny Wilson](./2007-02-17-jenny-wilson-12784.md) |  |  |
+| Sat 17 Feb 2007 | [Jenny Wilson](./2007-02-17-jenny-wilson-12784.md) | Beck's Verandah (Perth Concert Hall) |  |
 | Sat 17 Feb 2007 | [Mindscape](./2007-02-17-mindscape-12781.md) | Velvet Lounge |  |
 | Sat 17 Feb 2007 | [Tainted Love](./2007-02-17-tainted-love-12782.md) | Gilkisons Dance Studio |  |
-| Sun 18 Feb 2007 | [DJ Nu-Mark](./2007-02-18-dj-nu-mark-12785.md) |  |  |
+| Sun 18 Feb 2007 | [DJ Nu-Mark](./2007-02-18-dj-nu-mark-12785.md) | Beck's Verandah (Perth Concert Hall) |  |
 | Sun 18 Feb 2007 | [Good Vibrations Festival 2007](./2007-02-18-good-vibrations-festival-2007-1500.md) | Belvoir Amphitheatre | Festival |
 | Fri 23 Feb 2007 | [Godspeed : White Night](./2007-02-23-godspeed-white-night-98.md) | Skate International, Maxx Nightclub | All Ages (AA) |
 | Fri 23 Feb 2007 | [KillSwitch Launch](./2007-02-23-killswitch-launch-12787.md) | The Bakery |  |
@@ -96,7 +96,7 @@ Total events: **394**
 | Wed 16 May 2007 | [Breaking Point - 16th](./2007-05-16-breaking-point-16th-12827.md) | Heat Nightclub |  |
 | Thu 17 May 2007 | [Electro Freo](./2007-05-17-electro-freo-12828.md) |  |  |
 | Fri 18 May 2007 | [Destination? Enchanted](./2007-05-18-destination-enchanted-12832.md) | Ambar |  |
-| Fri 18 May 2007 | [Full Frequency](./2007-05-18-full-frequency-12829.md) |  |  |
+| Fri 18 May 2007 | [Full Frequency](./2007-05-18-full-frequency-12829.md) | The Manor (Leederville) |  |
 | Fri 18 May 2007 | [The Body Snatchers](./2007-05-18-the-body-snatchers-12831.md) | Heat Nightclub |  |
 | Fri 18 May 2007 | [Transmission Magic City](./2007-05-18-transmission-magic-city-12830.md) | Rise Nightclub |  |
 | Sat 19 May 2007 | [EbbnFlows 2nd Birthday Party](./2007-05-19-ebbnflows-2nd-birthday-party-12834.md) | Velvet Lounge |  |
@@ -127,6 +127,7 @@ Total events: **394**
 | Fri 8 Jun 2007 | [Sandy Rivera](./2007-06-08-sandy-rivera-12855.md) | Ambar |  |
 | Fri 8 Jun 2007 | [WHITE PARTY feat. Armin Van Buuren](./2007-06-08-white-party-feat-armin-van-buuren-11347.md) | Metro City | Club Show |
 | Sat 9 Jun 2007 | [Industry Sessions](./2007-06-09-industry-sessions-12857.md) | The Bakery |  |
+| Sat 9 Jun 2007 | [Reset II](./2007-06-09-reset-ii-14292.md) | Malaga Warehouse | All Ages (AA) |
 | Wed 13 Jun 2007 | [Breaking Point: The Series](./2007-06-13-breaking-point-the-series-12858.md) | Heat Nightclub |  |
 | Thu 14 Jun 2007 | [roller](./2007-06-14-roller-12859.md) | Rosemount Hotel |  |
 | Fri 15 Jun 2007 | [Acid Jacks](./2007-06-15-acid-jacks-12861.md) | Metropolis Fremantle |  |
@@ -176,7 +177,7 @@ Total events: **394**
 | Fri 20 Jul 2007 | [Bourgeois Bogan Pres. Yuksek LIVE](./2007-07-20-bourgeois-bogan-pres-yuksek-live-12901.md) | Ambar |  |
 | Fri 20 Jul 2007 | [Lady Music](./2007-07-20-lady-music-12902.md) | Bar Open, Club 234 |  |
 | Fri 20 Jul 2007 | [The Potbelleeze](./2007-07-20-the-potbelleeze-12900.md) | Metropolis Fremantle |  |
-| Sat 21 Jul 2007 | [12 Tribes](./2007-07-21-12-tribes-12904.md) |  |  |
+| Sat 21 Jul 2007 | [12 Tribes](./2007-07-21-12-tribes-12904.md) | iVinyl |  |
 | Sat 21 Jul 2007 | [Break-A-Holics Anonymous](./2007-07-21-break-a-holics-anonymous-12907.md) | Ambar |  |
 | Sat 21 Jul 2007 | [Chris Carter - Australian Tour](./2007-07-21-chris-carter-australian-tour-12905.md) | Maxx Nightclub |  |
 | Sat 21 Jul 2007 | [Marcus Intalex & Doc Scott](./2007-07-21-marcus-intalex-doc-scott-12903.md) | Rise Nightclub |  |
@@ -319,7 +320,7 @@ Total events: **394**
 | Sat 3 Nov 2007 | [Bar Broken](./2007-11-03-bar-broken-13039.md) | Bar Open |  |
 | Sat 3 Nov 2007 | [Frisk](./2007-11-03-frisk-13040.md) | Bar Open |  |
 | Sat 3 Nov 2007 | [Japan 4](./2007-11-03-japan-4-13038.md) | Ambar |  |
-| Sun 4 Nov 2007 | [Ultraworld dance event](./2007-11-04-ultraworld-dance-event-13041.md) | Metro City |  |
+| Sun 4 Nov 2007 | [Ultraworld dance event](./2007-11-04-ultraworld-dance-event-13041.md) | Metro City | All Ages (AA) |
 | Fri 9 Nov 2007 | [All Crews](./2007-11-09-all-crews-13046.md) | Bar Open |  |
 | Fri 9 Nov 2007 | [Backbeat](./2007-11-09-backbeat-13045.md) | Geisha Nightclub |  |
 | Fri 9 Nov 2007 | [Chris Fraser, Elroy & Tom Piper](./2007-11-09-chris-fraser-elroy-tom-piper-13042.md) | Metropolis Fremantle |  |
@@ -347,7 +348,7 @@ Total events: **394**
 | Fri 23 Nov 2007 | [The Ultimate Aural Orgasm Tour 2007](./2007-11-23-the-ultimate-aural-orgasm-tour-2007-13061.md) | Rise Nightclub |  |
 | Sat 24 Nov 2007 | [digital circus](./2007-11-24-digital-circus-13067.md) | Geisha Nightclub |  |
 | Sat 24 Nov 2007 | [Gene Farris](./2007-11-24-gene-farris-13068.md) | Bar Open |  |
-| Sun 25 Nov 2007 | [Cut La Roc](./2007-11-25-cut-la-roc-13069.md) |  |  |
+| Sun 25 Nov 2007 | [Cut La Roc](./2007-11-25-cut-la-roc-13069.md) | Cottesloe Beach Hotel |  |
 | Fri 30 Nov 2007 | [Adam Beyer & Joel Mull](./2007-11-30-adam-beyer-joel-mull-13070.md) | Ambar |  |
 | Fri 30 Nov 2007 | [Carl Kennedy (NY)](./2007-11-30-carl-kennedy-ny-13076.md) | Capitol |  |
 | Fri 30 Nov 2007 | [Drum Club Reunion 07](./2007-11-30-drum-club-reunion-07-13072.md) | Bar Open, Club 234 |  |
@@ -387,7 +388,7 @@ Total events: **394**
 | Wed 26 Dec 2007 | [The Official Breakfest After Party](./2007-12-26-the-official-breakfest-after-party-13104.md) | Ambar |  |
 | Fri 28 Dec 2007 | [Chuck Love](./2007-12-28-chuck-love-13105.md) | Ambar |  |
 | Fri 28 Dec 2007 | [Skitzmix 27 Launch](./2007-12-28-skitzmix-27-launch-13106.md) | Rise Nightclub |  |
-| Sat 29 Dec 2007 | [Filthy Gorgeous - Dean Cherny (Dirty Laundry)](./2007-12-29-filthy-gorgeous-dean-cherny-dirty-laundry-13107.md) |  |  |
+| Sat 29 Dec 2007 | [Filthy Gorgeous - Dean Cherny (Dirty Laundry)](./2007-12-29-filthy-gorgeous-dean-cherny-dirty-laundry-13107.md) | The Sapphire Bar |  |
 | Sun 30 Dec 2007 | [Vanilla Ice and Band](./2007-12-30-vanilla-ice-and-band-13108.md) | Metro City |  |
 | Mon 31 Dec 2007 | [2008…Bring It On!](./2007-12-31-2008-bring-it-on-13114.md) | Rise Nightclub |  |
 | Mon 31 Dec 2007 | [Funk Clubs Countdown to NYE](./2007-12-31-funk-clubs-countdown-to-nye-13115.md) | Rosemount Hotel |  |

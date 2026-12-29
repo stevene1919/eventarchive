@@ -13,7 +13,7 @@ data_verified: false
 ![The Boudica Sessions – April Edition](../../assets/events/14214.jpg)
 
 - **Date:** Friday April 19th 2013
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20130419072007/http://www.teknoscape.com.au/event/the-boudica-sessions-april-edition/)
 
 ## Event Details

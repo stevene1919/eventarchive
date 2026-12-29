@@ -21,3 +21,7 @@ Featuring: Slynk (BRIS)
 Venue: Ambar
 
 - Source: Teknoscape eventguide #13733
+
+## Lineup
+
+- **Slynk**

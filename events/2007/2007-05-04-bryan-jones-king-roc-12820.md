@@ -20,3 +20,8 @@ Featuring: Bryan Jones + King Roc
 Venue: Ambar
 
 - Source: Teknoscape eventguide #11867
+
+## Lineup
+
+- **Bryan Jones**
+- **King Roc**

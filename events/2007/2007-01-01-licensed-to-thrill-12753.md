@@ -20,3 +20,7 @@ Featuring: John OO Fleming
 Venue: Rise
 
 - Source: Teknoscape eventguide #11733
+
+## Lineup
+
+- **John 00 Fleming**

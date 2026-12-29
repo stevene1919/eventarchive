@@ -16,8 +16,8 @@ Total events: **105**
 | Sat 19 Feb 2011 | [Challenger Ready? Birthday Edition](./2011-02-19-challenger-ready-birthday-edition-13819.md) | Ambar |  |
 | Sat 19 Feb 2011 | [Pineapple Lounge turns 1](./2011-02-19-pineapple-lounge-turns-1-13820.md) | Velvet Lounge |  |
 | Sun 20 Feb 2011 | [Good Vibrations Festival 2011](./2011-02-20-good-vibrations-festival-2011-11356.md) | Claremont Showgrounds | Festival |
-| Wed 23 Feb 2011 | [Wet Whistle Wednesdays: Vandalism](./2011-02-23-wet-whistle-wednesdays-vandalism-13821.md) |  |  |
-| Thu 24 Feb 2011 | [Culture Clash: Juggernauts DJS](./2011-02-24-culture-clash-juggernauts-djs-13822.md) |  |  |
+| Wed 23 Feb 2011 | [Wet Whistle Wednesdays: Vandalism](./2011-02-23-wet-whistle-wednesdays-vandalism-13821.md) | The Newport Hotel |  |
+| Thu 24 Feb 2011 | [Culture Clash: Juggernauts DJS](./2011-02-24-culture-clash-juggernauts-djs-13822.md) | The Newport Hotel |  |
 | Fri 25 Feb 2011 | [BoomBox Old Skool Boat Parties](./2011-02-25-boombox-old-skool-boat-parties-13823.md) | Barrack Street Jetty (Swan River Cruise) |  |
 | Fri 25 Feb 2011 | [Challenger Ready? Fresh Produce Edition](./2011-02-25-challenger-ready-fresh-produce-edition-13825.md) | Ambar |  |
 | Fri 25 Feb 2011 | [Phetsta](./2011-02-25-phetsta-13826.md) | Shape Bar |  |
@@ -31,10 +31,10 @@ Total events: **105**
 | Fri 11 Mar 2011 | [Bootleg](./2011-03-11-bootleg-13832.md) | Ambar |  |
 | Fri 11 Mar 2011 | [METRIK (UK), SHOCKONE & PHETSTA](./2011-03-11-metrik-uk-shockone-phetsta-13833.md) | Shape Bar |  |
 | Fri 11 Mar 2011 | [R&B Superstar Presents Far East Movement](./2011-03-11-r-b-superstar-presents-far-east-movement-13831.md) | Metro City |  |
-| Wed 16 Mar 2011 | [Wet Whistle Wednesdays: Sam La More](./2011-03-16-wet-whistle-wednesdays-sam-la-more-13834.md) |  |  |
+| Wed 16 Mar 2011 | [Wet Whistle Wednesdays: Sam La More](./2011-03-16-wet-whistle-wednesdays-sam-la-more-13834.md) | The Newport Hotel |  |
 | Fri 18 Mar 2011 | [Boomtick pres. Ajax - Ambar - Fri 18 March](./2011-03-18-boomtick-pres-ajax-ambar-fri-18-march-13835.md) | Ambar |  |
 | Fri 18 Mar 2011 | [The Likes Of You feat. XHIN](./2011-03-18-the-likes-of-you-feat-xhin-14217.md) |  |  |
-| Fri 18 Mar 2011 | [Vandalism @ Newport](./2011-03-18-vandalism-newport-14149.md) |  |  |
+| Fri 18 Mar 2011 | [Vandalism @ Newport](./2011-03-18-vandalism-newport-14149.md) | The Newport Hotel |  |
 | Sat 19 Mar 2011 | [Boomtick pres. Foamo and Slyde](./2011-03-19-boomtick-pres-foamo-and-slyde-13836.md) | Villa Nightclub |  |
 | Fri 25 Mar 2011 | [Make Some Noise! feat Tim Healey (UK)](./2011-03-25-make-some-noise-feat-tim-healey-uk-13837.md) | Ambar |  |
 | Sat 26 Mar 2011 | [Japan 4 feat. Slynk (Bris)](./2011-03-26-japan-4-feat-slynk-bris-13838.md) | Ambar |  |
@@ -56,7 +56,7 @@ Total events: **105**
 | Thu 5 May 2011 | [Mustard Pimp comes to FLAWLESS](./2011-05-05-mustard-pimp-comes-to-flawless-14226.md) |  |  |
 | Fri 6 May 2011 | [‘I Like What You’re Doing’ EP Launch feat. Cassian](./2011-05-06-i-like-what-you-re-doing-ep-launch-feat-cassian-14144.md) | Ambar |  |
 | Sat 7 May 2011 | [Dominate, May 7th](./2011-05-07-dominate-may-7th-14139.md) | Gilkisons Dance Studio |  |
-| Wed 11 May 2011 | [Chiari (Hed Kandi) @ Newport](./2011-05-11-chiari-hed-kandi-newport-14136.md) |  |  |
+| Wed 11 May 2011 | [Chiari (Hed Kandi) @ Newport](./2011-05-11-chiari-hed-kandi-newport-14136.md) | The Newport Hotel |  |
 | Fri 13 May 2011 | [Boomtick pres. AC Slater](./2011-05-13-boomtick-pres-ac-slater-14126.md) | Villa Nightclub |  |
 | Fri 13 May 2011 | [Bootleg](./2011-05-13-bootleg-14135.md) | Ambar |  |
 | Fri 13 May 2011 | [Nightmare 18+ ft Smurf (UK)](./2011-05-13-nightmare-18-ft-smurf-uk-14227.md) |  |  |
@@ -80,7 +80,7 @@ Total events: **105**
 | Wed 5 Oct 2011 | [Bloc Party DJ SET // Villa // 5th Oct](./2011-10-05-bloc-party-dj-set-villa-5th-oct-14132.md) | Villa Nightclub |  |
 | Fri 7 Oct 2011 | [Force Majeure 3rd Birthday feat Karton and Kraymon](./2011-10-07-force-majeure-3rd-birthday-feat-karton-and-kraymon-14140.md) | Ambar |  |
 | Sat 8 Oct 2011 | [Inception Chapter I "The Elements Of Sound"](./2011-10-08-inception-chapter-i-the-elements-of-sound-192.md) | The Civic Hotel | Festival |
-| Thu 13 Oct 2011 | [Git Go // Local Electronic Producers](./2011-10-13-git-go-local-electronic-producers-14142.md) |  |  |
+| Thu 13 Oct 2011 | [Git Go // Local Electronic Producers](./2011-10-13-git-go-local-electronic-producers-14142.md) | The Newport Hotel |  |
 | Fri 14 Oct 2011 | [Harem : October Edition](./2011-10-14-harem-october-edition-14143.md) | Geisha Nightclub |  |
 | Sat 15 Oct 2011 | [Big Ape](./2011-10-15-big-ape-14129.md) | Shape Bar |  |
 | Sat 15 Oct 2011 | [Pineapple Lounge October](./2011-10-15-pineapple-lounge-october-14146.md) | Velvet Lounge |  |

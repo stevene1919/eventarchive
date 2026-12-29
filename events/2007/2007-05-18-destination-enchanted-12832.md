@@ -10,7 +10,7 @@ data_verified: false
 
 # Destination? Enchanted
 
-- **Date:** Friday May 18th 2007
+- **Date:** Friday May 18th 2007 • 21:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11880/Destination?_Enchanted.html)
 
@@ -44,3 +44,14 @@ RHYTHM STICKS (Percussion)
 EASY (Guitar)
 
 - Source: Teknoscape eventguide #11880
+
+## Lineup
+
+- **Diistortion**
+- **Hey Hey and Bones**
+- **Hoppy**
+- **Karlsav**
+- **Karton**
+- **Otto**
+- **Rhythm Sticks**
+- **Signal Drivers**

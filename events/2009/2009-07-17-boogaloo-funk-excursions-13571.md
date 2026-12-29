@@ -33,3 +33,10 @@ Sign Up to be a Funk Club Member on the Night for $8 and get discounted entry to
 Awwwwwwwwwwwwwww Yeaaaaaaaaaaaah!!!
 
 - Source: Teknoscape eventguide #12963
+
+## Lineup
+
+- **Charlie Bucket**
+- **Funk Club House Band**
+- **Greg Packer**
+- **JayD**

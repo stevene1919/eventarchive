@@ -20,3 +20,7 @@ Featuring: Greg Packer Showcase
 Venue: The Nine
 
 - Source: Teknoscape eventguide #11884
+
+## Lineup
+
+- **Greg Packer**

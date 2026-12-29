@@ -34,3 +34,9 @@ Whether he’s handling business as a label manager, planning to overthrow a thi
 Doors Open 9.30 - $15 Dollars on the Door.
 
 - Source: Teknoscape eventguide #12951
+
+## Lineup
+
+- **Jus Haus?**
+- **Tom Piper**
+- **Zelimir**

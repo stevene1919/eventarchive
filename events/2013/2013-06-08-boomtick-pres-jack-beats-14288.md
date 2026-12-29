@@ -19,3 +19,7 @@ data_verified: false
 Original listing: Boomtick pres JACK BEATS
 
 - Source: Teknoscape WordPress Calendar (2013-06-08, /event/boomtick-pres-jack-beats/)
+
+## Lineup
+
+- **Jack Beats**

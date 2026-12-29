@@ -28,3 +28,11 @@ Hotter than an aerobics class held in a sauna with the central heating cranked u
 Supported by Blend, Philly, Micah and Prizzy
 
 - Source: Teknoscape eventguide #12333
+
+## Lineup
+
+- **Blend**
+- **Micah**
+- **Philly**
+- **Prizzy**
+- **Skool Of Thought**

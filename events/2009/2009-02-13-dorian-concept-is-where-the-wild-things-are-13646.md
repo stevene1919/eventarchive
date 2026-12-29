@@ -11,7 +11,7 @@ data_verified: false
 # Dorian Concept is Where The Wild Things Are
 
 - **Date:** Friday February 13th 2009
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20090121185255/http://www.teknoscape.com.au/eventguide/12718/Dorian_Concept_is_Where_The_Wild_Things_Are.html)
 
 ## Event Details
@@ -42,3 +42,7 @@ When Planets Explode
 Capacity is strictly limited, so make  sure you head down early – don’t sleep on this!!
 
 - Source: Teknoscape eventguide #12718
+
+## Lineup
+
+- **Dorian Concept**

@@ -28,3 +28,18 @@ In da VIP!
 ALEXIS B - BUTCHER - MAGE - DAZZ K
 
 - Source: Teknoscape eventguide #11228
+
+## Lineup
+
+- **Ajm**
+- **Alexis B**
+- **Butcher**
+- **Cash**
+- **Dazz K**
+- **Frantik**
+- **Mage**
+- **Mk1**
+- **Rintel**
+- **Rufkut**
+- **ShockOne**
+- **Wrepz**

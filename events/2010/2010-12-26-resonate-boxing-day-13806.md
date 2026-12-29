@@ -52,3 +52,10 @@ Non-members $5 before 11pm, $10 before 1am, $15 thereafter.
 Rise: 139 James Street, Northbridge www.rise.net.au
 
 - Source: Teknoscape eventguide #13685
+
+## Lineup
+
+- **Greg Packer**
+- **Q-Bik**
+- **Rekab**
+- **Seeka MC**

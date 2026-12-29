@@ -12,7 +12,7 @@ data_verified: false
 
 # AC Slater (USA - Palms Out, Trouble & Bass)
 
-- **Date:** Friday August 14th 2009
+- **Date:** Friday August 14th 2009 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
 - **Links:** [Source](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12969/AC_Slater_(USA_-_Palms_Out,_Trouble__and__Bass).html)
@@ -48,3 +48,11 @@ here
 .
 
 - Source: Teknoscape eventguide #12969
+
+## Lineup
+
+- **AC Slater**
+- **Blend**
+- **Micah**
+- **Mono Lisa**
+- **Philly**

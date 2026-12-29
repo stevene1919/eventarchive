@@ -20,3 +20,9 @@ Featuring: Sugar Army, Schvendes, Eleventh He Reaches London and more..
 Venue: Fly by Night Club + Norfolk Basement, Fremantle
 
 - Source: Teknoscape eventguide #12446
+
+## Lineup
+
+- **Eleventh He Reaches London**
+- **Schvendes**
+- **Sugar Army**

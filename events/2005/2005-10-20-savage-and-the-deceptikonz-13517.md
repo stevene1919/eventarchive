@@ -10,7 +10,7 @@ data_verified: false
 
 # Savage and the Deceptikonz
 
-- **Date:** Thursday October 20th 2005
+- **Date:** Thursday October 20th 2005 • 20:00
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11351/Savage_and_the_Deceptikonz_-_20_Oct.html)
 
@@ -29,3 +29,12 @@ www.metrocity.com.au
 METRO CITY, 146 Roe Street, Northbridge
 
 - Source: Teknoscape eventguide #11351
+
+## Lineup
+
+- **Deceptikonz**
+- **Fat Albert**
+- **Peter Gunz**
+- **Savage**
+- **Skooby**
+- **Tickelz**

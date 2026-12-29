@@ -12,7 +12,7 @@ data_verified: false
 
 # Vanilla Ice and Band
 
-- **Date:** Sunday December 30th 2007
+- **Date:** Sunday December 30th 2007 • 20:00
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Boomtick Events
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12151/Vanilla_Ice_and_Band.html)
@@ -39,3 +39,7 @@ Tickets on Sale Wednesday 7 November: $37 +BF
 Available from Ticketmaster7, Planet Video, Mills, 78s and inthemix.com.au
 
 - Source: Teknoscape eventguide #12151
+
+## Lineup
+
+- **Vanilla Ice**

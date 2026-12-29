@@ -42,3 +42,12 @@ Time: 7pm til 12am
 FREE ENTRY
 
 - Source: Teknoscape eventguide #11786
+
+## Lineup
+
+- **Alexis B**
+- **Bass Element**
+- **Frantik**
+- **Killswitch**
+- **MC Tenacity**
+- **Relapse**

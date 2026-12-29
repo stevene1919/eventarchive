@@ -12,6 +12,8 @@ data_verified: false
 
 # Summer Madness Feat. RJD2
 
+![Summer Madness Feat. RJD2](../../assets/events/13414.jpg)
+
 - **Date:** Saturday January 29th 2005
 - **Venue:** Monkey Bar (383 Murray Street, Perth WA 6000)
 - **Promoters:** Base 101
@@ -25,3 +27,7 @@ Original listing: Summer Madness Feat. RJD2 - 29 Jan
 BASE101 presents Summer Madness feat. RJD2 (Def Jux, USA) — 4-deck set @ Monkey Bar; $25 + bf (more on door); Support: Carrkrash (live instrumental), Dazastah (live SBX show), Armee, Pawel, Dan The Man, Fdel.
 
 - Source: Teknoscape eventguide #11153
+
+## Lineup
+
+- **Rjd2**

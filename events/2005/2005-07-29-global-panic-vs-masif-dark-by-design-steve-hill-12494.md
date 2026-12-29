@@ -25,7 +25,14 @@ https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventgui
 
 ## Event Details
 
-Global Panic vs Masif - Friday July 29th, 2005 (29:07:05) @ Rise, 139 James Street Northbridge. Featuring Dark By Design & Steve Hill.
+Global Panic vs Masif - 29 Jul  
+Winner of Best Remixer, Best Track and Runner up of Best Producer at this years Hard Dance Awards, 23-year-old producer Gaz West a.k.a Dark By Design, has quickly emerged as one of the UKs most talked about and in demand talents on the Hard Trance and Hard Dance scene. For his first Australian visit Gaz is teaming up with Masif DJs creator, the unstoppable Steve Hill, with the objective to destroy dancefloors across the nation on this Global Panic Tour.  
+Friday 29 July  
+Door sales only, 10pm  6am.  
+Rise members $5 before 11pm, $10 thereafter  
+Non members $10 before 11pm, $15 thereafter.
+
+- Source: Teknoscape eventguide archive
 
 ## Lineup
 

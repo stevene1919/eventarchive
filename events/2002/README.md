@@ -14,17 +14,17 @@ Total events: **126**
 | Sun 3 Feb 2002 | [Big Day Out 2002](./2002-02-03-big-day-out-2002-1354.md) | Claremont Showgrounds | Festival |
 | Sat 9 Feb 2002 | [Bass Session vs 33 1/3](./2002-02-09-bass-session-vs-33-1-3-13931.md) | The Globe Nightclub |  |
 | Fri 15 Feb 2002 | [Luna C](./2002-02-15-luna-c-13932.md) | Fire & Ice Nightclub |  |
-| Sat 16 Feb 2002 | [Flip Side](./2002-02-16-flip-side-13933.md) |  |  |
+| Sat 16 Feb 2002 | [Flip Side](./2002-02-16-flip-side-13933.md) | The Brass Monkey Hotel |  |
 | Fri 22 Feb 2002 | [Formation Records Tour](./2002-02-22-formation-records-tour-13934.md) | Fire & Ice Nightclub |  |
-| Sat 23 Feb 2002 | [Wet n Wild](./2002-02-23-wet-n-wild-12385.md) |  | All Ages (AA) |
-| Sat 23 Feb 2002 | [Wet n Wild After Party](./2002-02-23-wet-n-wild-after-party-12386.md) |  | All Ages (AA) |
+| Sat 23 Feb 2002 | [Wet n Wild](./2002-02-23-wet-n-wild-12385.md) | Kalamunda Water Park | All Ages (AA) |
+| Sat 23 Feb 2002 | [Wet n Wild After Party](./2002-02-23-wet-n-wild-after-party-12386.md) | Pickering Brook Sports Club | All Ages (AA) |
 | Sat 2 Mar 2002 | [Pleasure](./2002-03-02-pleasure-12384.md) |  | Club Night |
 | Sun 3 Mar 2002 | [Two Tribes 2002](./2002-03-03-two-tribes-2002-13935.md) | Metro City, The Globe Nightclub |  |
-| Mon 4 Mar 2002 | [The Third Tribe](./2002-03-04-the-third-tribe-13936.md) |  |  |
+| Mon 4 Mar 2002 | [The Third Tribe](./2002-03-04-the-third-tribe-13936.md) | Grosvenor Performance Arena |  |
 | Sat 9 Mar 2002 | [Dj Competition](./2002-03-09-dj-competition-13937.md) |  |  |
 | Sat 9 Mar 2002 | [Insomnia](./2002-03-09-insomnia-13938.md) | The Globe Nightclub |  |
 | Sat 16 Mar 2002 | [Summer Breeze](./2002-03-16-summer-breeze-12383.md) | Swan Barracks | All Ages (AA) |
-| Fri 22 Mar 2002 | [MFI 3rd Birthday](./2002-03-22-mfi-3rd-birthday-13939.md) |  |  |
+| Fri 22 Mar 2002 | [MFI 3rd Birthday](./2002-03-22-mfi-3rd-birthday-13939.md) | Metro City |  |
 | Sat 23 Mar 2002 | [System 6](./2002-03-23-system-6-13940.md) |  |  |
 | Sun 24 Mar 2002 | [Atmosphere](./2002-03-24-atmosphere-13941.md) | Rise Nightclub |  |
 | Thu 28 Mar 2002 | [Ressurection](./2002-03-28-ressurection-12438.md) | Rise Nightclub | Club Night |
@@ -33,14 +33,14 @@ Total events: **126**
 | Sat 6 Apr 2002 | [Deeper Shades of Indigo](./2002-04-06-deeper-shades-of-indigo-13944.md) | Fire & Ice Nightclub |  |
 | Sat 6 Apr 2002 | [Peek-A-Moo](./2002-04-06-peek-a-moo-13945.md) | The Globe Nightclub |  |
 | Fri 12 Apr 2002 | [Reprazent, Oldskool Style](./2002-04-12-reprazent-oldskool-style-13946.md) | Fire & Ice Nightclub |  |
-| Sat 13 Apr 2002 | [Illumin8](./2002-04-13-illumin8-12382.md) |  | All Ages (AA) |
+| Sat 13 Apr 2002 | [Illumin8](./2002-04-13-illumin8-12382.md) | Joondalup Function Centre | All Ages (AA) |
 | Wed 17 Apr 2002 | [Ann Savage](./2002-04-17-ann-savage-13947.md) | The Church Nightclub |  |
 | Sat 20 Apr 2002 | [Whiplash](./2002-04-20-whiplash-12381.md) |  | All Ages (AA) |
 | Wed 24 Apr 2002 | [Hard Corps 2002](./2002-04-24-hard-corps-2002-12439.md) | Rise Nightclub | Club Night |
 | Fri 26 Apr 2002 | [Slipmatt @ HQ](./2002-04-26-slipmatt-hq-12380.md) | HQ SkatePark | All Ages (AA) |
 | Sat 27 Apr 2002 | [Moo Fest](./2002-04-27-moo-fest-1355.md) | The Globe Nightclub, Amplifier Bar | Club Show |
 | Sat 27 Apr 2002 | [The Works](./2002-04-27-the-works-12379.md) |  | Club Night |
-| Sun 28 Apr 2002 | [Moo Fest After Party](./2002-04-28-moo-fest-after-party-13948.md) |  |  |
+| Sun 28 Apr 2002 | [Moo Fest After Party](./2002-04-28-moo-fest-after-party-13948.md) | Grosvenor Performance Arena |  |
 | Fri 3 May 2002 | [Elysium - Made in WA](./2002-05-03-elysium-made-in-wa-13949.md) | Fire & Ice Nightclub |  |
 | Fri 3 May 2002 | [Gatecrasher - The Digital Experience Tour](./2002-05-03-gatecrasher-the-digital-experience-tour-13950.md) | The Globe Nightclub |  |
 | Sat 4 May 2002 | [All Shapes in Breaks](./2002-05-04-all-shapes-in-breaks-13951.md) | Ambar |  |
@@ -50,7 +50,7 @@ Total events: **126**
 | Fri 10 May 2002 | [Ray Keith 18+](./2002-05-10-ray-keith-18-13955.md) | Fire & Ice Nightclub |  |
 | Sat 11 May 2002 | [Ray Keith](./2002-05-11-ray-keith-12378.md) | Talk of the Town Ballroom | All Ages (AA) |
 | Fri 17 May 2002 | [Tunes CD Launch](./2002-05-17-tunes-cd-launch-12440.md) | Rise Nightclub | Club Night |
-| Sat 18 May 2002 | [Members Party](./2002-05-18-members-party-12377.md) |  | Club Night |
+| Sat 18 May 2002 | [Members Party](./2002-05-18-members-party-12377.md) | Viper Lounge | Club Night |
 | Sat 25 May 2002 | [Awarehouse Returns](./2002-05-25-awarehouse-returns-13956.md) | The Globe Nightclub |  |
 | Sat 25 May 2002 | [Kenny Ken & Skibadee](./2002-05-25-kenny-ken-skibadee-13957.md) | Fire & Ice Nightclub |  |
 | Fri 31 May 2002 | [Groove Terminator](./2002-05-31-groove-terminator-12441.md) | Rise Nightclub | Club Night |
@@ -59,21 +59,21 @@ Total events: **126**
 | Wed 12 Jun 2002 | [John Creamer - Progressive](./2002-06-12-john-creamer-progressive-12442.md) | Rise Nightclub | Club Night |
 | Fri 14 Jun 2002 | [Peshay & Moose](./2002-06-14-peshay-moose-13959.md) | Fire & Ice Nightclub |  |
 | Sat 15 Jun 2002 | [Kate Monroe](./2002-06-15-kate-monroe-13960.md) | The Globe Nightclub |  |
-| Sat 15 Jun 2002 | [Technet](./2002-06-15-technet-13961.md) |  |  |
+| Sat 15 Jun 2002 | [Technet](./2002-06-15-technet-13961.md) | GlassHouse |  |
 | Fri 21 Jun 2002 | [Glow - winter solstice](./2002-06-21-glow-winter-solstice-12443.md) | Rise Nightclub | Club Night |
-| Sat 22 Jun 2002 | [Acupuncture](./2002-06-22-acupuncture-13962.md) |  |  |
+| Sat 22 Jun 2002 | [Acupuncture](./2002-06-22-acupuncture-13962.md) | GlassHouse |  |
 | Sat 22 Jun 2002 | [Winter Sessions](./2002-06-22-winter-sessions-13963.md) | The Globe Nightclub |  |
 | Fri 28 Jun 2002 | [Point Blank Launch](./2002-06-28-point-blank-launch-13964.md) | Fire & Ice Nightclub |  |
 | Sat 29 Jun 2002 | [Anime](./2002-06-29-anime-13965.md) | Fire & Ice Nightclub |  |
 | Sat 29 Jun 2002 | [Bass Session](./2002-06-29-bass-session-13966.md) | The Globe Nightclub |  |
-| Sat 29 Jun 2002 | [Over Drive](./2002-06-29-over-drive-13967.md) |  |  |
-| Sat 29 Jun 2002 | [Turbo](./2002-06-29-turbo-13968.md) |  |  |
+| Sat 29 Jun 2002 | [Over Drive](./2002-06-29-over-drive-13967.md) | GlassHouse |  |
+| Sat 29 Jun 2002 | [Turbo](./2002-06-29-turbo-13968.md) | HQ SkatePark |  |
 | Fri 5 Jul 2002 | [Deja vu](./2002-07-05-deja-vu-12444.md) | Rise Nightclub | Club Night |
 | Fri 5 Jul 2002 | [Phat Forest](./2002-07-05-phat-forest-12376.md) | HQ SkatePark | Club Night |
 | Sat 6 Jul 2002 | [Ministry of Sound 'Club Nation'](./2002-07-06-ministry-of-sound-club-nation-13969.md) | Metro City, The Globe Nightclub, Old Berlin |  |
 | Sat 6 Jul 2002 | [Reprazent](./2002-07-06-reprazent-13970.md) | Fire & Ice Nightclub |  |
-| Sat 13 Jul 2002 | [Perth Dance Awards](./2002-07-13-perth-dance-awards-13971.md) |  |  |
-| Sat 20 Jul 2002 | [33 and 1/3](./2002-07-20-33-and-1-3-13972.md) |  |  |
+| Sat 13 Jul 2002 | [Perth Dance Awards](./2002-07-13-perth-dance-awards-13971.md) | Marble Bar Nightclub |  |
+| Sat 20 Jul 2002 | [33 and 1/3](./2002-07-20-33-and-1-3-13972.md) | Marble Bar Nightclub |  |
 | Sat 20 Jul 2002 | [Step Back in Time](./2002-07-20-step-back-in-time-13973.md) | Fire & Ice Nightclub |  |
 | Fri 26 Jul 2002 | [Busted Beatz](./2002-07-26-busted-beatz-13974.md) |  |  |
 | Fri 26 Jul 2002 | [Paul Mac Live/Endorphin Live](./2002-07-26-paul-mac-live-endorphin-live-13975.md) | Metro City |  |
@@ -91,11 +91,11 @@ Total events: **126**
 | Fri 30 Aug 2002 | [Cash Money & Jay Swift](./2002-08-30-cash-money-jay-swift-13982.md) | Ambar |  |
 | Sat 31 Aug 2002 | [Tryptic](./2002-08-31-tryptic-13983.md) | Rosemount Hotel |  |
 | Fri 6 Sep 2002 | [Nick Skitz](./2002-09-06-nick-skitz-12445.md) | Rise Nightclub | Club Night |
-| Sat 7 Sep 2002 | [Amnesty Fundraiser](./2002-09-07-amnesty-fundraiser-13984.md) |  |  |
+| Sat 7 Sep 2002 | [Amnesty Fundraiser](./2002-09-07-amnesty-fundraiser-13984.md) | Marble Bar Nightclub |  |
 | Sat 7 Sep 2002 | [DJ Vadmin](./2002-09-07-dj-vadmin-13985.md) | The Globe Nightclub |  |
 | Fri 13 Sep 2002 | [Perth Sound](./2002-09-13-perth-sound-13986.md) | Fire & Ice Nightclub |  |
 | Sat 14 Sep 2002 | [Heresy 2](./2002-09-14-heresy-2-12370.md) | Swan Barracks | All Ages (AA) |
-| Sat 21 Sep 2002 | [Decade](./2002-09-21-decade-13987.md) |  |  |
+| Sat 21 Sep 2002 | [Decade](./2002-09-21-decade-13987.md) | Marble Bar Nightclub |  |
 | Fri 27 Sep 2002 | [Empire](./2002-09-27-empire-13988.md) |  |  |
 | Sat 28 Sep 2002 | [Tryptic II](./2002-09-28-tryptic-ii-13989.md) | Rosemount Hotel |  |
 | Sun 29 Sep 2002 | [ATM All Star Tour](./2002-09-29-atm-all-star-tour-12369.md) | HQ SkatePark | All Ages (AA) |
@@ -106,9 +106,9 @@ Total events: **126**
 | Sat 12 Oct 2002 | [Night Breed](./2002-10-12-night-breed-12368.md) | Cleaver Tce Warehouse | All Ages (AA) |
 | Fri 18 Oct 2002 | [Ultrasonic](./2002-10-18-ultrasonic-12446.md) | Rise Nightclub | Club Night |
 | Sat 19 Oct 2002 | [Tryptic III](./2002-10-19-tryptic-iii-13994.md) | Rosemount Hotel |  |
-| Sat 19 Oct 2002 | [Two Tone](./2002-10-19-two-tone-13995.md) |  |  |
+| Sat 19 Oct 2002 | [Two Tone](./2002-10-19-two-tone-13995.md) | Marble Bar Nightclub |  |
 | Sat 26 Oct 2002 | [Ministry of Sound Annual](./2002-10-26-ministry-of-sound-annual-13996.md) | Metro City, The Globe Nightclub, Old Berlin |  |
-| Fri 1 Nov 2002 | [Elysium](./2002-11-01-elysium-13997.md) |  |  |
+| Fri 1 Nov 2002 | [Elysium](./2002-11-01-elysium-13997.md) | Elysium (Mountain Tce) |  |
 | Fri 1 Nov 2002 | [General Midi](./2002-11-01-general-midi-13998.md) | Ambar |  |
 | Sat 2 Nov 2002 | [Ravenstein 2](./2002-11-02-ravenstein-2-12367.md) | Hellenic Club of WA | All Ages (AA) |
 | Fri 8 Nov 2002 | [Pants & Corset](./2002-11-08-pants-corset-12447.md) | Rise Nightclub | Club Night |

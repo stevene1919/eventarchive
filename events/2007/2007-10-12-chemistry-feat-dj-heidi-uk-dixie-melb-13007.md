@@ -20,3 +20,8 @@ Featuring: DJ HEIDI (Get Physical UK) DIXIE ( Melb) Sketchism, Hydrogen
 Venue: The Maxx
 
 - Source: Teknoscape eventguide #12095
+
+## Lineup
+
+- **DJ Heidi**
+- **Dixie**

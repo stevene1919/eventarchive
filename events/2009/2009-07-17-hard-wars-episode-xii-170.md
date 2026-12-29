@@ -7,6 +7,7 @@ event_type: "Club Night"
 venues:
   - "Rise Nightclub"
 promoters:
+  - "Revolution"
   - "Rise Niteclub"
 age_restriction: "18+"
 data_verified: true
@@ -16,7 +17,7 @@ data_verified: true
 
 - **Date:** Friday July 17th 2009 • 21:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
-- **Promoters:** Rise Niteclub
+- **Promoters:** Revolution, Rise Niteclub
 - **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20080211120844/http://www.inthemix.com.au/forum/showthread.php?t=137333) · [Source 2](https://web.archive.org/web/20090716030045/http://teknoscape.com.au:80/eventguide/12958/Hard_Wars__-_Episode_XII.html)

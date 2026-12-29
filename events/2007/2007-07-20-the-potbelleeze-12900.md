@@ -10,7 +10,7 @@ data_verified: false
 
 # The Potbelleeze
 
-- **Date:** Friday July 20th 2007
+- **Date:** Friday July 20th 2007 • 21:30
 - **Venue:** Metropolis Fremantle (58 South Terrace, Fremantle, WA 6160)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11910/The_Potbelleeze.html)
 
@@ -30,3 +30,7 @@ Link:
 www.myspace.com/thepotbelleez
 
 - Source: Teknoscape eventguide #11910
+
+## Lineup
+
+- **The Potbelleez**

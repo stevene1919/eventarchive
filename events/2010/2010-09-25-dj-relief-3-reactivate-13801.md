@@ -44,3 +44,10 @@ It’s time to start running!!!
 * Radio Lollipop is an international charity that provides comfort, music and entertainment to children in hospital through volunteers and radio stations, which broadcast within hospitals and to other children's wards in their region.
 
 - Source: Teknoscape eventguide #13555
+
+## Lineup
+
+- **Kev**
+- **Menis**
+- **Miggy**
+- **Rewind**

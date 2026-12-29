@@ -20,7 +20,27 @@ data_verified: true
 
 ## Event Details
 
-photek & mc armani @ home nightclub sydney  3rd march 2005
+Photek & Mc Armanni - 12 Mar  
+ENYGMA GENERATION presents...  
+PHOTEK & MC ARMANNI live  
+Monkey Bar March 12 2005  
+For those that know, this man needs no introduction. Rupert parkes, aka Photek (Photek Records/51st State Recordings) will be gracing our town on March 12 @ the Monkey Bar, for a night of some of the most intellengent drum and bass to ever appear within the scene. With MC Armanni (Gasm Recordings/Taciturn) taking control of the mic, this will surely be a night to remember!  
+Stay tuned to this spot for more details!  
+Event: NUMBA1SOUND - Photek (UK) with MC Armanni Reign (USA)  
+Venue: Monkey Bar  
+Date: March 12 2005  
+Tickets: tba  
+Support:  
+Phetsta & rregular (aka BaD RoBot)  
+Uisce  
+Feezar  
+Owen G  
+Tek  
+AJM  
+Plus More to be Announced...  
+www.photekproductions.com
+
+- Source: Teknoscape eventguide archive
 
 ## Lineup
 

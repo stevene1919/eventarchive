@@ -48,3 +48,11 @@ for VIP packs and to RSVP, hit us up on facebook!
 http://www.facebook.com/profile.php?id=732089926#/event.php?eid=86249777476&ref=share
 
 - Source: Teknoscape eventguide #12891
+
+## Lineup
+
+- **Bingo Players**
+- **Cam Duff**
+- **Nathan Francis**
+- **Paul S**
+- **Sketchism**

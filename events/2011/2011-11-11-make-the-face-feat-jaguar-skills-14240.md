@@ -10,7 +10,7 @@ data_verified: false
 
 # Make the Face feat Jaguar Skills
 
-- **Date:** Friday November 11th 2011
+- **Date:** Friday November 11th 2011 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source 1](https://web.archive.org/web/20111111040112/http://www.teknoscape.com.au/events/month/) · [Source 2](https://web.archive.org/web/20120405094234/http://www.teknoscape.com.au/forums/archive/index.php/t-54030.html)
 
@@ -38,3 +38,7 @@ Available Thursday 13 October.
  (http://www.facebo
 
 - Source: Teknoscape WordPress Calendar (2011-11-11, /event/make-the-face-feat-jaguar-skills/)
+
+## Lineup
+
+- **Jaguar Skills**

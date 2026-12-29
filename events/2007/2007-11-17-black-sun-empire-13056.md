@@ -32,3 +32,7 @@ Rise: 139 James Street Northbridge
 www.rise.net.au
 
 - Source: Teknoscape eventguide #12121
+
+## Lineup
+
+- **Black Sun Empire**

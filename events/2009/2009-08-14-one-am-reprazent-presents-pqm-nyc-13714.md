@@ -10,7 +10,7 @@ data_verified: false
 
 # One AM & Reprazent presents PQM[NYC]
 
-- **Date:** Friday August 14th 2009
+- **Date:** Friday August 14th 2009 • 22:00
 - **Venue:** Bar Open (234 William Street, Northbridge WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090815053733/http://www.teknoscape.com.au/eventguide/13001/One_AM__and__Reprazent_presents_PQM[NYC].html)
 
@@ -50,3 +50,7 @@ Bishop
 RGB
 
 - Source: Teknoscape eventguide #13001
+
+## Lineup
+
+- **PQM**

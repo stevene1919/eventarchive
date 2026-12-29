@@ -5,6 +5,7 @@ year: 2005
 date: "2005-07-08"
 venues:
   - "The Church Nightclub"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -12,8 +13,9 @@ data_verified: false
 
 ![Hardcore Nation](../../assets/events/13479.jpg)
 
-- **Date:** Friday July 8th 2005
+- **Date:** Friday July 8th 2005 • 21:00
 - **Venue:** The Church Nightclub (69 Lake Street, Northbridge, WA 6003)
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11285/Hardcore_Nation_-_8_Jul.html)
 
 ## Event Details
@@ -42,3 +44,14 @@ Live Club members 2 for 1 entry all night long (members card must be presented)
 Venue: The Church. 69 Lake st, Northbridge.
 
 - Source: Teknoscape eventguide #11285
+
+## Lineup
+
+- **DJ Brisk**
+- **Dair**
+- **Daze**
+- **Dreams**
+- **Greg Packer**
+- **Kenny L**
+- **Pace**
+- **Versetyle**

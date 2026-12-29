@@ -7,6 +7,7 @@ event_type: "Tour"
 venues:
   - "Rise Nightclub"
 promoters:
+  - "Revolution"
   - "Rise Niteclub"
 age_restriction: "18+"
 data_verified: true
@@ -16,7 +17,7 @@ data_verified: true
 
 - **Date:** Friday August 7th 2009 • 21:00 — 05:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
-- **Promoters:** Rise Niteclub
+- **Promoters:** Revolution, Rise Niteclub
 - **Type:** Tour
 - **Age Restriction:** 18+
 

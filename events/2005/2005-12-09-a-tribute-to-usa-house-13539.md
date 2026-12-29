@@ -24,3 +24,12 @@ Terry Waites, Dave Jackson, Rudy, James A, Adam Kytka and Warren 10
 Free entry with a card.
 
 - Source: Teknoscape eventguide #11379
+
+## Lineup
+
+- **Adam Kytka**
+- **Dave Jackson**
+- **James A**
+- **Rudy**
+- **Terry Waites**
+- **Warren 10**

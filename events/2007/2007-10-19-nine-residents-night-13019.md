@@ -21,3 +21,7 @@ Featuring: The Nine Residents plus Special Guests Private Eyez
 Venue: Club 234/ Bar Open William St Northbridge
 
 - Source: Teknoscape eventguide #12119
+
+## Lineup
+
+- **Private Eyez**

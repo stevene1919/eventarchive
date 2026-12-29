@@ -32,3 +32,7 @@ This will be one of those Ambar events that will be in the classy company of gig
 Tickets  $15+bf
 
 - Source: Teknoscape eventguide #11234
+
+## Lineup
+
+- **Kyoto Jazz Massive**

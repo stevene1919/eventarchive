@@ -3,12 +3,16 @@ id: 13522
 name: "Fundamental 3 *All ages"
 year: 2005
 date: "2005-10-29"
+event_type: "All Ages (AA)"
+age_restriction: "All Ages"
 data_verified: false
 ---
 
 # Fundamental 3 *All ages
 
 - **Date:** Saturday October 29th 2005 • 20:00 — 06:00 (+1)
+- **Type:** All Ages (AA)
+- **Age Restriction:** All Ages
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11367/Fundamental_3_All_ages.html)
 
 ## Event Details
@@ -63,3 +67,22 @@ Our Massive new PARTYLAND venue
 52 Irvine St Bayswater
 
 - Source: Teknoscape eventguide #11367
+
+## Lineup
+
+- **Antix**
+- **Chris Lum**
+- **DJ Static**
+- **Dair**
+- **Dan Lucas**
+- **Frantik**
+- **MC Assassin**
+- **MC LZ**
+- **MC Tenacity**
+- **Menis**
+- **Muller**
+- **Mystique**
+- **Pace**
+- **Rock-It**
+- **Sev**
+- **Versetyle**

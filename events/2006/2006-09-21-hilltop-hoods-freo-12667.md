@@ -27,3 +27,8 @@ Thursday 21st September at Metropolis Fremantle
 $39+bf
 
 - Source: Teknoscape eventguide #11589
+
+## Lineup
+
+- **Hilltop Hoods**
+- **Mystro**

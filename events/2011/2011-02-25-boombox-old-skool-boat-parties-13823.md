@@ -54,3 +54,10 @@ Boat is the 100 Capacity Golden Sun Boat Departing Pier 4, Barrack Street Jetty 
 Sound & Lighting by Force Productions.
 
 - Source: Teknoscape eventguide #13717
+
+## Lineup
+
+- **Aaron Richards**
+- **Chiari**
+- **Nathan Francis**
+- **Sirius B**

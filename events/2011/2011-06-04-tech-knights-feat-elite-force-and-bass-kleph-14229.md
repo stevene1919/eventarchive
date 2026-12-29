@@ -16,3 +16,8 @@ data_verified: false
 Original listing: Tech Knights feat. Elite Force and Bass Kleph
 
 - Source: Teknoscape WordPress Calendar (2011-06-04, /event/tech-knights-feat-elite-force-and-bass-kleph/)
+
+## Lineup
+
+- **Bass Kleph**
+- **Elite Force**

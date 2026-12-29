@@ -11,7 +11,7 @@ data_verified: false
 # WAMI Electronic Showcase
 
 - **Date:** Friday February 24th 2006
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11457/WAMI_Electronic_Showcase.html)
 
 ## Event Details

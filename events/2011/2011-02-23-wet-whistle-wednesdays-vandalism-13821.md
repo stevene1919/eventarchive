@@ -3,12 +3,15 @@ id: 13821
 name: "Wet Whistle Wednesdays: Vandalism"
 year: 2011
 date: "2011-02-23"
+venues:
+  - "The Newport Hotel"
 data_verified: false
 ---
 
 # Wet Whistle Wednesdays: Vandalism
 
 - **Date:** Wednesday February 23rd 2011
+- **Venue:** The Newport Hotel (2 South Terrace, Fremantle, WA 6160)
 - **Links:** [Source](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13719/Wet_Whistle_Wednesdays-_Vandalism.html)
 
 ## Event Details
@@ -22,3 +25,7 @@ Electro/house demigod Andy Van with his partner, sexy songbird Cassie Van compri
 Vandalism have completed nine international tours in the last three years and performed along side big name acts such as David Guetta, Eric Morillo, Fatboy Slim, Steve Aoki, Prodigy, MSTRKRFT, Boys Noize, Empire Of The Sun, Sneaky Sound System and many more. They’re bringing their in-yer-faceperformance to the Newport on Wednesday February 23.
 
 - Source: Teknoscape eventguide #13719
+
+## Lineup
+
+- **Vandalism**

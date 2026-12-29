@@ -16,3 +16,8 @@ data_verified: false
 Original listing: Mixmash Label Night ft OLIVER TWIZT and UBERJAK’D
 
 - Source: Teknoscape WordPress Calendar (2013-06-01, /event/mixmash-label-night-ft-oliver-twizt-and-uberjakd/)
+
+## Lineup
+
+- **Oliver Twizt**
+- **Uberjak'd**

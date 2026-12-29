@@ -20,3 +20,7 @@ Featuring: The Upbeats, N1, Traction, Diamond D + MC's
 Venue: The Rosemount Hotel
 
 - Source: Teknoscape eventguide #12484
+
+## Lineup
+
+- **The Upbeats**

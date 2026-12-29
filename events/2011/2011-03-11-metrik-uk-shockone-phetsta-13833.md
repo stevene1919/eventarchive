@@ -21,3 +21,9 @@ Featuring: Metrik (UK), Shockone & Phetsta + more
 Venue: Shape
 
 - Source: Teknoscape eventguide #13743
+
+## Lineup
+
+- **Metrik**
+- **Phetsta**
+- **ShockOne**

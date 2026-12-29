@@ -20,3 +20,10 @@ Featuring: Uffie and Feadz, DJ Falcon, Zombie Nation plus more!
 Venue: Gilkisosns Dance Studio and Open Air Breakout
 
 - Source: Teknoscape eventguide #12169
+
+## Lineup
+
+- **DJ Falcon**
+- **Feadz**
+- **Uffie**
+- **Zombie Nation**

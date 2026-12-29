@@ -3,8 +3,10 @@ id: 13533
 name: "Energise *All ages"
 year: 2005
 date: "2005-12-02"
+event_type: "All Ages (AA)"
 venues:
   - "Cleaver Tce Warehouse"
+age_restriction: "All Ages"
 data_verified: false
 ---
 
@@ -12,8 +14,10 @@ data_verified: false
 
 ![Energise *All ages](../../assets/events/13533.jpg)
 
-- **Date:** Friday December 2nd 2005
+- **Date:** Friday December 2nd 2005 • 21:00
 - **Venue:** Cleaver Tce Warehouse (60 Cleaver Terrace, Belmont, WA 6104)
+- **Type:** All Ages (AA)
+- **Age Restriction:** All Ages
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11396/Energise_All_ages.html)
 
 ## Event Details
@@ -34,3 +38,7 @@ Tickets On Sale NOW
 $25 + bf....... more on the door.
 
 - Source: Teknoscape eventguide #11396
+
+## Lineup
+
+- **Hixxy**

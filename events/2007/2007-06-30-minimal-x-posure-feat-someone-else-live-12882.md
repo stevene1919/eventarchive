@@ -11,7 +11,7 @@ data_verified: false
 # Minimal X-Posure feat. Someone Else Live
 
 - **Date:** Saturday June 30th 2007 • 21:00 — 02:00 (+1)
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11943/Minimal_X-Posure_feat._Someone_Else_Live.html)
 
 ## Event Details
@@ -40,3 +40,7 @@ plus live visuals by those graphics gods at PPP
 Saturday June 30th @ the Velvet Lounge (behind Flying Scotsman Mt Lawley), 9pm - 2am - FREE ENTRY -
 
 - Source: Teknoscape eventguide #11943
+
+## Lineup
+
+- **Someone Else**

@@ -11,7 +11,7 @@ data_verified: false
 # Minimal X-Posure featuring Progress Inn
 
 - **Date:** Saturday August 30th 2008
-- **Venue:** Velvet Lounge (459 Fitzgerald Street, North Perth, WA 6006)
+- **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12525/Minimal_X-Posure_featuring_Progress_Inn.html)
 
 ## Event Details

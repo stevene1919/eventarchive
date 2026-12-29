@@ -3,8 +3,10 @@ id: 13041
 name: "Ultraworld dance event"
 year: 2007
 date: "2007-11-04"
+event_type: "All Ages (AA)"
 venues:
   - "Metro City"
+age_restriction: "All Ages"
 data_verified: false
 ---
 
@@ -12,6 +14,8 @@ data_verified: false
 
 - **Date:** Sunday November 4th 2007
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
+- **Type:** All Ages (AA)
+- **Age Restriction:** All Ages
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12132/Ultraworld__dance_event.html)
 
 ## Event Details
@@ -30,3 +34,10 @@ http://www.smokecds.com
 .
 
 - Source: Teknoscape eventguide #12132
+
+## Lineup
+
+- **DJ Hype**
+- **MC Daddy Earl**
+- **Sigma**
+- **State Of Mind**

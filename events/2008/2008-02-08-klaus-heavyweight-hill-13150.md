@@ -20,3 +20,10 @@ Featuring: Klass Hill, Mind Electric, Steffan Gooch, Rob Sharp
 Venue: FRISK @ BarOpen 234 William St NorthBridge
 
 - Source: Teknoscape eventguide #12280
+
+## Lineup
+
+- **Klaus ‘Heavyweight’ Hill**
+- **Mind Electric**
+- **Rob Sharp**
+- **Steffan Gooch**

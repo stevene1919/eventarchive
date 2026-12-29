@@ -25,7 +25,14 @@ https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventgui
 
 ## Event Details
 
-Global Panic presents Charlotte Birch - Friday August 5th, 2005 (05:08:05) @ Rise Nightclub, 139 James Street Northbridge.
+Charlotte Birch - 5 Aug  
+One of the hottest and most promising acts from the UK, Charlotte Birch will be gracing us with her inventive yet timeless style of Hard Dance. The founder of Dropzone Records, Charlotte is a highly decorated DJ/Producer who has gained global recognition for her unique style of mixing, production abilities and the power to work any crowd. Expect the unexpected from this front runner of the Hard Dance scene.  
+Friday 5th August  
+Door sales only, 10pm ¬ 6am.  
+Rise members $5 before 11pm, $10 thereafter  
+Non members $10 before 11pm, $15 thereafter
+
+- Source: Teknoscape eventguide archive
 
 ## Lineup
 

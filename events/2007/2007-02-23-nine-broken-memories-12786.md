@@ -10,13 +10,27 @@ data_verified: false
 
 # Nine: Broken Memories
 
-- **Date:** Friday February 23rd 2007
+- **Date:** Friday February 23rd 2007 • 22:00
 - **Venue:** The Nine (234 William Street, Northbridge, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11784/Nine-_Broken_Memories.html)
 
 ## Event Details
 
-Featuring: 15 Years of Drum&Bass  
-Venue: The Nine
+Nine: Broken Memories  
+Friday 23rd February - BROKEN MEMORIES (15 Years of Drum&Bass)  
+Hutcho (Infirmary), Rufkut (Bass Agenda / Resin), Sardi (Digital / Loaded Dice) Gusto (Gravity), Frantik (Drum Club), Shep (Break & Enter)  
+Members: Free B4 11pm / $8 therafter  
+Non Member: $10 all night  
+Open 10pm - late  
+Every Friday @ Bar Open- 234 William St Northbridge
 
-- Source: Teknoscape eventguide #11784
+- Source: Teknoscape eventguide archive
+
+## Lineup
+
+- **Frantik**
+- **Gusto**
+- **Hutcho**
+- **Rufkut**
+- **Sardi**
+- **Shep**

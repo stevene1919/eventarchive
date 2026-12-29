@@ -42,3 +42,19 @@ www.thedjfactory.com.au
 www.cybergroove.com.au
 
 - Source: Teknoscape eventguide #11394
+
+## Lineup
+
+- **Adam Kelly**
+- **Cam-B**
+- **Dr Willis**
+- **Dumonde**
+- **John O'Callaghan**
+- **Kenny L**
+- **Luke Chable**
+- **M.I.K.E. Push**
+- **Organ Donors**
+- **Riki**
+- **Sean Chee**
+- **Sean Quinn**
+- **Ziad**

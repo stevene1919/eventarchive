@@ -20,3 +20,11 @@ Featuring: Menis, Herbacide, Tarquin, Serial ATA and Lyndon
 Venue: Heat
 
 - Source: Teknoscape eventguide #11881
+
+## Lineup
+
+- **Herbacide**
+- **Lyndon**
+- **Menis**
+- **Serial ATA**
+- **Tarquin**

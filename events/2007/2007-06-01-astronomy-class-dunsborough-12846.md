@@ -17,3 +17,8 @@ Featuring: Astronomy Class (Syd) featuring Ozi Batla (The Herd)
 Venue: Three Bears Bar
 
 - Source: Teknoscape eventguide #11920
+
+## Lineup
+
+- **Astronomy Class**
+- **Ozi Batla**
