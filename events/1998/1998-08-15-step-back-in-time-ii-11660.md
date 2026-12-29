@@ -13,7 +13,8 @@ data_verified: true
 
 - **Date:** Saturday August 15th 1998 • 21:00 — 05:00 (+1)
 - **Type:** Club Night
-- **Links:** [Source](http://hutchosravepage.com/review98.htm)
+- **Links:** [Source](http://hutchosravepage.com/review98.htm
+https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 

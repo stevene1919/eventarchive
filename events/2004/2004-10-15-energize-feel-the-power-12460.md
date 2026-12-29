@@ -16,7 +16,7 @@ data_verified: false
 
 ![Energize - Feel The Power](../../assets/events/12460.jpg)
 
-- **Date:** Friday October 15th 2004 •  —  (+1)
+- **Date:** Friday October 15th 2004 • 21:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Promoters:** Rise Niteclub
 - **Type:** Club Night
@@ -27,7 +27,8 @@ data_verified: false
 
 Energize featuring NuNRG (Italy), Neon Lights (feat. Alexis Hart), Steve Hill, Simon Barwood, Adam Kelly & John Paul at Rise Nightclub.
 
-- Source: rise.net.au/memorise
+- Source: rise.net.au/memorise  
+- Set notes (energize-review): Nu NRG live ~12:00am (1hr); Adam Kelly from 1:20am.
 
 ## Lineup
 

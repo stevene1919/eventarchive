@@ -1,6 +1,6 @@
 # Events — 1997
 
-Total events: **76**
+Total events: **77**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -10,6 +10,7 @@ Total events: **76**
 | Sun 26 Jan 1997 | [Passion](./1997-01-26-passion-12076.md) |  | Club Night |
 | Sat 15 Feb 1997 | [Infinity](./1997-02-15-infinity-12077.md) |  | All Ages (AA) |
 | Sun 2 Mar 1997 | [Adrenalin](./1997-03-02-adrenalin-12078.md) |  | Warehouse Party |
+| Sat 8 Mar 1997 | [FUSE](./1997-03-08-fuse-13857.md) | Gravity Nightclub |  |
 | Sat 8 Mar 1997 | [Northern Exposure](./1997-03-08-northern-exposure-12079.md) |  | Club Night |
 | Fri 14 Mar 1997 | [Kenny Ken - Gravity](./1997-03-14-kenny-ken-gravity-11977.md) | Gravity Nightclub | Club Night |
 | Sat 22 Mar 1997 | [Almatrade](./1997-03-22-almatrade-11978.md) | Hellenic Club of WA | Warehouse Party |

@@ -22,11 +22,17 @@ data_verified: false
 
 ## Event Details
 
-Club Night at Players Nightclub featuring Chris Reid, Josh Taaffe, Special, Dave Clark, Jason Burton, and Ben Taaffe and Chris Davey.
+Basement Jaxx  
+Saturday 28th December 2002  
+Presented by Metro’s.  
+Basement Jaxx  
+Chances are‚ if you’ve been anywhere near a dancefloor in the last few years you’ve heard and adored Basement Jaxx. Their meteoric debut Remedy was hailed as one of the most important records of the ’90s‚ winning props from press‚ fans and club luminaries Danny Tenaglia‚ Armand van Helden and Daft Punk.  
+Local  
+Support  
+Tickets: $60+BF.  
+Venue: Metros.
 
-- Date: Sunday, 31 December 2000  
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth, WA 6000  
-- Age: 18+
+- Source: Teknoscape eventguide #10427
 
 ## Lineup
 

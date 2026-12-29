@@ -16,7 +16,9 @@ data_verified: false
 - **Venue:** Monkey Bar (383 Murray Street, Perth WA 6000)
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20050426133816/http://www.influencez.net/past_events.php?year=05)
+- **Links:** [Source](https://web.archive.org/web/20050426133816/http://www.influencez.net/past_events.php?year=05
+https://web.archive.org/web/20050716220356/http://www.teknoscape.com.au/forums/archive/index.php/t-17685.html
+https://web.archive.org/web/20050722021445/http://www.teknoscape.com.au/forums/archive/index.php/t-18699.html)
 
 ## Event Details
 

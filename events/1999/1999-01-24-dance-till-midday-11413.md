@@ -28,7 +28,7 @@ Boat Party at Barrack Street Jetty (Swan River Cruise) featuring DJ Doctor Bill.
 
 ## Lineup
 
-- **DJ Doctor Bill**
+- **Dr.Bill**
 
 <details>
 <summary><strong>Legacy Lineup Text</strong></summary>

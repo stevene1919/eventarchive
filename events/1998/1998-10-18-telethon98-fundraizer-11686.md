@@ -16,7 +16,8 @@ data_verified: true
 - **Date:** Sunday October 18th 1998 • 08:00
 - **Venue:** Hellenic Club of WA (75 Stirling Street, Perth, WA 6000)
 - **Type:** Club Night
-- **Links:** [Source](http://hutchosravepage.com/review98.htm)
+- **Links:** [Source](http://hutchosravepage.com/review98.htm
+https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 

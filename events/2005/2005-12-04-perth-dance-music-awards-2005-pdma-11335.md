@@ -21,7 +21,7 @@ data_verified: true
 - **Promoters:** Teknoscape
 - **Type:** Other
 - **Age Restriction:** 18+
-- **Links:** [Official](https://web.archive.org/web/20060210004259/http://perthdancemusicawards.org/party.html) · [Source](https://web.archive.org/web/20060914161303/http://www.teknoscape.com.au/eventguide/11372/Perth_Dance_Music_Awards.html)
+- **Links:** [Official](https://web.archive.org/web/20060210004259/http://perthdancemusicawards.org/party.html) · [Source 1](https://web.archive.org/web/20060914161303/http://www.teknoscape.com.au/eventguide/11372/Perth_Dance_Music_Awards.html) · [Source 2](https://web.archive.org/web/20080813011957/http://www.teknoscape.com.au/forums/archive/index.php/t-22715.html)
 
 ## Event Details
 
@@ -47,12 +47,14 @@ Sunday 4 December 2005 @ Rosemount Hotel
 
 ## Lineup
 
+- `18:00–18:55` **Mandy B.** B2B **Scott Melville** [B2B]
+- `19:10–19:55` **Mystique**
+- `20:10–20:55` **Micah**
+- `21:10` **Fdel**
+
+### Additional Artists
+
 - **Blend**
 - **Dart**
 - **Devo**
-- **Fdel**
-- **Mandy B.**
-- **Micah**
 - **Moemoney**
-- **Mystique**
-- **Scott Melville**

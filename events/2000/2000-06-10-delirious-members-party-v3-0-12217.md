@@ -23,11 +23,39 @@ data_verified: false
 
 ## Event Details
 
-Club Night at Players Nightclub featuring Chris Leibing, Mr.W, Puff, Troy, Rudy, and Chad D.
+Delirious Summer Festival  
+Sunday 31st March 2002  
+Last year set the precedent. Perth’s true local dance festival. 18 international acts. 6 arena’s. Killer Production. Ample sunshine.  
+Amphitheatre Stage:  
+BLACK EYED PEAS LIVE‚ CUT LA ROC‚ JAMES LAVELLE‚ ENDORPHIN LIVE  
+Plus:  
+Downsyde Live‚ Dirty White Boys‚ Smoulder‚ Echoic  
+Renaissance Arena:  
+ANTHONY PAPPA‚ MAX GRAHAM [Canada]‚ PEACE DIVISION [UK]‚ PARKS AND WILSON [UK]‚ SEAN QUINN  
+Plus:  
+Eupho Spug Live Boy vs.Warren 10‚ Chad D vs. Declan  
+Loaded Dice Drum’n’Bass Arena:  
+ZINC [UK]‚ PASCAL [UK]‚ FIERCE [UK]‚ MC FATS [UK]  
+Plus:  
+Concept‚ Muller‚ Diamond D‚ Greg Packer‚ Kent  
+MC’s:  
+Concept‚ Muller‚ Diamond D‚ Greg Packer‚ Kent and MC’s Jay Rippa‚ Ruffcut‚ Assassin‚ X-Sessive‚ Interjecta  
+Elektrick Arena:  
+ADAM BEYER‚ JOEL MULL and BENISCH LIVE [Swe]‚ SVEK RECORDS  
+Plus:  
+Troy‚ Puff‚ Nic Tan‚ Mrw vs. Essx‚ Cee vs. Tamar  
+Jazzroom/Mills pres. Milesahead Outdoor Stage:  
+MILLS COLLECTIVE :  
+AB+ Vs. T-Mac Vs. Lachsteady BEATNICK BEATS Live! feat. Lake of bass members T-Mac [spoken word] Sound of Sam [loopology‚ guitar] & Lachsteady [Turntabilism] also Feat. Jeff Bullen [Percussion]MILLS SUPA SOUNDZ Residents = T.Cee Vs Systamatics  
+JAZZROOM COLLECTIVE :  
+2 LEFT FEET = Mallinder Vs Paul Gamblin‚ COOKIN’ = Pawel Vs Nathan J‚ Elle Rollo Vs Mike L‚ DTM Vs Bilsby‚ Clay Williams Vs Sardi‚ MESSIN AROUND = Momas‚Matty P & Dan Stinton  
+[  
+M O R E  ‚ ‚ I N F O  
+]  
+Tickets: $80+BF.  
+Venue: Belvoir Ampitheatre.
 
-- Date: Saturday, 10 June 2000  
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth, WA 6000  
-- Age: 18+
+- Source: Teknoscape eventguide #10545
 
 ## Lineup
 

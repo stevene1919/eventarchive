@@ -25,11 +25,22 @@ data_verified: false
 
 ## Event Details
 
-Club Night at Players Nightclub featuring Will-E-Tell, Simon Digby, Mr.W, and Puff.
+wet musik vs trancemit  
+saturday 20th may 2000  
+presented by delirium and wet musik.  
+trancemit:  
+mrw  
+puff  
+wet musik live:  
+will-e-tell  
+simon digby  
+tickets:  
+$14+bf  
+venue:  
+players nightclub.  
+Excellently supported nite‚ with mrw and puff getting the crowd moving‚ the real action began 1 onwards. The Wet boys took over at around 2:30 and started it off hard and they kept it there‚ with players looking sweaty and packed. These two were interesting to watch‚ constant EQ attention and 3 deck mixing‚ akin to ’space dj’z’. Wicked atmosphere all night‚ as is synonomous with Trancemit parties. Looking forward to the next one
 
-- Date: Saturday, 20 May 2000  
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth, WA 6000  
-- Age: 18+
+- Source: Teknoscape eventguide #10738
 
 ## Lineup
 

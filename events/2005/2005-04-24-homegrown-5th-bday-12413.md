@@ -19,7 +19,7 @@ data_verified: false
 - **Promoters:** Trafik
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source 1](https://web.archive.org/web/20050426133816/http://www.influencez.net/past_events.php?year=05) · [Source 2](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11232/Homegrown_5th_BDAY_-_24_Apr.html)
+- **Links:** [Source 1](https://web.archive.org/web/20050426133816/http://www.influencez.net/past_events.php?year=05) · [Source 2](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11232/Homegrown_5th_BDAY_-_24_Apr.html) · [Source 3](https://web.archive.org/web/20050722022741/http://www.teknoscape.com.au/forums/archive/index.php/t-18788.html)
 
 ## Event Details
 
@@ -50,7 +50,7 @@ Club Night at HEAT NIGHTCLUB.
 - `2005-04-24` **Weez**
 - `2005-04-24` **Max**
 - `2005-04-24` **Dash**
-- `2005-04-24` **28 Gs**
+- `2005-04-24` **28 G's**
 
 <details>
 <summary><strong>Legacy Lineup Text</strong></summary>

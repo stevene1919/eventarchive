@@ -1,6 +1,6 @@
 # Events — 1998
 
-Total events: **128**
+Total events: **129**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -17,6 +17,7 @@ Total events: **128**
 | Wed 18 Feb 1998 | [Blue Peter](./1998-02-18-blue-peter-11601.md) |  | Club Night |
 | Sat 21 Feb 1998 | [Loaded Dice 2](./1998-02-21-loaded-dice-2-11602.md) | Players Nightclub | Club Night |
 | Sat 28 Feb 1998 | [Fat Fluid 11](./1998-02-28-fat-fluid-11-11603.md) | Players Nightclub | Club Night |
+| Fri 6 Mar 1998 | [Plastik](./1998-03-06-plastik-13858.md) | The Jackal Nightclub |  |
 | Fri 13 Mar 1998 | [Jon Of The Pleased Wimmin](./1998-03-13-jon-of-the-pleased-wimmin-11605.md) |  | Club Night |
 | Sat 14 Mar 1998 | [Phantasy](./1998-03-14-phantasy-11606.md) | Gravity Nightclub | Club Night |
 | Sat 21 Mar 1998 | [Chain Reaction](./1998-03-21-chain-reaction-11607.md) |  | Club Night |

@@ -18,7 +18,7 @@ data_verified: false
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source 1](https://web.archive.org/web/20050426133816/http://www.influencez.net/past_events.php?year=05) · [Source 2](https://hutchosravepage.com/review2005.htm) · [Source 3](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11213/A_Cautionary_Tale_-_8_Apr.html)
+- **Links:** [Source 1](https://web.archive.org/web/20050426133816/http://www.influencez.net/past_events.php?year=05) · [Source 2](https://hutchosravepage.com/review2005.htm) · [Source 3](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11213/A_Cautionary_Tale_-_8_Apr.html) · [Source 4](https://web.archive.org/web/20050722022708/http://www.teknoscape.com.au/forums/archive/index.php/t-18734.html)
 
 ## Event Details
 

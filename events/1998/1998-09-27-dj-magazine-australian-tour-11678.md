@@ -18,7 +18,8 @@ data_verified: true
 - **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000)
 - **Type:** Tour
 - **Age Restriction:** 18+
-- **Links:** [Source](http://hutchosravepage.com/review98.htm)
+- **Links:** [Source](http://hutchosravepage.com/review98.htm
+https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 

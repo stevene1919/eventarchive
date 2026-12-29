@@ -22,7 +22,7 @@ data_verified: false
 - **Promoters:** Gatecrasher, Loaded Dice
 - **Type:** Festival
 - **Age Restriction:** 18+
-- **Links:** [Source 1](https://ra.co/events/207) · [Source 2](https://web.archive.org/web/20060914000031/http://www.teknoscape.com.au/eventguide/10585/Gatecrasher_the_summer_sound_system.html)
+- **Links:** [Source 1](https://ra.co/events/207) · [Source 2](https://web.archive.org/web/20060914000031/http://www.teknoscape.com.au/eventguide/10585/Gatecrasher_the_summer_sound_system.html) · [Source 3](https://web.archive.org/web/20050221094137/http://www.teknoscape.com.au/forums/archive/index.php/t-629.html)
 
 ## Event Details
 

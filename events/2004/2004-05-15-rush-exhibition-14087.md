@@ -1,0 +1,18 @@
+---
+id: 14087
+name: "Rush Exhibition"
+year: 2004
+date: "2004-05-15"
+data_verified: false
+---
+
+# Rush Exhibition
+
+- **Date:** Saturday May 15th 2004
+- **Links:** [Source](https://web.archive.org/web/20100519124642/http://www.teknoscape.com.au/events/past.html)
+
+## Event Details
+
+a retrospective photographic experience of dance music over the last five years captured by one of australians finest; duncan barnes of www.ravephotography.com. opening party may 15th 7.30pm til late hudson gallery. exhibition: 15th of may until 7th of june. /
+
+- Source: Teknoscape past archive (2004)

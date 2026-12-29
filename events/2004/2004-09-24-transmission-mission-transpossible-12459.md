@@ -16,7 +16,7 @@ data_verified: false
 
 ![Transmission - Mission Transpossible](../../assets/events/12459.jpg)
 
-- **Date:** Friday September 24th 2004 •  —  (+1)
+- **Date:** Friday September 24th 2004 • 21:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Promoters:** Rise Niteclub
 - **Type:** Club Night
@@ -25,7 +25,20 @@ data_verified: false
 
 ## Event Details
 
-Transmission featuring DJ Nervous (Sydney) and 4 Strings (Jan De Vos, Holland) at Rise Nightclub.
+Transmission - The Ultimate Trance Experience: Transmission White - Vol 4  
+Friday 24th September 2004  
+Door Sales Only from 9pm - 6am
+
+Transmission is Sydney's number 1 trance music experience. Renowned for their production, themed events and the 5000 followers who come to worship the sounds of trance every 3 months. Transmission is bringing the essence of that experience to the best trance venues across Australia including Rise in Perth.
+
+Headlining this event is DJ 4 Strings (Rotterdam) the creator of 'Take Me Away' the worldwide top 10 hit and DJ Nervous (Sydney) the founder of Transmission and Sydney's favourite trance DJ alongside Perth's finest exponents of trance in Rise resident DJs Simon Barwood and John Paul.
+
+Complimentary Transmission DVD footage of Transmission Superstar DJ Battle Experience to the first 100 people.
+
+Rise members (+1) $10 before 10.30pm, $15 thereafter  
+Non-members $15 before 10.30pm, $20 thereafter
+
+Rise... 139 James Street Northbridge
 
 - Source: rise.net.au/memorise
 
@@ -35,6 +48,11 @@ Transmission featuring DJ Nervous (Sydney) and 4 Strings (Jan De Vos, Holland) a
 
 - `2004-09-24` **Nervous**
 - `2004-09-24` **4 Strings**
+
+### Additional Artists
+
+- **John Paul**
+- **Simon Barwood**
 
 <details>
 <summary><strong>Legacy Lineup Text</strong></summary>

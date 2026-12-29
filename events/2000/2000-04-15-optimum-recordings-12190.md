@@ -24,11 +24,25 @@ data_verified: false
 
 ## Event Details
 
-Club Night at The Globe Nightclub featuring Ink, BJam, Echoic, Big T, Adrian Sardi, Diamond D, Greg Packer, and Method and Ruffkut.
+optimum  
+saturday 15th april 2000  
+presented by junglist productions and calibre.  
+featuring:  
+dj ink [uk]  
+invited by kemistry and storm to play at the infamous ’metalheadz’ sessions‚ and he has been ever since. in addition he has been producing for his own label architecture and others.  
+support:  
+bjam  
+big t  
+diamond d  
+echoic  
+adrian sardi  
+greg packer  
+tickets:  
+$5+bf midnight $8 after  
+venue:  
+calibre.
 
-- Date: Saturday, 15 April 2000  
-- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000  
-- Age: 18+
+- Source: Teknoscape eventguide #10751
 
 ## Lineup
 

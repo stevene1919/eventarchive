@@ -15,7 +15,8 @@ data_verified: true
 - **Date:** Saturday May 10th 1997
 - **Type:** Festival
 - **Age Restriction:** All Ages
-- **Links:** [Source](http://hutchosravepage.com/review97.htm)
+- **Links:** [Source](http://hutchosravepage.com/review97.htm
+https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/past97.html)
 
 ## Event Details
 

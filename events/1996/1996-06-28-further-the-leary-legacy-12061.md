@@ -15,7 +15,8 @@ data_verified: true
 
 - **Promoters:** EMAS
 - **Type:** Warehouse Party
-- **Links:** [Source](https://perthmusic.com/dance?year=1996)
+- **Links:** [Source](https://perthmusic.com/dance?year=1996
+https://web.archive.org/web/20100609175944/http://www.teknoscape.com.au/events/past96.html)
 
 ## Event Details
 
@@ -26,6 +27,10 @@ Further... The Leary Legacy — Friday 28 June 1996
 - Entry: 0 members / 5 general public (presale from Central Station, Mills, Atrocity and Da Da's; more on the door)  
 - Notes: Tribute night of psychedelic breakbeat and trance for Timothy Leary. Environment by UK party designer Sam Bell, live video mixing by Eyestorm Video, full intelligent lighting display, Turbosound PA. Sponsored by Central Station, Jolt Cola, RTR-FM and UWA Guild of Undergrads.  
 - DJ Styles: Dan The Man (Trip Hop & Acid House), Krank (Hardstep & Bouncy Jungle), Tom C (Ambient & Jazzy Jungle), KL (Detroit & Acid House), Ondy (Ambient Trance); Live PAs: CSU, Sensory Overload.
+
+EMAS rave. Live: Sensory Overload, CSU; DJs: Dan the Man, Tom C, KL, Crank | Tickets: $20
+
+- Source: Teknoscape past96 archive
 
 ## Lineup
 

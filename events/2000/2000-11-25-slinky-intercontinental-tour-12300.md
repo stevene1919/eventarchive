@@ -39,7 +39,7 @@ Tour at The Globe Nightclub featuring Garry White, Tim Lyall, DJ Law, Darren Bri
 
 - `2000-11-25` **Garry White**
 - `2000-11-25` **Tim Lyall**
-- `2000-11-25` **DJ Law**
+- `2000-11-25` **Law**
 - `2000-11-25` **Darren Briais**
 - `2000-11-25` **Delicious**
 - `2000-11-25` **Dazz K**

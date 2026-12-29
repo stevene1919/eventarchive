@@ -25,11 +25,23 @@ data_verified: false
 
 ## Event Details
 
-Tour at Zanadu Nightclub featuring DJ Heaven, Dave Chambers, Chad D, Puff, and Kreice and Mr.W.
+monkey ’planet of the bass’ australian tour  
+saturday 19th febuary 2000  
+In a very special double bill Melbourne clubnight Monkey in conjunction with Delirium and Spiral present a big night.  
+featuring:  
+DJ Heaven [UK] Dave Chambers [UK]  
+support:  
+chad d  
+mrw  
+puff  
+kreice  
+tickets:  
+$24+bf  
+venue:  
+zanadu nightclub.  
+this event was huge‚ 1800 people packed into zanadu‚ dj puff was setting the speed early on‚ with a slightly more mellow selection to his usual. Dave Chambers was the first international to strut his stuff‚ by that time the club had fully packed in‚ Chambers going hard 4 to the floor with his selection. This event had a great vibe‚ a very up-for-it crowd‚ great response to all the dj’s. Heaven kept up the speed next‚ then brought it down a touch then straight back up‚ playing the classics and some quite different rock convert songs. Wicked night partying with the MoS dj’s.
 
-- Date: Saturday, 19 February 2000  
-- Venue: Zanadu Nightclub, 187 Stirling Street, Perth, WA 6000  
-- Age: 18+
+- Source: Teknoscape eventguide #10764
 
 ## Lineup
 

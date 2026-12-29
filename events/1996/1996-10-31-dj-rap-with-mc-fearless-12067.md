@@ -13,13 +13,17 @@ data_verified: true
 
 - **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Type:** Club Night
-- **Links:** [Source 1](https://perthmusic.com/dance?year=1996) · [Source 2](https://web.archive.org/web/20100702063026/http://www.teknoscape.com.au/eventguide/11123/DJ_RAP_with_MC_Fearless.html)
+- **Links:** [Source 1](https://perthmusic.com/dance?year=1996) · [Source 2](https://web.archive.org/web/20100702063026/http://www.teknoscape.com.au/eventguide/11123/DJ_RAP_with_MC_Fearless.html) · [Source 3](https://web.archive.org/web/20100609175944/http://www.teknoscape.com.au/events/past96.html)
 
 ## Event Details
 
 DJ Rap with MC Fearless — Thursday 31 October 1996
 
 - Venue: Gravity Nightclub, 105 Francis St, Northbridge
+
+Featuring: DJ Rap, MC Fearless, Greg Packer, Echoic, Finesse, Zig Zag, B-Jam | Venue: Gravity Nightclub
+
+- Source: Teknoscape past96 archive
 
 ## Lineup
 

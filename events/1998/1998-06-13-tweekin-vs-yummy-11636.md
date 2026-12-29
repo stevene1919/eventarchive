@@ -16,7 +16,8 @@ data_verified: true
 - **Date:** Saturday June 13th 1998
 - **Promoters:** Yummy Crew
 - **Type:** Club Night
-- **Links:** [Source](http://hutchosravepage.com/review98.htm)
+- **Links:** [Source](http://hutchosravepage.com/review98.htm
+https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 

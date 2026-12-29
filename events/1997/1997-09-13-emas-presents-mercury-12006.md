@@ -19,7 +19,8 @@ data_verified: true
 - **Venue:** Perth City Farm (1 City Farm Place, East Perth, WA 6004)
 - **Promoters:** EMAS
 - **Type:** Warehouse Party
-- **Links:** [Source](http://hutchosravepage.com/review97.htm)
+- **Links:** [Source](http://hutchosravepage.com/review97.htm
+https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/past97.html)
 
 ## Event Details
 

@@ -8,6 +8,7 @@ venues:
   - "Players Nightclub"
 promoters:
   - "Delirium"
+  - "Nexus"
 age_restriction: "18+"
 data_verified: false
 ---
@@ -16,18 +17,27 @@ data_verified: false
 
 - **Date:** Friday July 21st 2000
 - **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
-- **Promoters:** Delirium
+- **Promoters:** Delirium, Nexus
 - **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source](https://hutchosravepage.com/review2000.htm)
 
 ## Event Details
 
-Club Night at Players Nightclub featuring Ben Sims, Puff, and Mr.W.
+Trancemit vs Theory  
+Friday 3rd August 2001  
+Presented by Nexus in conjunction with  
+Agentmad.  
+Ben Sims [UK]  
+What can be said about  
+Ben Sims  
+that you wouldn’t already have heard … a master 3 deck DJ‚ Ben Sims is considered one of the most unique and inspiring techno DJ’s in the world. He returns to Perth for a 3 hour-3 deck workout …  
+Puff  
+Mrw  
+Tickets: $25+BF.  
+Venue: Ambar Nightclub.
 
-- Date: Friday, 21 July 2000  
-- Venue: Players Nightclub, 207 Adelaide Terrace, Perth, WA 6000  
-- Age: 18+
+- Source: Teknoscape eventguide #10621
 
 ## Lineup
 

@@ -10,13 +10,17 @@ data_verified: true
 # Thunderdome 2 - The Possession
 
 - **Type:** Warehouse Party
-- **Links:** [Source 1](https://perthmusic.com/dance?year=1996) · [Source 2](https://web.archive.org/web/20100702063026/http://www.teknoscape.com.au/eventguide/11109/Thunderdome_2_-_The_Possession.html)
+- **Links:** [Source 1](https://perthmusic.com/dance?year=1996) · [Source 2](https://web.archive.org/web/20100702063026/http://www.teknoscape.com.au/eventguide/11109/Thunderdome_2_-_The_Possession.html) · [Source 3](https://web.archive.org/web/20100609175944/http://www.teknoscape.com.au/events/past96.html)
 
 ## Event Details
 
 Thunderdome 2 - The Possession — Friday 5 April 1996
 
 - Source: Teknoscape listing via perthmusic.com.
+
+Venue: Rear of 393 Murray St, Perth | Live: Public Domain | Tickets: $30 presale / $35 door
+
+- Source: Teknoscape past96 archive
 
 ## Lineup
 

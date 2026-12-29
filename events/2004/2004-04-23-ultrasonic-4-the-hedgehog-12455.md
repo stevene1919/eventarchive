@@ -16,7 +16,7 @@ data_verified: false
 
 ![Ultrasonic 4 - The Hedgehog](../../assets/events/12455.jpg)
 
-- **Date:** Friday April 23rd 2004 •  —  (+1)
+- **Date:** Friday April 23rd 2004 • 21:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Promoters:** Rise Niteclub
 - **Type:** Club Night
@@ -25,7 +25,17 @@ data_verified: false
 
 ## Event Details
 
-Return of Ultra-Sonic featuring Mallorca Lee and Dave Forbes (Public Domain / Red Monkey Records) at Rise Nightclub.
+Ultra-Sonic - DJs Mallorca Lee & David Forbes  
+Friday 23rd April 2004 : Rise  
+9pm until 6am
+
+OUR FAVE PEAKIN' INTERNATIONALS RETURN!!! The MC & DJs from Ultra-Sonic, Public Domain & Red Monkey Records Mallorca Lee & David Forbes absolutely going off for a three hour DJ & MC set... DO YOU LOVE YOUR HARDCORE!??!
+
+Door Sales Only:  
+Rise Members [+1] $10 before 11pm, $20 thereafter  
+Non-Members $15 before 11pm, $25 thereafter
+
+Rise : 139 James Street Northbridge
 
 - Source: Xpress review 29/4/04 (rise.net.au/memorise)
 

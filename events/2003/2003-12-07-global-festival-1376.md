@@ -7,6 +7,7 @@ event_type: "Festival"
 venues:
   - "Belmont Park Racecourse"
 promoters:
+  - "Agentmad"
   - "Delirium"
   - "Loaded Dice"
 age_restriction: "18+"
@@ -19,7 +20,7 @@ data_verified: true
 
 - **Date:** Sunday December 7th 2003 • 12:00 — 00:00 (+1)
 - **Venue:** Belmont Park Racecourse (Saintly Entrance, Burswood WA 6100)
-- **Promoters:** Delirium, Loaded Dice
+- **Promoters:** Agentmad, Delirium, Loaded Dice
 - **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://web.archive.org/web/20060901160005/http://www.teknoscape.com.au/eventguide/10299/Global_Festival.html) · [Source 2](https://perthmusic.com/dance?year=2003)

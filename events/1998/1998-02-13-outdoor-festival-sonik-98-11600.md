@@ -24,7 +24,8 @@ data_verified: true
 - **Promoters:** Cyan, Delirium, Fat Fluid, Nexus, Spiral Promotions, TeKnoLoGy CoRpS, Vermin Crew
 - **Type:** Festival
 - **Age Restriction:** All Ages
-- **Links:** [Source](http://hutchosravepage.com/review98.htm)
+- **Links:** [Source](http://hutchosravepage.com/review98.htm
+https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 

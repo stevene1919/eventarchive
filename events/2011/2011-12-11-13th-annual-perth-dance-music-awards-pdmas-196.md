@@ -21,7 +21,7 @@ data_verified: true
 - **Promoters:** Teknoscape
 - **Type:** Other
 - **Age Restriction:** 18+
-- **Links:** [Facebook](https://www.facebook.com/events/819938284764136)
+- **Links:** [Facebook](https://www.facebook.com/events/819938284764136) · [Source](https://web.archive.org/web/20120405083000/http://www.teknoscape.com.au/forums/archive/index.php/t-53915.html)
 
 ## Event Details
 

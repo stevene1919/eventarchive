@@ -16,7 +16,7 @@ data_verified: false
 
 ![Rise Special Event](../../assets/events/12302.jpg)
 
-- **Date:** Friday December 1st 2000
+- **Date:** Friday December 1st 2000 • 21:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Promoters:** Rise Niteclub
 - **Type:** Club Night

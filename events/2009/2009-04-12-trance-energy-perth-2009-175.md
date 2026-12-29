@@ -21,7 +21,8 @@ data_verified: false
 - **Promoters:** ID&T
 - **Type:** Festival
 - **Age Restriction:** 18+
-- **Links:** [Source](https://www.enjoyperth.com.au/2009/01/trance-energy-perth-belvoir-marco-v-sander-2009)
+- **Links:** [Source](https://www.enjoyperth.com.au/2009/01/trance-energy-perth-belvoir-marco-v-sander-2009
+https://web.archive.org/web/20090121185255/http://www.teknoscape.com.au/eventguide/12716/Trance_Energy.html)
 
 ## Event Details
 

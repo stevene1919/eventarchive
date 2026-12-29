@@ -34,15 +34,12 @@ The album features a mix of new dancefloor material, some deeper works, and coll
 
 Release dates will hopefully be set around March / April, but until then, you can hear the result of many sleepless nights locked in the studio, as well as the latest stuff from the UK and around the world at Heat on 8th Jan. This will most likely be the only preview show before the release, and will NOT be recorded, so come on down!!
 
-Featuring:  
-Pendulum (special 2 hour set), Greg Packer, MK1, Shockone, Mystique, Frantik vs Rufkut  
+Featuring: Pendulum (special 2 hour set), Greg Packer, MK1, Shockone, Mystique, Frantik vs Rufkut  
 MCs J-Rippa, Assassin and Xsessiv
 
-Tickets:  
-$15
+Tickets: $15
 
-Venue:  
-Heat Nightclub (187 Stirling St, Perth)
+Venue: Heat Nightclub (187 Stirling St, Perth)
 
 ## Lineup
 

@@ -21,7 +21,8 @@ data_verified: false
 - **Promoters:** Rise Niteclub
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html)
+- **Links:** [Source](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html
+https://web.archive.org/web/20050722022523/http://www.teknoscape.com.au/forums/archive/index.php/t-18327.html)
 
 ## Event Details
 

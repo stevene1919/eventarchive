@@ -23,7 +23,7 @@ data_verified: true
 - **Promoters:** Future Entertainment, Mellen Events, Ministry of Sound
 - **Type:** Festival
 - **Age Restriction:** 18+
-- **Links:** [Official](australia.global-gathering.com) · [Facebook](https://www.facebook.com/events/10155438662770447/) · [Source 1](https://web.archive.org/web/20090803152124/http://www.mellenevents.com/myevent/global_gathering_2008) · [Source 2](https://web.archive.org/web/20110319013322/http://www.teknoscape.com.au/forums/showthread.php?40163-Global-Gathering&p=1761555)
+- **Links:** [Official](australia.global-gathering.com) · [Facebook](https://www.facebook.com/events/10155438662770447/) · [Source 1](https://web.archive.org/web/20090803152124/http://www.mellenevents.com/myevent/global_gathering_2008) · [Source 2](https://web.archive.org/web/20110319013322/http://www.teknoscape.com.au/forums/showthread.php?40163-Global-Gathering&p=1761555) · [Source 3](https://web.archive.org/web/20081107071730/http://www.teknoscape.com.au/eventguide/12595/Global_Gathering.html)
 
 ## Event Details
 

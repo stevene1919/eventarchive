@@ -1,0 +1,22 @@
+---
+id: 13329
+name: "Destination? Turn It Up! feat. KID DUB (UK)"
+year: 2008
+date: "2008-07-18"
+venues:
+  - "Ambar"
+data_verified: false
+---
+
+# Destination? Turn It Up! feat. KID DUB (UK)
+
+- **Date:** Friday July 18th 2008
+- **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
+- **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12475/Destination?_Turn_It_Up!_feat._KID_DUB_(UK).html)
+
+## Event Details
+
+Featuring: Kid Dub, Lyndon, Karlsav, Mitchie, Suric, Thirteen  
+Venue: Ambar Nightclub
+
+- Source: Teknoscape eventguide #12475

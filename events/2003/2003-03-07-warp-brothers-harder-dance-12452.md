@@ -16,7 +16,7 @@ data_verified: false
 
 ![Warp Brothers - Harder Dance](../../assets/events/12452.jpg)
 
-- **Date:** Friday March 7th 2003 •  —  (+1)
+- **Date:** Friday March 7th 2003 • 21:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Promoters:** Rise Niteclub
 - **Type:** Club Night
@@ -24,6 +24,18 @@ data_verified: false
 - **Links:** [Source](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html)
 
 ## Event Details
+
+Warp Brothers - DJs Jurgen Dohr & Oliver Goedicke (Germany)  
+Friday 7th March 2003  
+9.00pm - 6.00am
+
+Creators of the club hits 'Phatt Bass', 'We Will Survive', 'Blast The Speakers' and 'Cokane' and the producers responsible for the 'Annihilating Rhythm 2003' remix for Ultra-sonic are set to unleash their trademark bass pounding tunes at Rise.
+
+Door Sales Only:  
+Rise Members [+1] $5 before midnight > $10 thereafter  
+Non-members $10 before midnight > $20 thereafter
+
+Rise: 139 James Street Northbridge
 
 Warp Brothers at Rise Nightclub with residents Simon Barwood and Dr.Bill.
 

@@ -12,7 +12,7 @@ data_verified: false
 
 # Rob Banks Birthday
 
-- **Date:** Saturday April 26th 2003
+- **Date:** Saturday April 26th 2003 • 18:00 — 23:00
 - **Venue:** HQ SkatePark (60a Frame Court, Leederville, WA 6007)
 - **Type:** All Ages (AA)
 - **Age Restriction:** All Ages

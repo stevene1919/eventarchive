@@ -7,6 +7,7 @@ event_type: "Club Night"
 venues:
   - "Rise Nightclub"
 promoters:
+  - "Revolution"
   - "Rise Niteclub"
 age_restriction: "18+"
 data_verified: false
@@ -17,10 +18,11 @@ data_verified: false
 ![Revolution presents Break & Enter - DJ Shuey](../../assets/events/12491.jpg)
 
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
-- **Promoters:** Rise Niteclub
+- **Promoters:** Revolution, Rise Niteclub
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html)
+- **Links:** [Source](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html
+https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11528/Break__and__Enter_feat._Shuey.html)
 
 ## Event Details
 

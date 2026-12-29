@@ -24,11 +24,23 @@ data_verified: false
 
 ## Event Details
 
-Club Night at Zanadu Nightclub featuring Skelly vs Krank, Viper vs Klay, Kaiser vs Sardi, Detonator vs Frantik, and Method & Ruffkut.
+Digital Injection  
+Saturday 11 September 2004  
+Presented by Outbreed The  
+Dance  
+segment of the event entitled  
+Dark Kandi  
+will take place between 8pm to 6am on Sept 11 and will be consistent with Outbreeds signature hybrid theme  
+Rousa  
+Static & Rregular  
+Zeal  
+Versetyle  
+Freestyle  
+Frosti & Dellusion  
+Tickets: $22+BF  
+Venue: WTDS COMPLEX
 
-- Date: Friday, 7 April 2000  
-- Venue: Zanadu Nightclub, 187 Stirling Street, Perth, WA 6000  
-- Age: 18+
+- Source: Teknoscape eventguide #10194
 
 ## Lineup
 

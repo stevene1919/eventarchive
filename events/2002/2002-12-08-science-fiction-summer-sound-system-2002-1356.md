@@ -9,6 +9,7 @@ venues:
 promoters:
   - "Channel [V]"
   - "Delirium"
+  - "EcKo"
   - "Loaded Dice"
   - "Triple J"
 age_restriction: "18+"
@@ -21,7 +22,7 @@ data_verified: true
 
 - **Date:** Sunday December 8th 2002 • 11:00 — 22:30
 - **Venue:** Claremont Showgrounds (1 Graylands Road, Claremont, WA 6010)
-- **Promoters:** Channel [V], Delirium, Loaded Dice, Triple J
+- **Promoters:** Channel [V], Delirium, EcKo, Loaded Dice, Triple J
 - **Type:** Festival
 - **Age Restriction:** 18+
 - **Links:** [Source 1](https://webarchive.nla.gov.au/awa/20021127180657/http://delirium.com.au/) · [Source 2](https://web.archive.org/web/20060912142341/http://www.teknoscape.com.au/eventguide/10436/Science_Fiction_Summer_Sound_System.html) · [Source 3](https://perthmusic.com/dance?year=2002)

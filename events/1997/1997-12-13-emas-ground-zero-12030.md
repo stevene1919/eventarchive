@@ -19,7 +19,8 @@ data_verified: true
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
 - **Promoters:** EMAS
 - **Type:** Club Night
-- **Links:** [Source](http://hutchosravepage.com/review97.htm)
+- **Links:** [Source](http://hutchosravepage.com/review97.htm
+https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/past97.html)
 
 ## Event Details
 

@@ -7,6 +7,7 @@ event_type: "Tour"
 venues:
   - "The Globe Nightclub"
 promoters:
+  - "Awarehouse"
   - "Large"
 age_restriction: "18+"
 data_verified: false
@@ -16,18 +17,24 @@ data_verified: false
 
 - **Date:** Saturday October 7th 2000
 - **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000)
-- **Promoters:** Large
+- **Promoters:** Awarehouse, Large
 - **Type:** Tour
 - **Age Restriction:** 18+
 - **Links:** [Source](https://hutchosravepage.com/review2000.htm)
 
 ## Event Details
 
-Tour at The Globe Nightclub featuring John Ferris + DJ Nervous  plus Darren Briais and Delicious.
+Awarehouse Returns  
+Saturday 25th May 2002  
+Presented by Awarehouse. What do we need to say? We’re flying Jayd back from Sydney for one night to reunite the full awarehouse posse for another night of magic  
+Jayd & Choice  
+Dave & Archer  
+HiTek LoLife  
+Eli  
+Tickets: $8 on the door.  
+Venue: Globe.
 
-- Date: Saturday, 7 October 2000  
-- Venue: The Globe Nightclub, 393 Murray Street, Perth WA 6000  
-- Age: 18+
+- Source: Teknoscape eventguide #10516
 
 ## Lineup
 

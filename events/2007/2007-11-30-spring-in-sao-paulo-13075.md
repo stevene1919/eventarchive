@@ -1,0 +1,19 @@
+---
+id: 13075
+name: "Spring in Sao Paulo"
+year: 2007
+date: "2007-11-30"
+data_verified: false
+---
+
+# Spring in Sao Paulo
+
+- **Date:** Friday November 30th 2007
+- **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12171/Spring_in_Sao_Paulo.html)
+
+## Event Details
+
+Featuring: Nik K, Tom Foss, DJ Gear, Jumpin Josh, Claude Mono, Ritmo +more  
+Venue: SoCo Cargo, Roe St Northbridge
+
+- Source: Teknoscape eventguide #12171

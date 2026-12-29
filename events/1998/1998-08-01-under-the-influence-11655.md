@@ -16,7 +16,8 @@ data_verified: true
 - **Date:** Saturday August 1st 1998
 - **Venue:** Regal Theatre (474 Hay Street, Subiaco, WA 6008)
 - **Type:** Club Night
-- **Links:** [Source](http://hutchosravepage.com/review98.htm)
+- **Links:** [Source](http://hutchosravepage.com/review98.htm
+https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 

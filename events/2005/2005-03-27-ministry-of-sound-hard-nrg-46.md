@@ -67,8 +67,7 @@ J-Dubs
 Leon M  
 Andrew Utting
 
-Tickets:  
-$32 +bf. More on the door (if not sold out prior)  
+Tickets: $32 +bf. More on the door (if not sold out prior)  
 Outlets: The DJ Factory & Planet Video.  
 ** TICKETS ON SALE MONDAY 28TH FEBRUARY**
 

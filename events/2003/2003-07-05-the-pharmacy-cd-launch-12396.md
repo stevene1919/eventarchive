@@ -18,11 +18,28 @@ data_verified: false
 
 ## Event Details
 
-Club Night at Margaret River Cultural Center.
+Name: Pharmacy Frozen  
+Date: Friday 21 Sep 2007  
+Featuring: Scot Project (Ger) & Vandall (UK)  
+Venue: Rise  
+Price: $5-$20  
+Pharmacy Frozen  
+Feat Scot Project (Ger) & Vandall (UK)  
+With all the sparkle and flash of one thousand shattered disco balls, and the celebrity styling of a Tijuana donkey show, the house of Pharmacy roll out another monster celebration of decadence and decay! After last years’ mammoth black event, this year Pharmacy gets intergalactic with a new hybrid theory: always look on the WHITE side of life!  
+Promising an uncompromisingly fresh approach to the international pantheon of stadium trance, this exciting new movement brings back the bump and grind to big room trance- marrying elements of deep electro grooves, thunderous beats, wantonly exalted synths with an all-pervading pop sensibility, the true renaissance of trance is here!  
+Take my hand and come with me…  
+SCOT PROJECT (GERMANY)  
+Scot Project is one of those rare artists whose musical style is clearly recognizable throughout the dance music world. His signature sound has helped create the harder side of the trance genre, with a unique combination of hard percussive elements mixed with melodic trance rhythms! Recent releases such as TOCS2, his remix of Niels Van Gogh’s Pulvertum 2.0 and his unique “For Promotional Use Only’ series of bootlegs only add to a body of work ranks Scot Project amongst the most prolific producers on the planet!  
+VANDALL (UK)  
+Vandall is now one of the best producers trance dance music scene! His record label 'Trancewarez' was born in January 2006 and in a very small space of time it has seen great success. Recently featured with a new producer showcase mix on BBC Radio 1, Vandall's material has received extensive club / airplay and chartings from every big name in the scene worldwide including Scot Project, Bas & Ram, Alphazone, Organ Donors, Kamui, Dave Joy, Alex Kidd & Kutski.  
+Friday 21 September 2007  
+Door sales only: 10pm – 6am  
+Rise Members $5 before 11pm, $10 thereafter  
+Non-members $10 before 11pm, $20 thereafter  
+Rise: 139 James Street Northbridge  
+9226 0322 www.rise.net.au
 
-- Date: Saturday 05/07/03  
-- Venue: Margaret River Cultural Center  
-- Tickets: $15
+- Source: Teknoscape eventguide #12042
 
 ## Lineup
 

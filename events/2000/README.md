@@ -1,6 +1,6 @@
 # Events — 2000
 
-Total events: **185**
+Total events: **187**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -75,6 +75,7 @@ Total events: **185**
 | Sat 13 May 2000 | [Mixamatosis](./2000-05-13-mixamatosis-12206.md) | The Nitrobar | Club Night |
 | Fri 19 May 2000 | [Hard Afro Recordings](./2000-05-19-hard-afro-recordings-12207.md) | The Drum Club | Club Night |
 | Sat 20 May 2000 | [Wet Musik vs Trancemit](./2000-05-20-wet-musik-vs-trancemit-12208.md) | Players Nightclub | Club Night |
+| Fri 26 May 2000 | [Calibre](./2000-05-26-calibre-13859.md) | Metro City |  |
 | Sat 3 Jun 2000 | [Cartridge II](./2000-06-03-cartridge-ii-12209.md) | Hyde Park Hotel | Club Night |
 | Sun 4 Jun 2000 | [Independance](./2000-06-04-independance-12212.md) | Metropolis Concert Club | Club Night |
 | Sun 4 Jun 2000 | [Madhatters Ball](./2000-06-04-madhatters-ball-12211.md) | DC's Nightclub | Club Night |
@@ -137,6 +138,7 @@ Total events: **185**
 | Sat 16 Sep 2000 | [Code Breaker v.001](./2000-09-16-code-breaker-v-001-12269.md) | Zanadu Nightclub | Club Night |
 | Sat 16 Sep 2000 | [Euphoria](./2000-09-16-euphoria-12267.md) | Gilkisons Dance Studio | Club Night |
 | Sat 16 Sep 2000 | [Phantasy](./2000-09-16-phantasy-12268.md) | Asia Australia Building | Club Night |
+| Fri 22 Sep 2000 | [Tyrant](./2000-09-22-tyrant-13860.md) |  |  |
 | Sat 23 Sep 2000 | [Bassbin](./2000-09-23-bassbin-12270.md) | Geisha Nightclub | Club Night |
 | Sat 23 Sep 2000 | [Large Special Event](./2000-09-23-large-special-event-12271.md) | The Globe Nightclub | Club Night |
 | Sat 23 Sep 2000 | [Technet II](./2000-09-23-technet-ii-12272.md) | Zanadu Nightclub | Club Night |

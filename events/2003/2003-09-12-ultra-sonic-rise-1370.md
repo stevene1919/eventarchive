@@ -21,7 +21,7 @@ data_verified: true
 - **Promoters:** Rise Niteclub
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source 1](https://web.archive.org/web/20060901162831/http://www.teknoscape.com.au/eventguide/10383/Public_Domain_vs_Ultra-sonic.html) · [Source 2](https://perthmusic.com/dance?year=2003)
+- **Links:** [Source 1](https://web.archive.org/web/20060901162831/http://www.teknoscape.com.au/eventguide/10383/Public_Domain_vs_Ultra-sonic.html) · [Source 2](https://perthmusic.com/dance?year=2003) · [Source 3](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html)
 
 ## Event Details
 
@@ -37,6 +37,8 @@ p/ 9226 0322 e/ rise@rise.net.au
 
 ## Lineup
 
+- **David Forbes**
+- **Mallorca Lee**
 - **Ultra-Sonic**
 
 <details>

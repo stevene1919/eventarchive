@@ -18,10 +18,29 @@ data_verified: false
 
 ## Event Details
 
-Club Night (Cancelled) featuring Andy C, Frantik, Mike L, Diamond D vs BJam, Echoic vs Greg Packer, GQ, Method, and Interjecta.
+Name: Loaded Dice pres. Heavyweight Soundz  
+Date: Friday 29 May 2009  
+Featuring: Uman, Moving Fusion, London Elektricity, MC Wrec  
+Venue: Metro City  
+Price: $55 plus bf  
+Loaded Dice presents...  
+Heavyweight Soundz  
+Friday 29th May @ Metro City (Foundation Day long weekend) 9pm til late  
+Featuring: London Elektricity (UK)  
+MC Wrec (UK)  
+UMAN (Switzerland)  
+Moving Fusion (UK)  
+Loaded Dice support DJ's + MC's Assassin, X-Sessiv, Stylee, Bear  
+If you want top see the most energetic Londoner and an MC who totally demolishes everywhere he goes then come see Loaded Dice's Labour day lond weekend special. Set to be nothing but pure vibe and non-stop energy. Dnb tunes simply for those out to party – don't miss this!  
+For line up times go to  
+www.loadeddice.com.au  
+on the week leading up to the event.  
+Tickets: $55 + booking fee, available from Next Level Records, DJ Factory, Moshtix Outlets (also  
+www.moshtix.com.au  
+or 1300-GET-TIX), all Live Clothing outlets and  
+www.loadeddice.com.au
 
-- Date: Saturday, 14 October 2000  
-- Status: Cancelled (Andy C & MC GQ agency pulled out of the tour).
+- Source: Teknoscape eventguide #12836
 
 ## Lineup
 

@@ -1,0 +1,27 @@
+---
+id: 13892
+name: "Trancemit 10: Fragments from 5 Years"
+year: 2001
+date: "2001-05-04"
+venues:
+  - "Geisha Nightclub"
+data_verified: false
+---
+
+# Trancemit 10: Fragments from 5 Years
+
+- **Date:** Friday May 4th 2001
+- **Venue:** Geisha Nightclub (135A James Street, Northbridge, WA 6003)
+- **Links:** [Source](https://web.archive.org/web/20100405232347/http://www.teknoscape.com.au/events/past01.html)
+
+## Event Details
+
+Trancemit celebrates 5 years of events with a special intimate  
+gathering. Presented by Nexus.  
+MrW
+
+- Source: Teknoscape past01 archive
+
+## Lineup
+
+- **MRW**
