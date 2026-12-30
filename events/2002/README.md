@@ -21,7 +21,7 @@ Total events: **126**
 | Sat 2 Mar 2002 | [Pleasure](./2002-03-02-pleasure-12384.md) |  | Club Night |
 | Sun 3 Mar 2002 | [Two Tribes 2002](./2002-03-03-two-tribes-2002-13935.md) | Metro City, The Globe Nightclub |  |
 | Mon 4 Mar 2002 | [The Third Tribe](./2002-03-04-the-third-tribe-13936.md) | Grosvenor Performance Arena |  |
-| Sat 9 Mar 2002 | [Dj Competition](./2002-03-09-dj-competition-13937.md) |  |  |
+| Sat 9 Mar 2002 | [Dj Competition](./2002-03-09-dj-competition-13937.md) | City of Melville Main Hall |  |
 | Sat 9 Mar 2002 | [Insomnia](./2002-03-09-insomnia-13938.md) | The Globe Nightclub |  |
 | Sat 16 Mar 2002 | [Summer Breeze](./2002-03-16-summer-breeze-12383.md) | Swan Barracks | All Ages (AA) |
 | Fri 22 Mar 2002 | [MFI 3rd Birthday](./2002-03-22-mfi-3rd-birthday-13939.md) | Metro City |  |
@@ -96,7 +96,7 @@ Total events: **126**
 | Fri 13 Sep 2002 | [Perth Sound](./2002-09-13-perth-sound-13986.md) | Fire & Ice Nightclub |  |
 | Sat 14 Sep 2002 | [Heresy 2](./2002-09-14-heresy-2-12370.md) | Swan Barracks | All Ages (AA) |
 | Sat 21 Sep 2002 | [Decade](./2002-09-21-decade-13987.md) | Marble Bar Nightclub |  |
-| Fri 27 Sep 2002 | [Empire](./2002-09-27-empire-13988.md) |  |  |
+| Fri 27 Sep 2002 | [Empire](./2002-09-27-empire-13988.md) | Fremantle Town Hall |  |
 | Sat 28 Sep 2002 | [Tryptic II](./2002-09-28-tryptic-ii-13989.md) | Rosemount Hotel |  |
 | Sun 29 Sep 2002 | [ATM All Star Tour](./2002-09-29-atm-all-star-tour-12369.md) | HQ SkatePark | All Ages (AA) |
 | Fri 4 Oct 2002 | [Hard Boiled 007](./2002-10-04-hard-boiled-007-13990.md) | Fire & Ice Nightclub |  |

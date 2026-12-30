@@ -10,6 +10,8 @@ data_verified: false
 
 # GOLD - BoomticksWebsite Launch Party
 
+![GOLD - BoomticksWebsite Launch Party](../../assets/events/13306.jpg)
+
 - **Date:** Friday June 27th 2008
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12452/GOLD_-_BoomticksWebsite_Launch_Party.html)

@@ -20,3 +20,13 @@ Featuring: lara, tash, manda, w10, kytka, gavin, mike & dave
 Venue: geisha bar
 
 - Source: Teknoscape eventguide #11978
+
+## Lineup
+
+- **Dave**
+- **Gavin**
+- **Kytka**
+- **Lara H**
+- **Manda**
+- **Tash**
+- **Warren 10**

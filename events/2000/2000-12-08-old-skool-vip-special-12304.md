@@ -18,7 +18,7 @@ data_verified: false
 ![Old Skool VIP Special](../../assets/events/12304.jpg)
 
 - **Date:** Friday December 8th 2000 • 21:00 —  (+1)
-- **Venue:** The Drum Club
+- **Venue:** The Drum Club (Mountain Terrace, Northbridge, WA 6003)
 - **Promoters:** RaggaBone, The Drum Club
 - **Type:** Club Night
 - **Age Restriction:** 18+

@@ -1,6 +1,6 @@
 # Events — 2003
 
-Total events: **119**
+Total events: **120**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -70,7 +70,7 @@ Total events: **119**
 | Fri 27 Jun 2003 | [beXta - Mixology 5 CD Launch](./2003-06-27-bexta-mixology-5-cd-launch-12478.md) | Rise Nightclub | Club Night |
 | Sat 28 Jun 2003 | [Regenerate](./2003-06-28-regenerate-12397.md) | HQ SkatePark | Club Night |
 | Sat 28 Jun 2003 | [Sonik 2003](./2003-06-28-sonik-2003-1362.md) | Metro City, The Globe Nightclub | Club Night |
-| Sat 5 Jul 2003 | [The Pharmacy CD Launch](./2003-07-05-the-pharmacy-cd-launch-12396.md) | Rise Nightclub | Club Night |
+| Sat 5 Jul 2003 | [The Pharmacy CD Launch](./2003-07-05-the-pharmacy-cd-launch-12396.md) | Margaret River Cultural Centre | Club Night |
 | Fri 18 Jul 2003 | [Breeze & Styles](./2003-07-18-breeze-styles-12486.md) | Rise Nightclub | Club Night |
 | Sat 19 Jul 2003 | [Reworked Returns](./2003-07-19-reworked-returns-12395.md) | Vertigo | All Ages (AA) |
 | Sat 26 Jul 2003 | [We Want Your Soul](./2003-07-26-we-want-your-soul-14042.md) | The Globe Nightclub |  |
@@ -94,6 +94,7 @@ Total events: **119**
 | Fri 26 Sep 2003 | [Nick Skitz - Skitzmix 15 CD Launch](./2003-09-26-nick-skitz-skitzmix-15-cd-launch-12473.md) | Rise Nightclub | Club Night |
 | Sat 27 Sep 2003 | [Uproar](./2003-09-27-uproar-12392.md) | Talk of the Town Ballroom | All Ages (AA) |
 | Sun 28 Sep 2003 | [Godskitchen 2003](./2003-09-28-godskitchen-2003-1371.md) | Metro City | Tour |
+| Sun 28 Sep 2003 | [New + Used](./2003-09-28-new-used-14300.md) | The Office | Club Night |
 | Fri 3 Oct 2003 | [DJ Jazzy Jeff](./2003-10-03-dj-jazzy-jeff-14052.md) | The Globe Nightclub |  |
 | Sat 4 Oct 2003 | [Dj Fierce](./2003-10-04-dj-fierce-14053.md) | Heat Nightclub |  |
 | Wed 8 Oct 2003 | [Lamb](./2003-10-08-lamb-14054.md) | Metro City |  |
@@ -114,7 +115,7 @@ Total events: **119**
 | Sat 22 Nov 2003 | [Breaks on N-Gate](./2003-11-22-breaks-on-n-gate-1375.md) | Heat Nightclub | Club Night |
 | Fri 28 Nov 2003 | [Yakooza vs Y.O.M.C.](./2003-11-28-yakooza-vs-y-o-m-c-12548.md) | Rise Nightclub | Club Night |
 | Sat 29 Nov 2003 | [Code Red](./2003-11-29-code-red-12391.md) | Talk of the Town Ballroom | All Ages (AA) |
-| Fri 5 Dec 2003 | [Strut Your Stuff](./2003-12-05-strut-your-stuff-14065.md) |  |  |
+| Fri 5 Dec 2003 | [Strut Your Stuff](./2003-12-05-strut-your-stuff-14065.md) | The Office |  |
 | Fri 5 Dec 2003 | [The Hardstyle Invasion Continues](./2003-12-05-the-hardstyle-invasion-continues-14066.md) | The Church Nightclub |  |
 | Sun 7 Dec 2003 | [Global Festival](./2003-12-07-global-festival-1376.md) | Belmont Park Racecourse | Festival |
 | Fri 19 Dec 2003 | [beXta](./2003-12-19-bexta-12479.md) | Rise Nightclub | Club Night |

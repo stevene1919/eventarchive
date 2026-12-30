@@ -10,6 +10,8 @@ data_verified: false
 
 # Transmission Eco Anthems
 
+![Transmission Eco Anthems](../../assets/events/13073.jpg)
+
 - **Date:** Friday November 30th 2007 • 21:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12156/Transmission_Eco_Anthems.html)

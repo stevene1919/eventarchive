@@ -11,7 +11,7 @@ data_verified: false
 # The Shakedown Sessions
 
 - **Date:** Friday October 9th 2009
-- **Venue:** The Stamford Arms
+- **Venue:** The Stamford Arms (The Esplanade, Scarborough, WA 6019)
 - **Links:** [Source](https://web.archive.org/web/20090815053733/http://www.teknoscape.com.au/eventguide/13009/The_Shakedown_Sessions.html)
 
 ## Event Details

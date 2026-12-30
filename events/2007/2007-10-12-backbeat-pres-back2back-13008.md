@@ -20,3 +20,13 @@ Featuring: JMCvsJimmy G,CzarvsIncey,Gully,BeetslappazvsSignal Drivers
 Venue: Geisha Bar, Northbridge
 
 - Source: Teknoscape eventguide #12097
+
+## Lineup
+
+- **Beatslappaz**
+- **C-Zar**
+- **Gully**
+- **Incey**
+- **JMC**
+- **Jimmy G**
+- **Signal Drivers**

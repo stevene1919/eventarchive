@@ -14,8 +14,10 @@ data_verified: false
 
 # Drum Club Special Event
 
+![Drum Club Special Event](../../assets/events/12169.jpg)
+
 - **Date:** Friday March 3rd 2000
-- **Venue:** The Drum Club
+- **Venue:** The Drum Club (Mountain Terrace, Northbridge, WA 6003)
 - **Promoters:** RaggaBone
 - **Type:** Club Night
 - **Age Restriction:** 18+

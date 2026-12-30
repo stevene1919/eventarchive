@@ -21,29 +21,14 @@ data_verified: false
 
 ## Event Details
 
-Name: Loaded Dice pres. Heavyweight Soundz  
-Date: Friday 29 May 2009  
-Featuring: Uman, Moving Fusion, London Elektricity, MC Wrec  
-Venue: Metro City  
-Price: $55 plus bf  
-Loaded Dice presents...  
-Heavyweight Soundz  
-Friday 29th May @ Metro City (Foundation Day long weekend) 9pm til late  
-Featuring: London Elektricity (UK)  
-MC Wrec (UK)  
-UMAN (Switzerland)  
-Moving Fusion (UK)  
-Loaded Dice support DJ's + MC's Assassin, X-Sessiv, Stylee, Bear  
-If you want top see the most energetic Londoner and an MC who totally demolishes everywhere he goes then come see Loaded Dice's Labour day lond weekend special. Set to be nothing but pure vibe and non-stop energy. Dnb tunes simply for those out to party – don't miss this!  
-For line up times go to  
-www.loadeddice.com.au  
-on the week leading up to the event.  
-Tickets: $55 + booking fee, available from Next Level Records, DJ Factory, Moshtix Outlets (also  
-www.moshtix.com.au  
-or 1300-GET-TIX), all Live Clothing outlets and  
-www.loadeddice.com.au
+--- from hutcho's rave page ---  
+-== Loaded Dice Special [Sat 14th Oct 00] ==-
 
-- Source: Teknoscape eventguide #12836
+DJ's :- Andy C (UK), Frantik, Mike L, Diamond D vs BJam, Echoic vs Greg Packer.
+
+MC's :- GQ (UK), Method, Interjecta.
+
+Presented by Loaded Dice this was to have been a massive one for the Old Breaks/Drum n Bass crew - the much-vaunted first Perth visit by Andy C, who has "been at the forefront of the Drum n Bass since the beginning. His involvement not only in mixing, but production and numerous remixes on his own labels, 'Liftin Spirits' and the classic 'Ram Records' ". MC GQ is one of the most respected MC's in the Drum n Bass and breaks scene and he also runs 'Emcee Recordings', a nice fresh Drum n Bass label. A wicked DJ and MC combination - this would've been one not to miss!! Unfortunately his agency has deemed it in their infinite wisdom to give three different stories (read crap excuses) to the three Oz promoters as to why the two ladz can't make it right now...bit suss if you ask me...More info on this as soon as I get complete truth - NOT gossip. Respect to Loaded Dice for cancelling and hopefully bringing him here some other time rather than going ahead with a cheap replacement.
 
 ## Lineup
 

@@ -5,7 +5,7 @@ Total events: **227**
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
 | Sat 1 Jan 2005 | [Sunshine People 2005](./2005-01-01-sunshine-people-2005-35.md) | Mulberry Estate | Festival |
-| Fri 7 Jan 2005 | [Omega: Trancefixion](./2005-01-07-omega-trancefixion-13410.md) |  |  |
+| Fri 7 Jan 2005 | [Omega: Trancefixion](./2005-01-07-omega-trancefixion-13410.md) | Heat Nightclub |  |
 | Sat 8 Jan 2005 | [MaD BBQ](./2005-01-08-mad-bbq-14290.md) | Malaga Warehouse | Warehouse Party |
 | Sat 8 Jan 2005 | [PENDULUM present IN THE FIRE : The Official Pendulum Album Preview Party 2005](./2005-01-08-pendulum-present-in-the-fire-the-official-pendulum-album-preview-party-2-36.md) | Heat Nightclub | Launch |
 | Sun 9 Jan 2005 | [Summadayze 2005](./2005-01-09-summadayze-2005-37.md) | Supreme Court Gardens | Festival |
@@ -13,26 +13,26 @@ Total events: **227**
 | Sat 15 Jan 2005 | [Ibiza Beach Party](./2005-01-15-ibiza-beach-party-12504.md) | Rise Nightclub | Club Night |
 | Sat 15 Jan 2005 | [Lee Rous (Plump DJs)](./2005-01-15-lee-rous-plump-djs-13411.md) |  |  |
 | Sat 22 Jan 2005 | [Heavyweight Breaks: Skool of Thought & Tipper](./2005-01-22-heavyweight-breaks-skool-of-thought-tipper-65.md) | Heat Nightclub | Club Night |
-| Sat 22 Jan 2005 | [Koo Day Tah](./2005-01-22-koo-day-tah-13412.md) |  |  |
+| Sat 22 Jan 2005 | [Koo Day Tah](./2005-01-22-koo-day-tah-13412.md) | The Kitchen (Leederville) |  |
 | Tue 25 Jan 2005 | [Anthem - Australia Day Eve](./2005-01-25-anthem-australia-day-eve-12464.md) | Rise Nightclub | Club Night |
 | Tue 25 Jan 2005 | [Broken Beats](./2005-01-25-broken-beats-11398.md) | Heat Nightclub | Club Night |
 | Fri 28 Jan 2005 | [Reach Out](./2005-01-28-reach-out-13413.md) | Metro City, Heat Nightclub, Monkey Bar, Ambar |  |
 | Sat 29 Jan 2005 | [Catch 22](./2005-01-29-catch-22-12422.md) | Cleaver Tce Warehouse | All Ages (AA) |
-| Sat 29 Jan 2005 | [Mel Robinson CD Launch](./2005-01-29-mel-robinson-cd-launch-13415.md) |  |  |
+| Sat 29 Jan 2005 | [Mel Robinson CD Launch](./2005-01-29-mel-robinson-cd-launch-13415.md) | Luxe Bar |  |
 | Sat 29 Jan 2005 | [Summer Madness Feat. RJD2](./2005-01-29-summer-madness-feat-rjd2-13414.md) | Monkey Bar |  |
-| Sat 5 Feb 2005 | [Bourgeois Bogan Label Launch](./2005-02-05-bourgeois-bogan-label-launch-13417.md) |  |  |
+| Sat 5 Feb 2005 | [Bourgeois Bogan Label Launch](./2005-02-05-bourgeois-bogan-label-launch-13417.md) | Luxe Bar |  |
 | Sat 5 Feb 2005 | [Carl Cox & Freestylers](./2005-02-05-carl-cox-freestylers-1417.md) | Heat Nightclub | Club Night |
 | Sat 5 Feb 2005 | [Concord Dawn](./2005-02-05-concord-dawn-13416.md) |  |  |
 | Sun 6 Feb 2005 | [Big Day Out 2005](./2005-02-06-big-day-out-2005-38.md) | Claremont Showgrounds | Festival |
 | Fri 11 Feb 2005 | [Accession 3](./2005-02-11-accession-3-11924.md) | Ambar | Club Night |
 | Sat 12 Feb 2005 | [Amazon II](./2005-02-12-amazon-ii-13418.md) | Heat Nightclub |  |
 | Sat 12 Feb 2005 | [Underground Movement](./2005-02-12-underground-movement-12420.md) |  | All Ages (AA) |
-| Sat 12 Feb 2005 | [WOOD](./2005-02-12-wood-13419.md) |  |  |
+| Sat 12 Feb 2005 | [WOOD](./2005-02-12-wood-13419.md) | Luxe Bar |  |
 | Fri 18 Feb 2005 | [Plastik feat BEN SIMS](./2005-02-18-plastik-feat-ben-sims-13421.md) | Ambar |  |
-| Fri 18 Feb 2005 | [Stepping It Up](./2005-02-18-stepping-it-up-13422.md) |  |  |
+| Fri 18 Feb 2005 | [Stepping It Up](./2005-02-18-stepping-it-up-13422.md) | HQ SkatePark |  |
 | Fri 18 Feb 2005 | [Video Nasty Soundsystem](./2005-02-18-video-nasty-soundsystem-13420.md) | Heat Nightclub |  |
 | Sat 19 Feb 2005 | [Brains feat. The Avalanches](./2005-02-19-brains-feat-the-avalanches-13424.md) |  |  |
-| Sat 19 Feb 2005 | [deuce001 jigsaw CD launch & after party](./2005-02-19-deuce001-jigsaw-cd-launch-after-party-13423.md) |  |  |
+| Sat 19 Feb 2005 | [deuce001 jigsaw CD launch & after party](./2005-02-19-deuce001-jigsaw-cd-launch-after-party-13423.md) | Luxe Bar |  |
 | Sat 19 Feb 2005 | [Dom & Roland @ Heat](./2005-02-19-dom-roland-heat-39.md) | Heat Nightclub | Club Night |
 | Sun 20 Feb 2005 | [Good Vibrations Festival 2005](./2005-02-20-good-vibrations-festival-2005-40.md) | Belvoir Amphitheatre | Festival |
 | Wed 23 Feb 2005 | [The Bird](./2005-02-23-the-bird-13425.md) |  |  |
@@ -74,7 +74,7 @@ Total events: **227**
 | Thu 14 Apr 2005 | [Dave Miller Album Launch](./2005-04-14-dave-miller-album-launch-13446.md) |  |  |
 | Fri 15 Apr 2005 | [RESET](./2005-04-15-reset-12415.md) | The Temple (Balcatta) | All Ages (AA) |
 | Fri 15 Apr 2005 | [Ultra-Sonic](./2005-04-15-ultra-sonic-12543.md) | Rise Nightclub | Club Night |
-| Sat 16 Apr 2005 | [Explicit Lyrics / 8km MC Comp](./2005-04-16-explicit-lyrics-8km-mc-comp-13447.md) |  |  |
+| Sat 16 Apr 2005 | [Explicit Lyrics / 8km MC Comp](./2005-04-16-explicit-lyrics-8km-mc-comp-13447.md) | Heat Nightclub |  |
 | Tue 19 Apr 2005 | [Matty B](./2005-04-19-matty-b-13448.md) |  |  |
 | Fri 22 Apr 2005 | [Kai Tracid (Tracid Traxxx)](./2005-04-22-kai-tracid-tracid-traxxx-12533.md) | Rise Nightclub | Club Night |
 | Sat 23 Apr 2005 | [Shy Fx & Mc Skibadee](./2005-04-23-shy-fx-mc-skibadee-12414.md) | Heat Nightclub | Club Night |
@@ -90,7 +90,7 @@ Total events: **227**
 | Fri 13 May 2005 | [Friday The 13th - The Old Skool Is Back!](./2005-05-13-friday-the-13th-the-old-skool-is-back-12493.md) | Rise Nightclub | Club Night |
 | Fri 13 May 2005 | [Habitat 04](./2005-05-13-habitat-04-13455.md) |  |  |
 | Fri 13 May 2005 | [Lawnchair Generals](./2005-05-13-lawnchair-generals-13454.md) | Geisha Nightclub |  |
-| Fri 13 May 2005 | [SOS Oldskool](./2005-05-13-sos-oldskool-13456.md) |  |  |
+| Fri 13 May 2005 | [SOS Oldskool](./2005-05-13-sos-oldskool-13456.md) | NuVibe Nightclub |  |
 | Sat 14 May 2005 | [Friendly](./2005-05-14-friendly-13458.md) |  |  |
 | Sat 14 May 2005 | [Outbreed V](./2005-05-14-outbreed-v-13457.md) |  |  |
 | Sat 14 May 2005 | [Roni Size & Dynamite MC](./2005-05-14-roni-size-dynamite-mc-66.md) | Heat Nightclub | Club Night |
@@ -109,14 +109,14 @@ Total events: **227**
 | Sun 5 Jun 2005 | [Ministry Of Sound Sessions](./2005-06-05-ministry-of-sound-sessions-63.md) | Metro City, Monkey Bar | Club Show |
 | Sun 5 Jun 2005 | [The Breakfastaz](./2005-06-05-the-breakfastaz-13468.md) | Ambar |  |
 | Fri 10 Jun 2005 | [Kyoto Jazz Massive](./2005-06-10-kyoto-jazz-massive-13469.md) |  |  |
-| Sat 11 Jun 2005 | [Lounge Lov'n](./2005-06-11-lounge-lov-n-13470.md) |  |  |
+| Sat 11 Jun 2005 | [Lounge Lov'n](./2005-06-11-lounge-lov-n-13470.md) | Bluprint Nightclub |  |
 | Fri 17 Jun 2005 | [Hard Wars](./2005-06-17-hard-wars-67.md) | Rise Nightclub | Launch |
 | Fri 17 Jun 2005 | [Mark John](./2005-06-17-mark-john-13472.md) |  |  |
 | Fri 17 Jun 2005 | [The Punters Choice](./2005-06-17-the-punters-choice-13471.md) | Ambar |  |
 | Sat 18 Jun 2005 | [Guru (Jazzmatazz & Gangstarr)](./2005-06-18-guru-jazzmatazz-gangstarr-13473.md) | Heat Nightclub |  |
 | Fri 24 Jun 2005 | [Russ Dewbury](./2005-06-24-russ-dewbury-13474.md) |  |  |
 | Sat 25 Jun 2005 | [Ali B](./2005-06-25-ali-b-13476.md) |  |  |
-| Sat 25 Jun 2005 | [Backbeat](./2005-06-25-backbeat-13475.md) |  |  |
+| Sat 25 Jun 2005 | [Backbeat](./2005-06-25-backbeat-13475.md) | Bluprint Nightclub |  |
 | Sat 25 Jun 2005 | [Breakthrough](./2005-06-25-breakthrough-13477.md) |  |  |
 | Sat 25 Jun 2005 | [Calyx "No Turning Back" Tour](./2005-06-25-calyx-no-turning-back-tour-95.md) | Heat Nightclub | Tour |
 | Sat 2 Jul 2005 | [Slyde](./2005-07-02-slyde-13478.md) |  |  |
@@ -124,13 +124,13 @@ Total events: **227**
 | Fri 8 Jul 2005 | [Hardcore Nation](./2005-07-08-hardcore-nation-13479.md) | The Church Nightclub |  |
 | Fri 8 Jul 2005 | [Wonderland (AA)](./2005-07-08-wonderland-aa-64.md) | Wonderland Complex | All Ages (AA) |
 | Sat 9 Jul 2005 | [GROOVERIDER](./2005-07-09-grooverider-1434.md) | Ambar | Club Night |
-| Sat 9 Jul 2005 | [Lounge Lovin'](./2005-07-09-lounge-lovin-13480.md) |  |  |
+| Sat 9 Jul 2005 | [Lounge Lovin'](./2005-07-09-lounge-lovin-13480.md) | Bluprint Nightclub |  |
 | Fri 15 Jul 2005 | [Dekwrekka *all ages*](./2005-07-15-dekwrekka-all-ages-13481.md) |  | All Ages (AA) |
 | Fri 15 Jul 2005 | [jigsaw 2005 opening party](./2005-07-15-jigsaw-2005-opening-party-13483.md) | The Bakery |  |
 | Fri 15 Jul 2005 | [Nick Skitz](./2005-07-15-nick-skitz-12516.md) | Rise Nightclub | Club Night |
 | Fri 15 Jul 2005 | [Plastic Surgery](./2005-07-15-plastic-surgery-13482.md) | The Church Nightclub |  |
 | Sat 16 Jul 2005 | [ATM 3rd Birthday](./2005-07-16-atm-3rd-birthday-13484.md) | Heat Nightclub |  |
-| Sat 16 Jul 2005 | [Japan 4 vs Nyquist Freqs](./2005-07-16-japan-4-vs-nyquist-freqs-13485.md) |  |  |
+| Sat 16 Jul 2005 | [Japan 4 vs Nyquist Freqs](./2005-07-16-japan-4-vs-nyquist-freqs-13485.md) | Ambar |  |
 | Fri 22 Jul 2005 | [Masterz of Hardstyle Tour](./2005-07-22-masterz-of-hardstyle-tour-12500.md) | Rise Nightclub | Club Night |
 | Fri 22 Jul 2005 | [The Upbeats](./2005-07-22-the-upbeats-13486.md) | Ambar |  |
 | Sat 23 Jul 2005 | [Major Break](./2005-07-23-major-break-13487.md) |  |  |
@@ -157,11 +157,11 @@ Total events: **227**
 | Sat 3 Sep 2005 | [Trafik Live Feat Vadim](./2005-09-03-trafik-live-feat-vadim-13501.md) | Heat Nightclub |  |
 | Fri 9 Sep 2005 | [Pharmacy](./2005-09-09-pharmacy-13502.md) |  |  |
 | Sat 10 Sep 2005 | [beXta](./2005-09-10-bexta-12485.md) | Rise Nightclub | Club Night |
-| Sat 10 Sep 2005 | [CTRL](./2005-09-10-ctrl-13503.md) |  |  |
+| Sat 10 Sep 2005 | [CTRL](./2005-09-10-ctrl-13503.md) | Bluprint Nightclub |  |
 | Sat 10 Sep 2005 | [Mad Hatters](./2005-09-10-mad-hatters-13504.md) |  |  |
 | Fri 16 Sep 2005 | [BUGG'N](./2005-09-16-bugg-n-1438.md) | Metro City, Heat Nightclub | Club Show |
 | Fri 23 Sep 2005 | [Infusion live](./2005-09-23-infusion-live-13505.md) |  |  |
-| Sat 24 Sep 2005 | [Meltdown](./2005-09-24-meltdown-13506.md) |  |  |
+| Sat 24 Sep 2005 | [Meltdown](./2005-09-24-meltdown-13506.md) | Bluprint Nightclub |  |
 | Sun 25 Sep 2005 | [Ed Rush & Optical](./2005-09-25-ed-rush-optical-13508.md) | Rise Nightclub |  |
 | Sun 25 Sep 2005 | [Godspeed 2005](./2005-09-25-godspeed-2005-1440.md) | Metro City | Festival |
 | Sun 25 Sep 2005 | [Parklife 2005](./2005-09-25-parklife-2005-1531.md) | The Deen | Festival |
@@ -184,11 +184,11 @@ Total events: **227**
 | Fri 28 Oct 2005 | [Monster Mash](./2005-10-28-monster-mash-13519.md) | Heat Nightclub |  |
 | Sat 29 Oct 2005 | [Fat Freddys Drop](./2005-10-29-fat-freddys-drop-13521.md) |  |  |
 | Sat 29 Oct 2005 | [Fundamental 3 *All ages](./2005-10-29-fundamental-3-all-ages-13522.md) |  | All Ages (AA) |
-| Sat 29 Oct 2005 | [Hydrophonik](./2005-10-29-hydrophonik-13520.md) |  |  |
+| Sat 29 Oct 2005 | [Hydrophonik](./2005-10-29-hydrophonik-13520.md) | Bluprint Nightclub |  |
 | Fri 4 Nov 2005 | [Rogue DJs](./2005-11-04-rogue-djs-13523.md) |  |  |
 | Fri 11 Nov 2005 | [Raw Fusion Sound System](./2005-11-11-raw-fusion-sound-system-13524.md) | Ambar |  |
 | Fri 11 Nov 2005 | [Steve Hill presents Hard Trance Bootlegs 2005](./2005-11-11-steve-hill-presents-hard-trance-bootlegs-2005-12534.md) | Rise Nightclub | Club Night |
-| Sat 12 Nov 2005 | [Start:Select](./2005-11-12-start-select-13525.md) |  |  |
+| Sat 12 Nov 2005 | [Start:Select](./2005-11-12-start-select-13525.md) | Bluprint Nightclub |  |
 | Fri 18 Nov 2005 | [DJ Wag aka Yakooza - Global](./2005-11-18-dj-wag-aka-yakooza-global-12495.md) | Rise Nightclub | Club Night |
 | Fri 18 Nov 2005 | [DJXX](./2005-11-18-djxx-13526.md) |  |  |
 | Fri 18 Nov 2005 | [The Bake Off](./2005-11-18-the-bake-off-13527.md) | Ambar |  |

@@ -12,8 +12,7 @@ data_verified: false
 
 - **Date:** Saturday March 5th 2011
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13723/Dubstep_Invasion_Tour_feat._Kid_Kenobi.html
-https://web.archive.org/web/20110228031449/http://www.teknoscape.com.au/forums/archive/index.php/t-51729.html)
+- **Links:** [Source 1](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13723/Dubstep_Invasion_Tour_feat._Kid_Kenobi.html) · [Source 2](https://web.archive.org/web/20110228031449/http://www.teknoscape.com.au/forums/archive/index.php/t-51729.html)
 
 ## Event Details
 

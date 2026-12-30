@@ -10,6 +10,8 @@ data_verified: false
 
 # Serge Santiago & Steve Aoki
 
+![Serge Santiago & Steve Aoki](../../assets/events/13063.jpg)
+
 - **Date:** Friday November 23rd 2007
 - **Venue:** Capitol (393 Murray Street, Perth WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12175/Serge_Santiago__and__Steve_Aoki.html)

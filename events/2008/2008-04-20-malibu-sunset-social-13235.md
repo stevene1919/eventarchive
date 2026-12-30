@@ -3,12 +3,15 @@ id: 13235
 name: "Malibu Sunset Social"
 year: 2008
 date: "2008-04-20"
+venues:
+  - "The Oyster Bar"
 data_verified: false
 ---
 
 # Malibu Sunset Social
 
 - **Date:** Sunday April 20th 2008
+- **Venue:** The Oyster Bar (Port Beach, North Fremantle, WA 6159)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12357/Malibu_Sunset_Social.html)
 
 ## Event Details

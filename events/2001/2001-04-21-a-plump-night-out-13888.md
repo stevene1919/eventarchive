@@ -13,6 +13,8 @@ data_verified: false
 
 # A Plump Night Out
 
+![A Plump Night Out](../../assets/events/13888.jpg)
+
 - **Date:** Saturday April 21st 2001
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Ambar

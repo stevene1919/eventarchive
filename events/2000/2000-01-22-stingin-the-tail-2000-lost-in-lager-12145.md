@@ -7,6 +7,7 @@ event_type: "Club Night"
 venues:
   - "Private House (Lord St, Eden Hill)"
 promoters:
+  - "Beechboro Crew"
   - "TeKnoLoGy CoRpS"
 data_verified: false
 ---
@@ -17,7 +18,7 @@ data_verified: false
 
 - **Date:** Saturday January 22nd 2000 • 20:00 — 12:00 (+1)
 - **Venue:** Private House (Lord St, Eden Hill) (Lord Street, Eden Hill WA 6054)
-- **Promoters:** TeKnoLoGy CoRpS
+- **Promoters:** Beechboro Crew, TeKnoLoGy CoRpS
 - **Type:** Club Night
 - **Links:** [Source](https://hutchosravepage.com/review2000.htm)
 

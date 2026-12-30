@@ -7,6 +7,7 @@ venues:
   - "Gilkisons Dance Studio"
 promoters:
   - "Dominate"
+age_restriction: "18+"
 data_verified: false
 ---
 
@@ -17,6 +18,7 @@ data_verified: false
 - **Date:** Saturday April 6th 2013
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000)
 - **Promoters:** Dominate
+- **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20130418232009/http://www.teknoscape.com.au/event/dominate-pres-dj-hellraiser-melb-horror-dress-up-party/)
 
 ## Event Details
@@ -26,3 +28,9 @@ Cost: 15
 Organizer: Dominate Perth
 
 - Source: Teknoscape WordPress Calendar (2013-04-06)
+
+[Flyer] Horror Theme Dress Up Party featuring DJ Hellraiser (Melb) at Gilkison's Dance Studio, 45 Murray St. 10pm til late, 18+ ID required, 5 entry.
+
+## Lineup
+
+- **Hellraiser**

@@ -12,8 +12,7 @@ data_verified: false
 
 - **Date:** Sunday January 20th 2008 • 14:00
 - **Venue:** Uber Bar (774 Albany Highway, East Victoria Park, WA 6101)
-- **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12233/The_Sunday_Beatox.html
-https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12249/The_Sunday_Beatox.html)
+- **Links:** [Source 1](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12233/The_Sunday_Beatox.html) · [Source 2](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12249/The_Sunday_Beatox.html)
 
 ## Event Details
 

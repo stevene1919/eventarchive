@@ -14,6 +14,8 @@ data_verified: false
 
 # The Zilch M.o.S Club Nation Tour
 
+![The Zilch M.o.S Club Nation Tour](../../assets/events/14034.jpg)
+
 - **Date:** Saturday May 17th 2003
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003); The Globe Nightclub (393 Murray Street, Perth WA 6000)
 - **Promoters:** Delirium

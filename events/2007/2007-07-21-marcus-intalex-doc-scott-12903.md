@@ -12,6 +12,8 @@ data_verified: false
 
 # Marcus Intalex & Doc Scott
 
+![Marcus Intalex & Doc Scott](../../assets/events/12903.jpg)
+
 - **Date:** Saturday July 21st 2007 • 22:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Promoters:** Revolution

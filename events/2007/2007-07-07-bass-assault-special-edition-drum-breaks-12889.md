@@ -74,7 +74,7 @@ Joondalup
 ## Lineup
 
 - **Bad Robot**
+- **Beatslappaz**
 - **Mystique**
 - **Phetsta**
 - **ShockOne**
-- **Tha Beetslappaz**

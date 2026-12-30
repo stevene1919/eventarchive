@@ -22,8 +22,7 @@ data_verified: true
 - **Promoters:** TeKnoLoGy CoRpS, Vermin Crew
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source](http://hutchosravepage.com/review97.htm
-https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/past97.html)
+- **Links:** [Source 1](http://hutchosravepage.com/review97.htm) · [Source 2](https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/past97.html)
 
 ## Event Details
 

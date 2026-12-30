@@ -1,6 +1,6 @@
 ---
 id: 13122
-name: "Tonight Only feat. Malente and Kid Kenobi,"
+name: "Tonight Only feat. Malente and Kid Kenobi"
 year: 2008
 date: "2008-01-19"
 venues:
@@ -10,7 +10,7 @@ promoters:
 data_verified: false
 ---
 
-# Tonight Only feat. Malente and Kid Kenobi,
+# Tonight Only feat. Malente and Kid Kenobi
 
 - **Date:** Saturday January 19th 2008
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)

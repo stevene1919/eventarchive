@@ -10,6 +10,8 @@ data_verified: false
 
 # Nine: Broken Memories
 
+![Nine: Broken Memories](../../assets/events/12786.jpg)
+
 - **Date:** Friday February 23rd 2007 • 22:00
 - **Venue:** The Nine (234 William Street, Northbridge, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11784/Nine-_Broken_Memories.html)

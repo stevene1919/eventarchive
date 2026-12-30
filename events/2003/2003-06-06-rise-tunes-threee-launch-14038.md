@@ -13,6 +13,8 @@ data_verified: false
 
 # Rise Tunes Threee Launch
 
+![Rise Tunes Threee Launch](../../assets/events/14038.jpg)
+
 - **Date:** Friday June 6th 2003 • 21:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Promoters:** Rise Niteclub

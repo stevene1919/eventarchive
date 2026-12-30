@@ -22,7 +22,7 @@ data_verified: true
 - **Promoters:** Future Entertainment, Mellen Events
 - **Type:** Festival
 - **Age Restriction:** 18+
-- **Links:** [Official](https://web.archive.org/web/20090215204532/http://www.mellenevents.com:80/event/future_music_festival_2009) · [Facebook](https://www.facebook.com/pages/Subiaco-Australia/Mellen-Events/32282573623) · [Source 1](https://web.archive.org/web/20090302185927/http://www.teknoscape.com.au:80/eventguide/12766/Future_Music_Festival_2009.html) · [Source 2](https://www.thatfestivalsite.com/festival/Future%20Music%20Festival?year=2009&location=Wellington+Square%2C+Perth+WA)
+- **Links:** [Official](https://web.archive.org/web/20090215204532/http://www.mellenevents.com:80/event/future_music_festival_2009) · [Facebook](https://www.facebook.com/pages/Subiaco-Australia/Mellen-Events/32282573623) · [Source 1](https://web.archive.org/web/20090302185927/http://www.teknoscape.com.au:80/eventguide/12766/Future_Music_Festival_2009.html) · [Source 2](https://www.thatfestivalsite.com/festival/Future%20Music%20Festival?year=2009&location=Wellington+Square%2C+Perth+WA) · [Source 3](https://web.archive.org/web/20110222081121/http://www.mellenevents.com/event/future_music_festival_2009)
 
 ## Event Details
 

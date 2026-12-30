@@ -20,3 +20,9 @@ Featuring: Old Skool sets by Greg Packer, Simon Barwood & Rousa
 Venue: Rise
 
 - Source: Teknoscape eventguide #12157
+
+## Lineup
+
+- **Greg Packer**
+- **Rousa**
+- **Simon Barwood**

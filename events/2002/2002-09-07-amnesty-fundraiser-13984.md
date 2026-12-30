@@ -14,7 +14,7 @@ data_verified: false
 ![Amnesty Fundraiser](../../assets/events/13984.jpg)
 
 - **Date:** Saturday September 7th 2002
-- **Venue:** Marble Bar Nightclub
+- **Venue:** Marble Bar Nightclub (5 Short Street, Perth, WA 6000)
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100406030351/http://www.teknoscape.com.au/events/past02.html)
 

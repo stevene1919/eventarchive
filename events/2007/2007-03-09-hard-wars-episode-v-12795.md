@@ -10,6 +10,8 @@ data_verified: false
 
 # Hard Wars Episode V
 
+![Hard Wars Episode V](../../assets/events/12795.jpg)
+
 - **Date:** Friday March 9th 2007 • 22:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11795/Hard_Wars_Episode_V.html)

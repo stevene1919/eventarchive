@@ -3,12 +3,15 @@ id: 13801
 name: "DJ Relief 3 - REACTIVATE"
 year: 2010
 date: "2010-09-25"
+venues:
+  - "The Claremont Hotel"
 data_verified: false
 ---
 
 # DJ Relief 3 - REACTIVATE
 
 - **Date:** Saturday September 25th 2010 • 19:30 — 00:30 (+1)
+- **Venue:** The Claremont Hotel (1 Bay View Terrace, Claremont, WA 6010)
 - **Links:** [Source](https://web.archive.org/web/20100826030755/http://www.teknoscape.com.au/eventguide/13555/DJ_Relief_3_-_REACTIVATE.html)
 
 ## Event Details

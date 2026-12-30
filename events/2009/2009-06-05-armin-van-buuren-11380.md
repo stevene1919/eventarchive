@@ -21,7 +21,7 @@ data_verified: true
 - **Promoters:** Mellen Events
 - **Type:** Club Show
 - **Age Restriction:** 18+
-- **Links:** [Official](https://web.archive.org/web/20090611040632/http://www.mellenevents.com:80/event/armin_van_buuren)
+- **Links:** [Official](https://web.archive.org/web/20090611040632/http://www.mellenevents.com:80/event/armin_van_buuren) · [Source](https://web.archive.org/web/20110222080847/http://www.mellenevents.com/event/armin_van_buuren)
 
 ## Event Details
 

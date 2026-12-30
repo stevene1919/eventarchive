@@ -40,6 +40,7 @@ all this in a scarily suitable space, tricked out with overpowering visuals, ter
 ## Lineup
 
 - **8-Ball**
+- **Beatslappaz**
 - **Deph One**
 - **James DXU**
 - **Max-a-billion**
@@ -50,6 +51,5 @@ all this in a scarily suitable space, tricked out with overpowering visuals, ter
 - **Rawhyde**
 - **Rommel**
 - **Teschnik**
-- **Tha Beetslappaz**
 - **The Resonance**
 - **Turbine 37**

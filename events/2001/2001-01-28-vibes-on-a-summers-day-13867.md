@@ -13,6 +13,8 @@ data_verified: false
 
 # Vibes on a Summers Day
 
+![Vibes on a Summers Day](../../assets/events/13867.jpg)
+
 - **Date:** Sunday January 28th 2001
 - **Venue:** Belvoir Amphitheatre (1177 Great Northern Highway, Upper Swan WA 6069)
 - **Promoters:** Offworld

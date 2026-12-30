@@ -11,6 +11,8 @@ data_verified: false
 
 # Ministry of Sound : The Chillout Sessions
 
+![Ministry of Sound : The Chillout Sessions](../../assets/events/14013.jpg)
+
 - **Date:** Saturday March 1st 2003
 - **Venue:** Mounts Bay Sailing Club (10 Australia II Drive, Crawley, WA 6009)
 - **Age Restriction:** 18+

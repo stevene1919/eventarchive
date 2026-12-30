@@ -13,6 +13,8 @@ data_verified: false
 
 # Renaissance - Everybody Tour
 
+![Renaissance - Everybody Tour](../../assets/events/14064.jpg)
+
 - **Date:** Friday November 21st 2003
 - **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000)
 - **Promoters:** Mellen Events

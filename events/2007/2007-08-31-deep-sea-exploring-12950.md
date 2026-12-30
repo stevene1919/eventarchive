@@ -20,3 +20,9 @@ Featuring: nathan harbs, scotty zee tony lopez & a school of djs
 Venue: geisha bar
 
 - Source: Teknoscape eventguide #12021
+
+## Lineup
+
+- **Nathan Harbs**
+- **Scotty Zee**
+- **Tony Lopez**

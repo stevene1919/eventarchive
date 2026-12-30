@@ -13,6 +13,8 @@ data_verified: false
 
 # Trancemit vs. Ghetto Electro
 
+![Trancemit vs. Ghetto Electro](../../assets/events/14046.jpg)
+
 - **Date:** Friday August 8th 2003
 - **Venue:** The Big Apple Nightclub (237 Hay Street, East Perth WA 6004)
 - **Promoters:** EcKo

@@ -1,6 +1,6 @@
 # Events — 2013
 
-Total events: **65**
+Total events: **67**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -12,6 +12,8 @@ Total events: **65**
 | Fri 25 Jan 2013 | [Boomtick pres SASHA](./2013-01-25-boomtick-pres-sasha-14272.md) |  |  |
 | Fri 25 Jan 2013 | [Fresh Produce: Chicks In Kicks Edition](./2013-01-25-fresh-produce-chicks-in-kicks-edition-14273.md) |  |  |
 | Wed 30 Jan 2013 | [Tick Tock + Boomtick pres PROXY [RUSSIA]](./2013-01-30-tick-tock-boomtick-pres-proxy-russia-14274.md) |  |  |
+| Sat 9 Feb 2013 | [St Jerome's Laneway Festival](./2013-02-09-st-jerome-s-laneway-festival-14350.md) |  |  |
+| Sun 17 Feb 2013 | [Judgement Sundays presents. Judge Jules, Sean Tyas & Technikal / Technikore](./2013-02-17-judgement-sundays-presents-judge-jules-sean-tyas-technikal-technikore-14351.md) | The Court Hotel |  |
 | Fri 1 Mar 2013 | [District – First Birthday](./2013-03-01-district-first-birthday-14275.md) |  |  |
 | Sat 2 Mar 2013 | [Pure Old Skool III](./2013-03-02-pure-old-skool-iii-254.md) | Rosemount Hotel | Club Night |
 | Sun 3 Mar 2013 | [Future Music Festival 2013](./2013-03-03-future-music-festival-2013-105.md) | Arena Joondalup | Festival |
@@ -49,7 +51,7 @@ Total events: **65**
 | Sat 18 May 2013 | [Inhibit presents DELTA HEAVY (UK)](./2013-05-18-inhibit-presents-delta-heavy-uk-1512.md) | Villa Nightclub | Club Night |
 | Sat 1 Jun 2013 | [Mixmash Label Night ft OLIVER TWIZT and UBERJAK’D](./2013-06-01-mixmash-label-night-ft-oliver-twizt-and-uberjak-d-14286.md) |  |  |
 | Sun 2 Jun 2013 | [Back 2 the 90's Feat TECHNOTRONIC](./2013-06-02-back-2-the-90-s-feat-technotronic-242.md) | Gilkisons Dance Studio | Club Night |
-| Sun 2 Jun 2013 | [Boomtick pres TOMMY TRASH](./2013-06-02-boomtick-pres-tommy-trash-14201.md) |  |  |
+| Sun 2 Jun 2013 | [Boomtick pres TOMMY TRASH](./2013-06-02-boomtick-pres-tommy-trash-14201.md) | Parker Nightclub |  |
 | Sun 2 Jun 2013 | [Dash Berlin](./2013-06-02-dash-berlin-11385.md) | Metro City | Tour |
 | Fri 7 Jun 2013 | [Boomtick pres. JOHN DIGWEED](./2013-06-07-boomtick-pres-john-digweed-14287.md) |  |  |
 | Sat 8 Jun 2013 | [Boomtick pres JACK BEATS](./2013-06-08-boomtick-pres-jack-beats-14288.md) |  |  |

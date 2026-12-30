@@ -12,6 +12,8 @@ data_verified: false
 
 # Klute The Emperors New Clothes Tour
 
+![Klute The Emperors New Clothes Tour](../../assets/events/12967.jpg)
+
 - **Date:** Saturday September 15th 2007 • 21:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Promoters:** Revolution

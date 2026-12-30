@@ -14,6 +14,8 @@ data_verified: true
 
 # Loaded Dice Presents: Bass Session
 
+![Loaded Dice Presents: Bass Session](../../assets/events/1489.jpg)
+
 - **Date:** Sunday June 3rd 2007 • 18:00 — 02:00 (+1)
 - **Venue:** The Deen (90 Aberdeen Street, Northbridge, WA 6003)
 - **Promoters:** Loaded Dice
@@ -59,3 +61,10 @@ www.myspace.com/repriseagency
 - **Diamond D**
 - **Signal Drivers**
 - **State Of Mind**
+
+<details>
+<summary><strong>Additional Flyers & Media (1)</strong></summary>
+
+![flyer](../../assets/events/1489_2.jpg)
+
+</details>

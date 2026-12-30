@@ -13,6 +13,8 @@ data_verified: false
 
 # Omega: Resolution
 
+![Omega: Resolution](../../assets/events/14049.jpg)
+
 - **Date:** Saturday September 13th 2003
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Omega

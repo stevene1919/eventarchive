@@ -20,3 +20,10 @@ Featuring: Signal Drivers, Micah, Karl Sav, Tha Beatslappaz,
 Venue: Ambar
 
 - Source: Teknoscape eventguide #11935
+
+## Lineup
+
+- **Beatslappaz**
+- **Karlsav**
+- **Micah**
+- **Signal Drivers**

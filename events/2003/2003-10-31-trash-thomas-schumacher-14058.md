@@ -11,6 +11,8 @@ data_verified: false
 
 # Trash Thomas Schumacher
 
+![Trash Thomas Schumacher](../../assets/events/14058.jpg)
+
 - **Date:** Friday October 31st 2003
 - **Venue:** The Big Apple Nightclub (237 Hay Street, East Perth WA 6004)
 - **Age Restriction:** 18+

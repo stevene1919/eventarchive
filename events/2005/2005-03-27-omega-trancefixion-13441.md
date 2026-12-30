@@ -12,8 +12,7 @@ data_verified: false
 
 - **Date:** Sunday March 27th 2005 • 21:00
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11218/Omega-_Trancefixion_-_27_Mar.html
-https://web.archive.org/web/20050722021605/http://www.teknoscape.com.au/forums/archive/index.php/t-18677.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11218/Omega-_Trancefixion_-_27_Mar.html) · [Source 2](https://web.archive.org/web/20050722021605/http://www.teknoscape.com.au/forums/archive/index.php/t-18677.html)
 
 ## Event Details
 

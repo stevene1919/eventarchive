@@ -5,6 +5,8 @@ year: 2008
 date: "2008-05-31"
 venues:
   - "Rise Nightclub"
+promoters:
+  - "Rise Niteclub"
 data_verified: false
 ---
 
@@ -14,6 +16,7 @@ data_verified: false
 
 - **Date:** Saturday May 31st 2008 • 22:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
+- **Promoters:** Rise Niteclub
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12399/M.I.K.E._Push_and_Marcus_Schossow.html)
 
 ## Event Details

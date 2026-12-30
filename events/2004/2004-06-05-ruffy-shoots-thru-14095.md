@@ -13,6 +13,8 @@ data_verified: false
 
 # Ruffy Shoots Thru
 
+![Ruffy Shoots Thru](../../assets/events/14095.jpg)
+
 - **Date:** Saturday June 5th 2004
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Trafik

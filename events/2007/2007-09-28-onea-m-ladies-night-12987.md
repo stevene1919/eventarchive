@@ -20,3 +20,11 @@ Featuring: Niuniu (China), Carla, Mali, Mono Lisa, Sista Massive
 Venue: Heat Nightclub, Northbridge
 
 - Source: Teknoscape eventguide #12071
+
+## Lineup
+
+- **Carla**
+- **Mali**
+- **Mono Lisa**
+- **Niuniu**
+- **Sistamassive**

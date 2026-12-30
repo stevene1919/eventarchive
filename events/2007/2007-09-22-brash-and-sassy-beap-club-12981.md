@@ -10,6 +10,8 @@ data_verified: false
 
 # Brash and Sassy | BEAP Club
 
+![Brash and Sassy | BEAP Club](../../assets/events/12981.jpg)
+
 - **Date:** Saturday September 22nd 2007
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12061/Brash_and_Sassy_|_BEAP_Club.html)

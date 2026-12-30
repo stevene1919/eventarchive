@@ -20,8 +20,7 @@ data_verified: false
 - **Promoters:** Rise Niteclub
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html
-https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11310/Global_Panic_vs_Masif_-_29_Jul.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html) · [Source 2](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11310/Global_Panic_vs_Masif_-_29_Jul.html)
 
 ## Event Details
 

@@ -43,3 +43,7 @@ Boomtick
 DJs
 
 - Source: Teknoscape eventguide #12078
+
+## Lineup
+
+- **Bourgeois Bogan DJs**

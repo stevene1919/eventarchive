@@ -20,3 +20,9 @@ Featuring: Fdel (LIVE), Selekt, Charlie Bucket + More
 Venue: Rosemount Hotel
 
 - Source: Teknoscape eventguide #12012
+
+## Lineup
+
+- **Charlie Bucket**
+- **Fdel**
+- **Selekt**

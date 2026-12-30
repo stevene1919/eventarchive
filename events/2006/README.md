@@ -60,7 +60,7 @@ Total events: **265**
 | Sat 8 Apr 2006 | [Return to Ibiza - Ibiza Beach Party Part II](./2006-04-08-return-to-ibiza-ibiza-beach-party-part-ii-12507.md) | Rise Nightclub | Club Night |
 | Thu 13 Apr 2006 | [Resurrection (Easter Thursday 2006)](./2006-04-13-resurrection-easter-thursday-2006-12523.md) | Rise Nightclub | Club Night |
 | Thu 13 Apr 2006 | [Trance Sessions 01](./2006-04-13-trance-sessions-01-12582.md) | The Church Nightclub |  |
-| Sat 15 Apr 2006 | [Jigsaw Chillout Sundowner](./2006-04-15-jigsaw-chillout-sundowner-12583.md) |  |  |
+| Sat 15 Apr 2006 | [Jigsaw Chillout Sundowner](./2006-04-15-jigsaw-chillout-sundowner-12583.md) | Luxe Bar |  |
 | Sat 15 Apr 2006 | [Warp Brothers](./2006-04-15-warp-brothers-12547.md) | Rise Nightclub | Club Night |
 | Sun 16 Apr 2006 | [Diz'play feat. Pendulum](./2006-04-16-diz-play-feat-pendulum-75.md) | Metro City | Club Night |
 | Sun 16 Apr 2006 | [innercity](./2006-04-16-innercity-74.md) | The Deen | Festival |
@@ -99,7 +99,7 @@ Total events: **265**
 | Fri 26 May 2006 | [Brett Johnson](./2006-05-26-brett-johnson-12608.md) | Geisha Nightclub |  |
 | Fri 26 May 2006 | [Groove Terminator (Central Station 30 Years - The House Years)](./2006-05-26-groove-terminator-central-station-30-years-the-house-years-12496.md) | Rise Nightclub | Club Night |
 | Fri 26 May 2006 | [One AM](./2006-05-26-one-am-12607.md) | Metro City |  |
-| Fri 26 May 2006 | [Soulsides](./2006-05-26-soulsides-12606.md) |  |  |
+| Fri 26 May 2006 | [Soulsides](./2006-05-26-soulsides-12606.md) | Leederville Hotel |  |
 | Sat 27 May 2006 | [Minimal X-Posure](./2006-05-27-minimal-x-posure-12609.md) | Velvet Lounge |  |
 | Fri 2 Jun 2006 | [Dubwize](./2006-06-02-dubwize-12610.md) | Ambar |  |
 | Fri 2 Jun 2006 | [Jigsaw Closing Party](./2006-06-02-jigsaw-closing-party-12612.md) |  |  |
@@ -159,7 +159,7 @@ Total events: **265**
 | Fri 25 Aug 2006 | [Destination? Dopamine](./2006-08-25-destination-dopamine-12653.md) | Ambar |  |
 | Fri 25 Aug 2006 | [Hoffmans](./2006-08-25-hoffmans-12654.md) | Heat Nightclub |  |
 | Fri 25 Aug 2006 | [Peewee Ferris](./2006-08-25-peewee-ferris-12652.md) | Rise Nightclub |  |
-| Fri 1 Sep 2006 | [Switch](./2006-09-01-switch-12656.md) |  |  |
+| Fri 1 Sep 2006 | [Switch](./2006-09-01-switch-12656.md) | Calibre Nightclub |  |
 | Fri 1 Sep 2006 | [Vicious Cuts Vol 3](./2006-09-01-vicious-cuts-vol-3-12655.md) | The Harbourside |  |
 | Sat 2 Sep 2006 | [Dj Randall](./2006-09-02-dj-randall-12658.md) | Hyde Park Hotel |  |
 | Sat 2 Sep 2006 | [Meat Katie](./2006-09-02-meat-katie-12657.md) | Ambar |  |
@@ -175,7 +175,7 @@ Total events: **265**
 | Thu 21 Sep 2006 | [Hilltop Hoods (Freo)](./2006-09-21-hilltop-hoods-freo-12667.md) | Metropolis Fremantle |  |
 | Fri 22 Sep 2006 | [Destination? Dance Electric](./2006-09-22-destination-dance-electric-12671.md) | Ambar |  |
 | Fri 22 Sep 2006 | [Hilltop Hoods (Perth)](./2006-09-22-hilltop-hoods-perth-12668.md) | Capitol |  |
-| Fri 22 Sep 2006 | [Parliament Funkadelic Fest](./2006-09-22-parliament-funkadelic-fest-12670.md) |  |  |
+| Fri 22 Sep 2006 | [Parliament Funkadelic Fest](./2006-09-22-parliament-funkadelic-fest-12670.md) | Leederville Hotel |  |
 | Fri 22 Sep 2006 | [Robot Disproportionate](./2006-09-22-robot-disproportionate-12669.md) | Geisha Nightclub |  |
 | Sat 23 Sep 2006 | [DJ Fierce](./2006-09-23-dj-fierce-12673.md) | Rosemount Hotel |  |
 | Sat 23 Sep 2006 | [Stress Level & TC1](./2006-09-23-stress-level-tc1-12672.md) | Rise Nightclub |  |
@@ -193,7 +193,7 @@ Total events: **265**
 | Fri 6 Oct 2006 | [Matty B](./2006-10-06-matty-b-12681.md) | Rosemount Hotel |  |
 | Fri 6 Oct 2006 | [Skool Disco](./2006-10-06-skool-disco-12683.md) | Metro City |  |
 | Sat 7 Oct 2006 | [Fabio](./2006-10-07-fabio-12685.md) | Rise Nightclub |  |
-| Sat 7 Oct 2006 | [Phace](./2006-10-07-phace-12684.md) |  |  |
+| Sat 7 Oct 2006 | [Phace](./2006-10-07-phace-12684.md) | Leederville Hotel |  |
 | Fri 13 Oct 2006 | [Craze, Brocky & MC Armani](./2006-10-13-craze-brocky-mc-armani-12686.md) | Metro City |  |
 | Fri 13 Oct 2006 | [DJ Andy J](./2006-10-13-dj-andy-j-12687.md) | The Harbourside |  |
 | Sat 14 Oct 2006 | [Æon Blue](./2006-10-14-on-blue-12689.md) | Leederville Hotel |  |
@@ -201,7 +201,7 @@ Total events: **265**
 | Fri 20 Oct 2006 | [Destination? Dirty Laundry](./2006-10-20-destination-dirty-laundry-12691.md) | Ambar |  |
 | Fri 20 Oct 2006 | [Disco](./2006-10-20-disco-12690.md) | Geisha Nightclub |  |
 | Fri 20 Oct 2006 | [DJ Goodwill](./2006-10-20-dj-goodwill-12692.md) |  |  |
-| Fri 20 Oct 2006 | [Spring in Sao Paulo](./2006-10-20-spring-in-sao-paulo-12693.md) |  |  |
+| Fri 20 Oct 2006 | [Spring in Sao Paulo](./2006-10-20-spring-in-sao-paulo-12693.md) | Luxe Bar |  |
 | Sat 21 Oct 2006 | [DJ Zinc](./2006-10-21-dj-zinc-81.md) | Heat Nightclub | Club Night |
 | Fri 27 Oct 2006 | [Bad Robot Showcase](./2006-10-27-bad-robot-showcase-12694.md) | The Nine |  |
 | Fri 27 Oct 2006 | [MoS Annual 2006](./2006-10-27-mos-annual-2006-82.md) | Metro City, Old Berlin | Tour |
@@ -223,7 +223,7 @@ Total events: **265**
 | Sat 25 Nov 2006 | [Keep It Kom'in](./2006-11-25-keep-it-kom-in-12708.md) | Geisha Nightclub |  |
 | Sat 25 Nov 2006 | [Q45](./2006-11-25-q45-12709.md) | Ambar |  |
 | Sun 26 Nov 2006 | [Renaissance Summer Picnic](./2006-11-26-renaissance-summer-picnic-83.md) | Belvoir Amphitheatre | Festival |
-| Sun 26 Nov 2006 | [Super Sunday Summer Session](./2006-11-26-super-sunday-summer-session-12711.md) |  |  |
+| Sun 26 Nov 2006 | [Super Sunday Summer Session](./2006-11-26-super-sunday-summer-session-12711.md) | Durty Nelly's |  |
 | Sun 26 Nov 2006 | [Swedish House Mafia](./2006-11-26-swedish-house-mafia-12710.md) | The Harbourside |  |
 | Fri 1 Dec 2006 | [Ben Watt](./2006-12-01-ben-watt-12713.md) | Ambar |  |
 | Fri 1 Dec 2006 | [Broken Home](./2006-12-01-broken-home-12712.md) | Geisha Nightclub |  |
@@ -237,7 +237,7 @@ Total events: **265**
 | Fri 8 Dec 2006 | [Hard Trance Anthems](./2006-12-08-hard-trance-anthems-12721.md) | Rise Nightclub |  |
 | Fri 8 Dec 2006 | [Kink Vol2 CD tour](./2006-12-08-kink-vol2-cd-tour-12720.md) | Ambar |  |
 | Sat 9 Dec 2006 | [Conspiracy Theory](./2006-12-09-conspiracy-theory-12723.md) | Leederville Hotel |  |
-| Sat 9 Dec 2006 | [Evil As Feck Round 1](./2006-12-09-evil-as-feck-round-1-12725.md) |  |  |
+| Sat 9 Dec 2006 | [Evil As Feck Round 1](./2006-12-09-evil-as-feck-round-1-12725.md) | Durty Nelly's |  |
 | Sat 9 Dec 2006 | [Rise 7th Birthday](./2006-12-09-rise-7th-birthday-12724.md) | Rise Nightclub |  |
 | Sat 9 Dec 2006 | [US House Tribute](./2006-12-09-us-house-tribute-12722.md) | Geisha Nightclub |  |
 | Fri 15 Dec 2006 | [Destination? Third Birthday](./2006-12-15-destination-third-birthday-12728.md) | Ambar |  |
@@ -246,7 +246,7 @@ Total events: **265**
 | Fri 15 Dec 2006 | [Scot Project](./2006-12-15-scot-project-12727.md) | Rise Nightclub |  |
 | Fri 15 Dec 2006 | [Therapy Sessions: Limewax](./2006-12-15-therapy-sessions-limewax-94.md) | The Nine | Tour |
 | Fri 15 Dec 2006 | [Tranceport](./2006-12-15-tranceport-12726.md) | The Church Nightclub |  |
-| Sat 16 Dec 2006 | [Ellemental](./2006-12-16-ellemental-12731.md) |  |  |
+| Sat 16 Dec 2006 | [Ellemental](./2006-12-16-ellemental-12731.md) | Odyssey Superclub |  |
 | Sat 16 Dec 2006 | [Revolution Rewind (1994-2000)](./2006-12-16-revolution-rewind-1994-2000-12732.md) | Rise Nightclub |  |
 | Fri 22 Dec 2006 | [Potbelleez](./2006-12-22-potbelleez-12734.md) | The Harbourside |  |
 | Fri 22 Dec 2006 | [Warp Brothers](./2006-12-22-warp-brothers-12733.md) | Rise Nightclub |  |
@@ -260,7 +260,7 @@ Total events: **265**
 | Fri 29 Dec 2006 | [Breakfest Down South](./2006-12-29-breakfest-down-south-12740.md) |  |  |
 | Fri 29 Dec 2006 | [Kaskade](./2006-12-29-kaskade-12742.md) | Ambar |  |
 | Fri 29 Dec 2006 | [Sarah Main](./2006-12-29-sarah-main-12743.md) | The Harbourside |  |
-| Sat 30 Dec 2006 | [Roy Davis](./2006-12-30-roy-davis-12744.md) |  |  |
+| Sat 30 Dec 2006 | [Roy Davis](./2006-12-30-roy-davis-12744.md) | Cottesloe Beach Hotel |  |
 | Sun 31 Dec 2006 | [007 Breaks NYE](./2006-12-31-007-breaks-nye-12749.md) |  |  |
 | Sun 31 Dec 2006 | [2007 Bring It On](./2006-12-31-2007-bring-it-on-12746.md) | Rise Nightclub |  |
 | Sun 31 Dec 2006 | [Battle of the Brands](./2006-12-31-battle-of-the-brands-12747.md) | Ambar |  |
@@ -268,4 +268,4 @@ Total events: **265**
 | Sun 31 Dec 2006 | [Never Say Never](./2006-12-31-never-say-never-12751.md) | The Harbourside |  |
 | Sun 31 Dec 2006 | [Pendulum Live (NYE 2006)](./2006-12-31-pendulum-live-nye-2006-84.md) | Belvoir Amphitheatre | Festival |
 | Sun 31 Dec 2006 | [Sunrise *All ages*](./2006-12-31-sunrise-all-ages-12748.md) |  | All Ages (AA) |
-| Sun 31 Dec 2006 | [The Beach Suite](./2006-12-31-the-beach-suite-12750.md) |  |  |
+| Sun 31 Dec 2006 | [The Beach Suite](./2006-12-31-the-beach-suite-12750.md) | The Oyster Bar |  |

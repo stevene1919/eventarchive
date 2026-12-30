@@ -20,3 +20,10 @@ Featuring: Gospel superstars, Diistortion, Taxman, Heretik, D-Vo
 Venue: Heat Nightclub
 
 - Source: Teknoscape eventguide #11944
+
+## Lineup
+
+- **Devo**
+- **Diistortion**
+- **Heretik**
+- **Taxman**

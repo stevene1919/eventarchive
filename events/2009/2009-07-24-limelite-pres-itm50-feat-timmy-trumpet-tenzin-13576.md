@@ -15,7 +15,7 @@ data_verified: false
 
 ![Limelite Pres. ITM50 Feat. Timmy Trumpet & Tenzin](../../assets/events/13576.jpg)
 
-- **Date:** Friday July 24th 2009
+- **Date:** Friday July 24th 2009 • 21:30
 - **Venue:** Metropolis Fremantle (58 South Terrace, Fremantle, WA 6160)
 - **Promoters:** Limelite, inthemix.com.au
 - **Links:** [Source](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12949/Limelite_Pres._ITM50_Feat._Timmy_Trumpet__and__Tenzin.html)
@@ -42,5 +42,7 @@ He remains one of Limelite’s favorite sons and drops into town with the now in
 
 ## Lineup
 
+- **Mel Bee**
 - **Tenzin**
 - **Timmy Trumpet**
+- **Zelimir**

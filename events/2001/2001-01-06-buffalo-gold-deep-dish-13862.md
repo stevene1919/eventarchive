@@ -11,7 +11,7 @@ data_verified: false
 
 # Buffalo Gold Deep Dish
 
-![Buffalo Gold Deep Dish](../../assets/events/13862.gif)
+![Buffalo Gold Deep Dish](../../assets/events/13862.jpg)
 
 - **Date:** Saturday January 6th 2001
 - **Venue:** Leederville Hotel (742 Newcastle Street, Leederville, WA 6007)

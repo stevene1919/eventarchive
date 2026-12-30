@@ -6,6 +6,8 @@ date: "1998-06-05"
 event_type: "Tour"
 venues:
   - "The Jackal Nightclub"
+promoters:
+  - "Agentmad"
 age_restriction: "18+"
 data_verified: true
 ---
@@ -16,10 +18,10 @@ data_verified: true
 
 - **Date:** Friday June 5th 1998
 - **Venue:** The Jackal Nightclub (230 William Street, Northbridge, WA 6003)
+- **Promoters:** Agentmad
 - **Type:** Tour
 - **Age Restriction:** 18+
-- **Links:** [Source](http://hutchosravepage.com/review98.htm
-https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
+- **Links:** [Source 1](http://hutchosravepage.com/review98.htm) · [Source 2](https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 

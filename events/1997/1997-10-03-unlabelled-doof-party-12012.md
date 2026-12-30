@@ -14,8 +14,7 @@ data_verified: true
 - **Date:** Friday October 3rd 1997 • 22:00
 - **Venue:** Victoria Hall (179 High Street, Fremantle, WA 6160)
 - **Type:** Doof
-- **Links:** [Source](http://hutchosravepage.com/review97.htm
-https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/past97.html)
+- **Links:** [Source 1](http://hutchosravepage.com/review97.htm) · [Source 2](https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/past97.html)
 
 ## Event Details
 

@@ -3,14 +3,16 @@ id: 13824
 name: "RHYTHMATISM9 :: LORN [Brainfeeder]"
 year: 2011
 date: "2011-02-25"
+venues:
+  - "The Bird"
 data_verified: false
 ---
 
 # RHYTHMATISM9 :: LORN [Brainfeeder]
 
 - **Date:** Friday February 25th 2011
-- **Links:** [Source](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13727/RHYTHMATISM9_--_LORN_[Brainfeeder].html
-https://web.archive.org/web/20110228031134/http://www.teknoscape.com.au/forums/archive/index.php/t-51792.html)
+- **Venue:** The Bird (181 William Street, Northbridge, WA 6003)
+- **Links:** [Source 1](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13727/RHYTHMATISM9_--_LORN_[Brainfeeder].html) · [Source 2](https://web.archive.org/web/20110228031134/http://www.teknoscape.com.au/forums/archive/index.php/t-51792.html)
 
 ## Event Details
 

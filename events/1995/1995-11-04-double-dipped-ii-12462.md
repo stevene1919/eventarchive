@@ -8,8 +8,7 @@ data_verified: false
 
 # Double Dipped II
 
-- **Links:** [Source](https://web.archive.org/web/20060915062917/http://www.teknoscape.com.au/eventguide/11136/Double_Dipped_II.html
-https://web.archive.org/web/20100609175938/http://www.teknoscape.com.au/events/past95.html)
+- **Links:** [Source 1](https://web.archive.org/web/20060915062917/http://www.teknoscape.com.au/eventguide/11136/Double_Dipped_II.html) · [Source 2](https://web.archive.org/web/20100609175938/http://www.teknoscape.com.au/events/past95.html)
 
 ## Event Details
 

@@ -14,6 +14,8 @@ data_verified: false
 
 # Perfecto Australian Tour 2000
 
+![Perfecto Australian Tour 2000](../../assets/events/12293.jpg)
+
 - **Date:** Friday November 3rd 2000
 - **Venue:** Metropolis Concert Club (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Future Entertainment

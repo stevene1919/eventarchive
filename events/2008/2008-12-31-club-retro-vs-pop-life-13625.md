@@ -11,7 +11,7 @@ data_verified: false
 # Club Retro vs Pop Life
 
 - **Date:** Wednesday December 31st 2008
-- **Venue:** Mint Nightclub
+- **Venue:** Mint Nightclub (12 Lake Street, Northbridge, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20081216103637/http://www.teknoscape.com.au/eventguide/12677/Club_Retro_vs_Pop_Life.html)
 
 ## Event Details

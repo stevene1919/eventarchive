@@ -11,6 +11,8 @@ data_verified: false
 
 # Moo Fest After Party
 
+![Moo Fest After Party](../../assets/events/13948.jpg)
+
 - **Date:** Sunday April 28th 2002 • 06:00 — 13:00
 - **Venue:** Grosvenor Performance Arena (Corner of Hill Street & Hay Street, Perth WA 6000)
 - **Age Restriction:** 18+

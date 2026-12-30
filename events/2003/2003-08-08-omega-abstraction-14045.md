@@ -16,7 +16,7 @@ data_verified: false
 ![Omega: Abstraction](../../assets/events/14045.jpg)
 
 - **Date:** Friday August 8th 2003
-- **Venue:** Marble Bar Nightclub
+- **Venue:** Marble Bar Nightclub (5 Short Street, Perth, WA 6000)
 - **Promoters:** OeP
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100405232352/http://www.teknoscape.com.au/events/past03.html)

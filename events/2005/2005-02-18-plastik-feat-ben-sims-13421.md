@@ -14,8 +14,7 @@ data_verified: false
 
 - **Date:** Friday February 18th 2005 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11172/Plastik_feat_BEN_SIMS_-_18_Feb.html
-https://web.archive.org/web/20050718092301/http://www.teknoscape.com.au/forums/archive/index.php/t-17686.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11172/Plastik_feat_BEN_SIMS_-_18_Feb.html) · [Source 2](https://web.archive.org/web/20050718092301/http://www.teknoscape.com.au/forums/archive/index.php/t-17686.html)
 
 ## Event Details
 

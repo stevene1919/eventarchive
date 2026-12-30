@@ -3,13 +3,18 @@ id: 14100
 name: "Seduktion House"
 year: 2004
 date: "2004-07-07"
+venues:
+  - "Bluprint Nightclub"
 age_restriction: "18+"
 data_verified: false
 ---
 
 # Seduktion House
 
+![Seduktion House](../../assets/events/14100.jpg)
+
 - **Date:** Wednesday July 7th 2004
+- **Venue:** Bluprint Nightclub (10/5 Aberdeen Street, East Perth, WA 6004)
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100519124642/http://www.teknoscape.com.au/events/past.html)
 

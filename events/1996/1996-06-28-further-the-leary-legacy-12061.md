@@ -15,8 +15,7 @@ data_verified: true
 
 - **Promoters:** EMAS
 - **Type:** Warehouse Party
-- **Links:** [Source](https://perthmusic.com/dance?year=1996
-https://web.archive.org/web/20100609175944/http://www.teknoscape.com.au/events/past96.html)
+- **Links:** [Source 1](https://perthmusic.com/dance?year=1996) · [Source 2](https://web.archive.org/web/20100609175944/http://www.teknoscape.com.au/events/past96.html)
 
 ## Event Details
 
@@ -31,6 +30,8 @@ Further... The Leary Legacy — Friday 28 June 1996
 EMAS rave. Live: Sensory Overload, CSU; DJs: Dan the Man, Tom C, KL, Crank | Tickets: $20
 
 - Source: Teknoscape past96 archive
+
+[Flyer back] Alcohol-free EMAS tribute night (sponsored by Central Station, Jolt Cola, RTR-FM, UWA Guild of Undergraduates). Tickets: 0 members / 5 general public.
 
 ## Lineup
 

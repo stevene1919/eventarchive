@@ -20,8 +20,7 @@ data_verified: true
 - **Venue:** Hellenic Club of WA (75 Stirling Street, Perth, WA 6000)
 - **Promoters:** Light, Sound, Dance Productions, Universal Vision
 - **Type:** Club Night
-- **Links:** [Source](http://hutchosravepage.com/review97.htm
-https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/past97.html)
+- **Links:** [Source 1](http://hutchosravepage.com/review97.htm) · [Source 2](https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/past97.html)
 
 ## Event Details
 

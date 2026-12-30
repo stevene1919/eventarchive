@@ -3,13 +3,16 @@ id: 13485
 name: "Japan 4 vs Nyquist Freqs"
 year: 2005
 date: "2005-07-16"
+venues:
+  - "Ambar"
 data_verified: false
 ---
 
 # Japan 4 vs Nyquist Freqs
 
 - **Date:** Saturday July 16th 2005
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11298/Japan_4_vs_Nyquist_Freqs_-_16_Jul.html)
+- **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11298/Japan_4_vs_Nyquist_Freqs_-_16_Jul.html) · [Source 2](http://www.teknoscape.com.au/forums/archive/index.php/t-20788.html)
 
 ## Event Details
 

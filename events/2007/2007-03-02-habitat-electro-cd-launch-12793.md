@@ -10,6 +10,8 @@ data_verified: false
 
 # Habitat Electro CD launch
 
+![Habitat Electro CD launch](../../assets/events/12793.jpg)
+
 - **Date:** Friday March 2nd 2007
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11804/Habitat_Electro_CD_launch.html)

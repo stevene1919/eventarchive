@@ -20,3 +20,7 @@ Featuring: Aquasky & Ambar's Breakbeat Elite
 Venue: Ambar
 
 - Source: Teknoscape eventguide #12039
+
+## Lineup
+
+- **Aquasky**

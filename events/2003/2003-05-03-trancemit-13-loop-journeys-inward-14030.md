@@ -13,6 +13,8 @@ data_verified: false
 
 # Trancemit 13 : Loop Journeys Inward
 
+![Trancemit 13 : Loop Journeys Inward](../../assets/events/14030.jpg)
+
 - **Date:** Saturday May 3rd 2003
 - **Venue:** DC's Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** Delirium

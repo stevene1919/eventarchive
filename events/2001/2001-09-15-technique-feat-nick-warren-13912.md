@@ -13,6 +13,8 @@ data_verified: false
 
 # Technique feat. Nick Warren
 
+![Technique feat. Nick Warren](../../assets/events/13912.jpg)
+
 - **Date:** Saturday September 15th 2001
 - **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000)
 - **Promoters:** Spiral Promotions

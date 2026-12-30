@@ -14,6 +14,8 @@ data_verified: true
 
 # Heavyweight Soundz feat. Andy C
 
+![Heavyweight Soundz feat. Andy C](../../assets/events/1514.jpg)
+
 - **Date:** Friday January 26th 2007 • 21:00 — 06:00 (+1)
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Loaded Dice

@@ -10,6 +10,8 @@ data_verified: false
 
 # Qua (Melb) | BEAP Club
 
+![Qua (Melb) | BEAP Club](../../assets/events/12968.jpg)
+
 - **Date:** Saturday September 15th 2007
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12058/Qua_(Melb)_|_BEAP_Club.html)

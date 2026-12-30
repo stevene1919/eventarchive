@@ -11,6 +11,8 @@ data_verified: false
 
 # tech.nology : kiss.my.wami v1.0
 
+![tech.nology : kiss.my.wami v1.0](../../assets/events/13910.jpg)
+
 - **Date:** Friday September 14th 2001
 - **Venue:** Geisha Nightclub (135A James Street, Northbridge, WA 6003)
 - **Age Restriction:** 18+

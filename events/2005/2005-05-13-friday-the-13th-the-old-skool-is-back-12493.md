@@ -20,8 +20,7 @@ data_verified: false
 - **Promoters:** Rise Niteclub
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html
-https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11249/The_Old_Skool_is_Back_-_13_May.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html) · [Source 2](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11249/The_Old_Skool_is_Back_-_13_May.html)
 
 ## Event Details
 

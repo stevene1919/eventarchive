@@ -17,8 +17,7 @@ data_verified: false
 - **Date:** Sunday June 5th 2005
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11253/The_Breakfastaz_-_5_Jun.html
-https://web.archive.org/web/20050723083151/http://www.teknoscape.com.au/forums/archive/index.php/t-20216.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11253/The_Breakfastaz_-_5_Jun.html) · [Source 2](https://web.archive.org/web/20050723083151/http://www.teknoscape.com.au/forums/archive/index.php/t-20216.html)
 
 ## Event Details
 

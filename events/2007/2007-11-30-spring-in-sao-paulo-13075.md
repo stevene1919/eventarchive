@@ -8,6 +8,8 @@ data_verified: false
 
 # Spring in Sao Paulo
 
+![Spring in Sao Paulo](../../assets/events/13075.jpg)
+
 - **Date:** Friday November 30th 2007
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12171/Spring_in_Sao_Paulo.html)
 

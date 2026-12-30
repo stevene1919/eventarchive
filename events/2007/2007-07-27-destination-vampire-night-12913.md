@@ -20,3 +20,11 @@ Featuring: Bitrock, Signal Drivers, Kenny L, Karl Sav, Terry Waites
 Venue: Ambar
 
 - Source: Teknoscape eventguide #11996
+
+## Lineup
+
+- **Bitrok**
+- **Karlsav**
+- **Kenny L**
+- **Signal Drivers**
+- **Terry Waites**

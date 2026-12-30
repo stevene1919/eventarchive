@@ -3,12 +3,15 @@ id: 13096
 name: "Never Ever Land feat Daft Punk"
 year: 2007
 date: "2007-12-16"
+venues:
+  - "Esplanade Reserve"
 data_verified: false
 ---
 
 # Never Ever Land feat Daft Punk
 
 - **Date:** Sunday December 16th 2007
+- **Venue:** Esplanade Reserve (5 The Esplanade, Perth WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12102/Never_Ever_Land_feat_Daft_Punk.html)
 
 ## Event Details

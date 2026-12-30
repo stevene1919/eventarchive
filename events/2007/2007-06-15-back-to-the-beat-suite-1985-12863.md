@@ -20,3 +20,10 @@ Featuring: Micah J Fox, Greg 'Emelio' Packer, Stroller Boys & Rad Robot
 Venue: Velvet Lounge, Mt Lawley
 
 - Source: Teknoscape eventguide #11933
+
+## Lineup
+
+- **Bad Robot**
+- **Greg Packer**
+- **Micah**
+- **Stroller Boys**

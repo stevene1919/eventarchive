@@ -21,8 +21,7 @@ data_verified: false
 - **Promoters:** Revolution, Rise Niteclub
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html
-https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11528/Break__and__Enter_feat._Shuey.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100121060550/http://www.rise.net.au/memorise/index.html) · [Source 2](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11528/Break__and__Enter_feat._Shuey.html)
 
 ## Event Details
 

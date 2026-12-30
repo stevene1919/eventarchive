@@ -20,3 +20,10 @@ Featuring: Chris Carter(UK) Karl Sav( Erase Records) Hoppy, Mystique
 Venue: Maxx Nightclub
 
 - Source: Teknoscape eventguide #11970
+
+## Lineup
+
+- **Chris Carter**
+- **Hoppy**
+- **Karlsav**
+- **Mystique**

@@ -20,3 +20,7 @@ Featuring: Masonik
 Venue: PICA BAR - James Street Northbridge
 
 - Source: Teknoscape eventguide #12050
+
+## Lineup
+
+- **Masonik**

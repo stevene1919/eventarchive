@@ -13,6 +13,8 @@ data_verified: false
 
 # SS & Twisted Individual
 
+![SS & Twisted Individual](../../assets/events/14017.jpg)
+
 - **Date:** Friday March 14th 2003
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** The Drum Club

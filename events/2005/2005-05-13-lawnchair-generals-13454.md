@@ -12,8 +12,7 @@ data_verified: false
 
 - **Date:** Friday May 13th 2005
 - **Venue:** Geisha Nightclub (135A James Street, Northbridge, WA 6003)
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11224/Lawnchair_Generals_-_13_May.html
-https://web.archive.org/web/20050722022726/http://www.teknoscape.com.au/forums/archive/index.php/t-19029.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11224/Lawnchair_Generals_-_13_May.html) · [Source 2](https://web.archive.org/web/20050722022726/http://www.teknoscape.com.au/forums/archive/index.php/t-19029.html)
 
 ## Event Details
 

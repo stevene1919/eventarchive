@@ -18,8 +18,7 @@ data_verified: true
 - **Venue:** Club 418 (418 Murray Street, Perth, WA 6000)
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source](http://hutchosravepage.com/review98.htm
-https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
+- **Links:** [Source 1](http://hutchosravepage.com/review98.htm) · [Source 2](https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 
@@ -29,6 +28,8 @@ Club Night at Club 418 featuring Greg Packer, Cody, Kriece, Dave Jackson, JJ, Re
 - Venue: Club 418, 418 Murray Street, Perth, WA 6000  
 - Arenas: Outside (Speed Garage and Hard House), Inside (Old School and Big Beats)  
 - Age: 18+
+
+[Flyer] S.H.A.G. Promotions & Nu Ku Productions present two arenas at Club 418 (Murray St, Perth): DJ Kurt 'Quickmix' Johnson (speed garage & house outside) and DJ Dance (old school inside).
 
 ## Lineup
 
@@ -48,6 +49,10 @@ Club Night at Club 418 featuring Greg Packer, Cody, Kriece, Dave Jackson, JJ, Re
 - `1998-01-17` **Rewind**
 - `1998-01-17` **Hutcho**
 - `1998-01-17` **Leroy**
+
+### Additional Artists
+
+- **DJ Dance**
 
 <details>
 <summary><strong>Legacy Lineup Text</strong></summary>

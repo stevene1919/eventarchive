@@ -31,20 +31,38 @@ Tickets : FREE / Donation.
 
 ## Lineup
 
+- **Absolute**
+- **Ahriman**
+- **Ange** [MC]
 - **Aristocrat**
+- **Bear**
 - **Beauty School Drop Out**
 - **Blanco Del Sol**
 - **Cram**
 - **D3Rf**
 - **Da Maestro**
+- **Deej**
 - **Draught**
+- **Dustchild**
+- **Eltron**
+- **FR3D**
 - **Fizz**
 - **Freestyle**
 - **Gt Watson**
 - **Heat 1**
+- **Hellbilly**
+- **J-man**
+- **Jazza**
 - **Jezahh**
+- **K-stylez**
+- **Keedlez**
+- **Kid Deus** [MC]
 - **Kingz**
+- **Leon the Drunken Raver** [MC]
 - **Mega Mike**
+- **Rid**
 - **Shaker**
 - **Starma**
 - **Syda**
+- **Tarquin**
+- **Zander**

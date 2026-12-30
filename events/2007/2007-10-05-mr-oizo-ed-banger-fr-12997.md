@@ -20,3 +20,9 @@ Featuring: Mr Oizo ( Ed Banger ) Petrosex, Turbosaurus, + More
 Venue: The Bakery ARTRAGE Complex
 
 - Source: Teknoscape eventguide #12079
+
+## Lineup
+
+- **Mr. Oizo**
+- **Petrosex**
+- **Turbosaurus**

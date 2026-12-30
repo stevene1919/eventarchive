@@ -10,6 +10,8 @@ data_verified: false
 
 # Masonik Meltdown
 
+![Masonik Meltdown](../../assets/events/13078.jpg)
+
 - **Date:** Friday November 30th 2007
 - **Venue:** PICA (51 James Street, Northbridge, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12199/Masonik_Meltdown.html)

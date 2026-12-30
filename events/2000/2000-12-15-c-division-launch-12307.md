@@ -15,7 +15,7 @@ data_verified: false
 ![C-Division Launch](../../assets/events/12307.jpg)
 
 - **Date:** Friday December 15th 2000
-- **Venue:** The Drum Club
+- **Venue:** The Drum Club (Mountain Terrace, Northbridge, WA 6003)
 - **Type:** Club Night
 - **Age Restriction:** 18+
 - **Links:** [Source](https://hutchosravepage.com/review2000.htm)

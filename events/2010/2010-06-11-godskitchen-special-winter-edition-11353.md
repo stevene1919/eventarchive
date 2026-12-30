@@ -21,8 +21,7 @@ data_verified: true
 - **Promoters:** Mellen Events
 - **Type:** Tour
 - **Age Restriction:** 18+
-- **Links:** [Source](Godskitchen Main Stage:  10.00: Jason Creek 11.00: ROGER SHAH 01.00: MARKUS SCHULZ 03.00: GARETH EMERY  Rouge Room:  10.00: Marko La Kucha 11.00: Darren J 12.00: Kenny L 01.00: Sketchism & Jackness 02.00: Jay Vicente 03.00: Nathan Francis 04.00: Jean-Paul
-https://web.archive.org/web/20100426182319/http://www.teknoscape.com.au/eventguide/13404/Godskitchen.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100426182319/http://www.teknoscape.com.au/eventguide/13404/Godskitchen.html) · [Source 2](https://web.archive.org/web/20110217125035/http://www.mellenevents.com/event/godskitchen_special_winter_edition__schulz_emery__shah)
 
 ## Event Details
 

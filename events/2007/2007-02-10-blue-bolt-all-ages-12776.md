@@ -10,6 +10,8 @@ data_verified: false
 
 # Blue Bolt (all ages)
 
+![Blue Bolt (all ages)](../../assets/events/12776.jpg)
+
 - **Date:** Saturday February 10th 2007 • 22:00
 - **Type:** All Ages (AA)
 - **Age Restriction:** All Ages

@@ -3,14 +3,17 @@ id: 13417
 name: "Bourgeois Bogan Label Launch"
 year: 2005
 date: "2005-02-05"
+venues:
+  - "Luxe Bar"
 data_verified: false
 ---
 
 # Bourgeois Bogan Label Launch
 
-![Bourgeois Bogan Label Launch](../../assets/events/13417.gif)
+![Bourgeois Bogan Label Launch](../../assets/events/13417.jpg)
 
 - **Date:** Saturday February 5th 2005 • 19:00
+- **Venue:** Luxe Bar (446 Beaufort Street, Highgate, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11186/Bourgeois_Bogan_Label_Launch_-_5_Feb.html)
 
 ## Event Details

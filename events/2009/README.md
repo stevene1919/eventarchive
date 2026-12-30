@@ -58,15 +58,15 @@ Total events: **172**
 | Sat 28 Mar 2009 | [Boomtick pres. Hook N Sling](./2009-03-28-boomtick-pres-hook-n-sling-13668.md) | Ambar |  |
 | Sat 28 Mar 2009 | [INFEXIOUS feat. Paul Glazby, Ben Stevens & Odyssey](./2009-03-28-infexious-feat-paul-glazby-ben-stevens-odyssey-176.md) | Gilkisons Dance Studio | Club Night |
 | Thu 9 Apr 2009 | [BeXta](./2009-04-09-bexta-13672.md) | Rise Nightclub |  |
-| Thu 9 Apr 2009 | [Boogaloo - Easter Special](./2009-04-09-boogaloo-easter-special-13673.md) |  |  |
+| Thu 9 Apr 2009 | [Boogaloo - Easter Special](./2009-04-09-boogaloo-easter-special-13673.md) | Suede Bar and Lounge |  |
 | Thu 9 Apr 2009 | [Boomtick pres. Sinden and Fake Blood](./2009-04-09-boomtick-pres-sinden-and-fake-blood-13670.md) | Villa Nightclub |  |
-| Thu 9 Apr 2009 | [IGNITION present The Lost Valentinos National Tour](./2009-04-09-ignition-present-the-lost-valentinos-national-tour-13671.md) |  |  |
+| Thu 9 Apr 2009 | [IGNITION present The Lost Valentinos National Tour](./2009-04-09-ignition-present-the-lost-valentinos-national-tour-13671.md) | Fly By Night Musicians Club |  |
 | Thu 9 Apr 2009 | [Renaissance Masters Tour](./2009-04-09-renaissance-masters-tour-13669.md) | Shape Bar |  |
 | Thu 9 Apr 2009 | [Roller After Party](./2009-04-09-roller-after-party-13674.md) | Ambar |  |
 | Sat 11 Apr 2009 | [Japan 4](./2009-04-11-japan-4-13675.md) | Ambar |  |
 | Sun 12 Apr 2009 | [Boomtick pres. Elite Force](./2009-04-12-boomtick-pres-elite-force-13676.md) | Ambar |  |
 | Sun 12 Apr 2009 | [BT Live](./2009-04-12-bt-live-173.md) | Belvoir Amphitheatre | Concert |
-| Sun 12 Apr 2009 | [Cyantific, Logistics, Caspa, Eddy Woo and Seven](./2009-04-12-cyantific-logistics-caspa-eddy-woo-and-seven-13677.md) |  |  |
+| Sun 12 Apr 2009 | [Cyantific, Logistics, Caspa, Eddy Woo and Seven](./2009-04-12-cyantific-logistics-caspa-eddy-woo-and-seven-13677.md) | The Deen |  |
 | Sun 12 Apr 2009 | [Dance Anthems](./2009-04-12-dance-anthems-13678.md) | Rise Nightclub |  |
 | Sun 12 Apr 2009 | [Trance Energy Perth 2009](./2009-04-12-trance-energy-perth-2009-175.md) | Belvoir Amphitheatre | Festival |
 | Fri 17 Apr 2009 | [Backbeat feat. Janette Slack (uk)](./2009-04-17-backbeat-feat-janette-slack-uk-13679.md) | Bar Open, Club 234 |  |
@@ -78,7 +78,7 @@ Total events: **172**
 | Sat 18 Apr 2009 | [Toxic](./2009-04-18-toxic-13684.md) |  |  |
 | Fri 24 Apr 2009 | [Boomtick pres. Goodwill](./2009-04-24-boomtick-pres-goodwill-13686.md) | Ambar |  |
 | Fri 24 Apr 2009 | [Brooklyn Bounce](./2009-04-24-brooklyn-bounce-13687.md) | Rise Nightclub |  |
-| Fri 24 Apr 2009 | [Soul: Its A House Thing](./2009-04-24-soul-its-a-house-thing-13688.md) |  |  |
+| Fri 24 Apr 2009 | [Soul: Its A House Thing](./2009-04-24-soul-its-a-house-thing-13688.md) | Suede Bar and Lounge |  |
 | Sun 26 Apr 2009 | [Boomtick pres. The Nextmen](./2009-04-26-boomtick-pres-the-nextmen-13690.md) | Villa Nightclub |  |
 | Sun 26 Apr 2009 | [De La Soul - 20th Anniversary Tour](./2009-04-26-de-la-soul-20th-anniversary-tour-13689.md) | Metro City |  |
 | Fri 1 May 2009 | [Boomtick pres. Michael Woods](./2009-05-01-boomtick-pres-michael-woods-13691.md) | Ambar |  |
@@ -130,7 +130,7 @@ Total events: **172**
 | Fri 24 Jul 2009 | [Limelite Pres. ITM50 Feat. Timmy Trumpet & Tenzin](./2009-07-24-limelite-pres-itm50-feat-timmy-trumpet-tenzin-13576.md) | Metropolis Fremantle |  |
 | Sat 25 Jul 2009 | [Mizhap Productions Pres. DIVERSITY](./2009-07-25-mizhap-productions-pres-diversity-13579.md) |  |  |
 | Thu 30 Jul 2009 | [2 Fat Djs Heatstoke EP Launch - Bass Boutique V](./2009-07-30-2-fat-djs-heatstoke-ep-launch-bass-boutique-v-13580.md) | Mojo's Bar |  |
-| Fri 31 Jul 2009 | [Boomtick pres. Henry Saiz (Renaissance/Natura Sono](./2009-07-31-boomtick-pres-henry-saiz-renaissance-natura-sono-13581.md) | Ambar |  |
+| Fri 31 Jul 2009 | [Boomtick pres. Henry Saiz (Renaissance/Natura Sonoris)](./2009-07-31-boomtick-pres-henry-saiz-renaissance-natura-sonoris-13581.md) | Ambar |  |
 | Fri 31 Jul 2009 | [Limelite Pres. Purple Sneakers DJs](./2009-07-31-limelite-pres-purple-sneakers-djs-13582.md) | Metropolis Fremantle |  |
 | Fri 7 Aug 2009 | [Boomtick pres. Hybrid [DJ Set]](./2009-08-07-boomtick-pres-hybrid-dj-set-13583.md) | Villa Nightclub |  |
 | Fri 7 Aug 2009 | [Kevin Energy & Eryk Orpheus (Freeformation / N.E.C Tour)](./2009-08-07-kevin-energy-eryk-orpheus-freeformation-n-e-c-tour-174.md) | Rise Nightclub | Tour |
@@ -161,7 +161,7 @@ Total events: **172**
 | Sun 13 Sep 2009 | [Democracy 2nd Birthday feat Audion Live and Oxia](./2009-09-13-democracy-2nd-birthday-feat-audion-live-and-oxia-13735.md) | Geisha Nightclub |  |
 | Fri 18 Sep 2009 | [DNB HEADZ NIGHT & DNB FINALS](./2009-09-18-dnb-headz-night-dnb-finals-13585.md) | Bar Open, Club 234 |  |
 | Fri 25 Sep 2009 | [Earthdance 2009](./2009-09-25-earthdance-2009-169.md) | Marshall Rock | Doof |
-| Sat 26 Sep 2009 | [Flash Underage -](./2009-09-26-flash-underage-13736.md) |  | All Ages (AA) |
+| Sat 26 Sep 2009 | [Flash Underage](./2009-09-26-flash-underage-13736.md) | Queens Park Recreation Centre | All Ages (AA) |
 | Sun 27 Sep 2009 | [Double Trouble 2](./2009-09-27-double-trouble-2-167.md) | Revolution Club | All Ages (AA) |
 | Sun 27 Sep 2009 | [Parklife 2009](./2009-09-27-parklife-2009-1532.md) | Wellington Square | Festival |
 | Fri 9 Oct 2009 | [Godskitchen 2009](./2009-10-09-godskitchen-2009-168.md) | Metro City | Tour |

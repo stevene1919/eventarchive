@@ -1,6 +1,6 @@
 # Events — 2004
 
-Total events: **131**
+Total events: **133**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -13,12 +13,14 @@ Total events: **131**
 | Fri 23 Jan 2004 | [Andy Farley](./2004-01-23-andy-farley-14069.md) | Metro City |  |
 | Sat 24 Jan 2004 | [Dekwrekka V](./2004-01-24-dekwrekka-v-12410.md) | Talk of the Town Ballroom | Club Night |
 | Sun 25 Jan 2004 | [Armin van Buuren](./2004-01-25-armin-van-buuren-134.md) | Metro City | Club Show |
+| Sun 25 Jan 2004 | [Heavyweight Sounds](./2004-01-25-heavyweight-sounds-14301.md) | The Office | Club Night |
 | Sun 1 Feb 2004 | [Big Day Out 2004](./2004-02-01-big-day-out-2004-11391.md) | Claremont Showgrounds | Festival |
 | Sat 7 Feb 2004 | [Omega: Abstraction - First Birthday](./2004-02-07-omega-abstraction-first-birthday-14070.md) | Heat Nightclub |  |
 | Fri 20 Feb 2004 | [Luna-C](./2004-02-20-luna-c-1380.md) | Heat Nightclub | Club Night |
 | Sat 21 Feb 2004 | [Splashdown Dance Party](./2004-02-21-splashdown-dance-party-1381.md) | Adventure World | Festival |
 | Fri 27 Feb 2004 | [Ghetto Electro](./2004-02-27-ghetto-electro-14071.md) | Rosemount Hotel |  |
 | Sat 28 Feb 2004 | [Adrenalin Experiment](./2004-02-28-adrenalin-experiment-1382.md) | The Big Apple Nightclub | Club Night |
+| Sun 29 Feb 2004 | [Dillinja & Lemon D](./2004-02-29-dillinja-lemon-d-14302.md) | The Office | Club Night |
 | Sun 29 Feb 2004 | [Two Tribes 2004](./2004-02-29-two-tribes-2004-1383.md) | Metro City, Old Berlin | Festival |
 | Sat 6 Mar 2004 | [Pitchshifter](./2004-03-06-pitchshifter-14072.md) | Ambar |  |
 | Fri 12 Mar 2004 | [Nick Skitz](./2004-03-12-nick-skitz-19.md) | Rise Nightclub | Club Night |
@@ -70,7 +72,7 @@ Total events: **131**
 | Sat 26 Jun 2004 | [Skynet](./2004-06-26-skynet-27.md) | Heat Nightclub | Club Night |
 | Fri 2 Jul 2004 | [Sonik 2004](./2004-07-02-sonik-2004-28.md) | Metro City, Amplifier Bar, Monkey Bar | Club Night |
 | Sat 3 Jul 2004 | [Young Guns 03/07/04](./2004-07-03-young-guns-03-07-04-29.md) | Heat Nightclub | Club Night |
-| Wed 7 Jul 2004 | [Seduktion House](./2004-07-07-seduktion-house-14100.md) |  |  |
+| Wed 7 Jul 2004 | [Seduktion House](./2004-07-07-seduktion-house-14100.md) | Bluprint Nightclub |  |
 | Fri 9 Jul 2004 | [Richie Braic](./2004-07-09-richie-braic-14101.md) | Rise Nightclub |  |
 | Sat 10 Jul 2004 | [DJ Teebee](./2004-07-10-dj-teebee-30.md) | Heat Nightclub | Club Night |
 | Fri 16 Jul 2004 | [Blood Sugar](./2004-07-16-blood-sugar-14102.md) | Ambar |  |
@@ -117,7 +119,7 @@ Total events: **131**
 | Thu 18 Nov 2004 | [DESTINATION? Beatfix](./2004-11-18-destination-beatfix-14121.md) | The Newport Hotel |  |
 | Fri 19 Nov 2004 | [Back to the Old Skool 2004](./2004-11-19-back-to-the-old-skool-2004-12519.md) | Rise Nightclub | Club Night |
 | Sat 20 Nov 2004 | [Jazz Bop Australia](./2004-11-20-jazz-bop-australia-14122.md) | Monkey Bar |  |
-| Fri 26 Nov 2004 | [ARKHAM](./2004-11-26-arkham-12408.md) |  | Club Night |
+| Fri 26 Nov 2004 | [ARKHAM](./2004-11-26-arkham-12408.md) | Claremont Town Hall | Club Night |
 | Fri 26 Nov 2004 | [Ultra-Sonic 5](./2004-11-26-ultra-sonic-5-12474.md) | Rise Nightclub | Club Night |
 | Sat 27 Nov 2004 | [Science Fiction](./2004-11-27-science-fiction-9.md) | Belmont Park Racecourse | Festival |
 | Sun 28 Nov 2004 | [jigsaw 05 :: spent :: science fiction after party](./2004-11-28-jigsaw-05-spent-science-fiction-after-party-14123.md) | The Bakery |  |

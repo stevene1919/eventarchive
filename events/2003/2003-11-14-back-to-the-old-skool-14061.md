@@ -13,6 +13,8 @@ data_verified: false
 
 # Back to the Old Skool
 
+![Back to the Old Skool](../../assets/events/14061.jpg)
+
 - **Date:** Friday November 14th 2003 • 21:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Promoters:** Rise Niteclub

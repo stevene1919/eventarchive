@@ -20,3 +20,12 @@ Featuring: Ben Mac, Tone, Prizzy V Flex, Mr & Mrs Wish
 Venue: Ambar
 
 - Source: Teknoscape eventguide #12036
+
+## Lineup
+
+- **Ben Mac**
+- **Flex**
+- **Goodwill**
+- **Mr & MrsWish**
+- **Prizzy**
+- **Tone**

@@ -14,6 +14,8 @@ data_verified: false
 
 # Underground Resistance
 
+![Underground Resistance](../../assets/events/12253.jpg)
+
 - **Date:** Saturday August 19th 2000
 - **Venue:** Zanadu Nightclub (187 Stirling Street, Perth, WA 6000)
 - **Promoters:** Delirium

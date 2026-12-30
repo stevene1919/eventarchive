@@ -10,10 +10,11 @@ data_verified: false
 
 # Destination? Summer Vibes
 
+![Destination? Summer Vibes](../../assets/events/13098.jpg)
+
 - **Date:** Friday December 21st 2007
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12192/Destination?_Summer_Vibes.html
-https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12220/Destination?_Xmas_Party.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12192/Destination?_Summer_Vibes.html) · [Source 2](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12220/Destination?_Xmas_Party.html)
 
 ## Event Details
 

@@ -15,6 +15,8 @@ data_verified: false
 
 # Plastic Club Tour Returns
 
+![Plastic Club Tour Returns](../../assets/events/12278.jpg)
+
 - **Date:** Saturday October 7th 2000
 - **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000)
 - **Promoters:** Awarehouse, Large

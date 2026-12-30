@@ -8,7 +8,7 @@ Total events: **395**
 | Mon 1 Jan 2007 | [Cancelled: Everythings Gone Green](./2007-01-01-cancelled-everythings-gone-green-12752.md) | Perth City Farm |  |
 | Mon 1 Jan 2007 | [Licensed To Thrill](./2007-01-01-licensed-to-thrill-12753.md) | Rise Nightclub |  |
 | Sun 7 Jan 2007 | [Summadayze 2007](./2007-01-07-summadayze-2007-51.md) | Supreme Court Gardens | Festival |
-| Fri 12 Jan 2007 | [Out Of Order (Bunbury)](./2007-01-12-out-of-order-bunbury-12754.md) |  |  |
+| Fri 12 Jan 2007 | [Out Of Order (Bunbury)](./2007-01-12-out-of-order-bunbury-12754.md) | Odyssey Superclub |  |
 | Sat 13 Jan 2007 | [A Sides (UK)](./2007-01-13-a-sides-uk-12756.md) | Rise Nightclub |  |
 | Sat 13 Jan 2007 | [Out of Order (Perth)](./2007-01-13-out-of-order-perth-12757.md) | The Bakery |  |
 | Sat 13 Jan 2007 | [Plump Djs](./2007-01-13-plump-djs-12755.md) |  |  |
@@ -30,7 +30,7 @@ Total events: **395**
 | Sat 3 Feb 2007 | [John Ferris](./2007-02-03-john-ferris-12770.md) | Rise Nightclub |  |
 | Sun 4 Feb 2007 | [Big Day Out 2007](./2007-02-04-big-day-out-2007-11386.md) | Claremont Showgrounds | Festival |
 | Fri 9 Feb 2007 | [Ambar is Six](./2007-02-09-ambar-is-six-12773.md) | Ambar |  |
-| Fri 9 Feb 2007 | [Evil as Feck Final](./2007-02-09-evil-as-feck-final-12775.md) |  |  |
+| Fri 9 Feb 2007 | [Evil as Feck Final](./2007-02-09-evil-as-feck-final-12775.md) | The Oxford Hotel |  |
 | Fri 9 Feb 2007 | [Nine: Break & Enter](./2007-02-09-nine-break-enter-12774.md) | The Nine |  |
 | Fri 9 Feb 2007 | [The White Party](./2007-02-09-the-white-party-12772.md) | Rise Nightclub |  |
 | Sat 10 Feb 2007 | [Blue Bolt (all ages)](./2007-02-10-blue-bolt-all-ages-12776.md) |  | All Ages (AA) |
@@ -94,7 +94,7 @@ Total events: **395**
 | Sat 12 May 2007 | [Die Hard](./2007-05-12-die-hard-12825.md) | Heat Nightclub |  |
 | Sat 12 May 2007 | [Hard Boiled IX](./2007-05-12-hard-boiled-ix-12826.md) | Heat Nightclub |  |
 | Wed 16 May 2007 | [Breaking Point - 16th](./2007-05-16-breaking-point-16th-12827.md) | Heat Nightclub |  |
-| Thu 17 May 2007 | [Electro Freo](./2007-05-17-electro-freo-12828.md) |  |  |
+| Thu 17 May 2007 | [Electro Freo](./2007-05-17-electro-freo-12828.md) | The Swan Hotel |  |
 | Fri 18 May 2007 | [Destination? Enchanted](./2007-05-18-destination-enchanted-12832.md) | Ambar |  |
 | Fri 18 May 2007 | [Full Frequency](./2007-05-18-full-frequency-12829.md) | The Manor (Leederville) |  |
 | Fri 18 May 2007 | [The Body Snatchers](./2007-05-18-the-body-snatchers-12831.md) | Heat Nightclub |  |
@@ -282,7 +282,7 @@ Total events: **395**
 | Sat 6 Oct 2007 | [Frisk (Mark Doyle)](./2007-10-06-frisk-mark-doyle-13000.md) | Bar Open |  |
 | Sat 6 Oct 2007 | [Front Line](./2007-10-06-front-line-13001.md) | Maxx Nightclub |  |
 | Sat 6 Oct 2007 | [ming parlour](./2007-10-06-ming-parlour-13002.md) | Geisha Nightclub |  |
-| Sat 6 Oct 2007 | [Sound Advice Djs (Sydney) + Signal Drivers](./2007-10-06-sound-advice-djs-sydney-signal-drivers-13003.md) |  |  |
+| Sat 6 Oct 2007 | [Sound Advice Djs (Sydney) + Signal Drivers](./2007-10-06-sound-advice-djs-sydney-signal-drivers-13003.md) | Odyssey Superclub |  |
 | Fri 12 Oct 2007 | [Audio Riot CD Launch](./2007-10-12-audio-riot-cd-launch-13004.md) | Metropolis Fremantle |  |
 | Fri 12 Oct 2007 | [Backbeat pres. Back2Back](./2007-10-12-backbeat-pres-back2back-13008.md) | Geisha Nightclub |  |
 | Fri 12 Oct 2007 | [BeXta](./2007-10-12-bexta-13010.md) | Rise Nightclub |  |
@@ -376,7 +376,7 @@ Total events: **395**
 | Fri 14 Dec 2007 | [James Ash (Rogue Traders)](./2007-12-14-james-ash-rogue-traders-13091.md) | Capitol |  |
 | Sat 15 Dec 2007 | [Back 2 Battle](./2007-12-15-back-2-battle-13094.md) | Rosemount Hotel |  |
 | Sat 15 Dec 2007 | [Japan 4](./2007-12-15-japan-4-13095.md) | Ambar |  |
-| Sun 16 Dec 2007 | [Never Ever Land feat Daft Punk](./2007-12-16-never-ever-land-feat-daft-punk-13096.md) |  |  |
+| Sun 16 Dec 2007 | [Never Ever Land feat Daft Punk](./2007-12-16-never-ever-land-feat-daft-punk-13096.md) | Esplanade Reserve |  |
 | Fri 21 Dec 2007 | [Destination? Summer Vibes](./2007-12-21-destination-summer-vibes-13098.md) | Ambar |  |
 | Fri 21 Dec 2007 | [Junior Jack / Kid Crème](./2007-12-21-junior-jack-kid-creme-13097.md) | Capitol |  |
 | Fri 21 Dec 2007 | [Warp Brothers](./2007-12-21-warp-brothers-13099.md) | Rise Nightclub |  |

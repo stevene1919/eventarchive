@@ -16,8 +16,7 @@ data_verified: false
 - **Promoters:** XS Productions
 - **Type:** All Ages (AA)
 - **Age Restriction:** All Ages
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11290/Dekwrekka_all_ages__-_15_Jul.html
-https://web.archive.org/web/20050723083139/http://www.teknoscape.com.au/forums/archive/index.php/t-20652.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11290/Dekwrekka_all_ages__-_15_Jul.html) · [Source 2](https://web.archive.org/web/20050723083139/http://www.teknoscape.com.au/forums/archive/index.php/t-20652.html)
 
 ## Event Details
 

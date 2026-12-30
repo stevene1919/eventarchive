@@ -10,6 +10,8 @@ data_verified: false
 
 # Ministry Of Sound Annual Festival
 
+![Ministry Of Sound Annual Festival](../../assets/events/13081.jpg)
+
 - **Date:** Sunday December 2nd 2007
 - **Venue:** Supreme Court Gardens (2 Barrack Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12103/Ministry_Of_Sound_Annual_Festival.html)

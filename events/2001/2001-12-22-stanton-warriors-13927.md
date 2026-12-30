@@ -11,6 +11,8 @@ data_verified: false
 
 # Stanton Warriors
 
+![Stanton Warriors](../../assets/events/13927.jpg)
+
 - **Date:** Saturday December 22nd 2001
 - **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000)
 - **Age Restriction:** 18+

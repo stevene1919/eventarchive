@@ -13,6 +13,8 @@ data_verified: false
 
 # Winter Sessions
 
+![Winter Sessions](../../assets/events/13963.jpg)
+
 - **Date:** Saturday June 22nd 2002
 - **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000)
 - **Promoters:** eFusion

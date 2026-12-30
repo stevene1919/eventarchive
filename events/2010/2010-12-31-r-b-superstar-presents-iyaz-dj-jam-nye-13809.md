@@ -12,8 +12,7 @@ data_verified: false
 
 - **Date:** Friday December 31st 2010
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
-- **Links:** [Source](https://web.archive.org/web/20101225234757/http://www.teknoscape.com.au/eventguide/13655/R_and_B_Superstar_Presents_IYAZ__and__DJ_Jam_NYE.html
-https://web.archive.org/web/20101225234757/http://www.teknoscape.com.au/eventguide/13673/R_and_B_Superstar_Presents_IYAZ__and__DJ_Jam_NYE.html)
+- **Links:** [Source 1](https://web.archive.org/web/20101225234757/http://www.teknoscape.com.au/eventguide/13655/R_and_B_Superstar_Presents_IYAZ__and__DJ_Jam_NYE.html) · [Source 2](https://web.archive.org/web/20101225234757/http://www.teknoscape.com.au/eventguide/13673/R_and_B_Superstar_Presents_IYAZ__and__DJ_Jam_NYE.html)
 
 ## Event Details
 

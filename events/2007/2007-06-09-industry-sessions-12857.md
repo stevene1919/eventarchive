@@ -20,3 +20,8 @@ Featuring: Bad Robot and Q-BIK (NZ)
 Venue: The Bakery Artrage Complex
 
 - Source: Teknoscape eventguide #11916
+
+## Lineup
+
+- **Bad Robot**
+- **Q-Bik**

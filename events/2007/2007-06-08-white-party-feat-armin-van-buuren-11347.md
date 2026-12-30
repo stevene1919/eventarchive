@@ -22,7 +22,7 @@ data_verified: true
 - **Promoters:** Future Entertainment, Mellen Events
 - **Type:** Club Show
 - **Age Restriction:** 18+
-- **Links:** [Source 1](https://ra.co/events/23828) · [Source 2](https://www.bluelight.org/community/threads/perth-armin-van-buuren-fri-8th-june-metro-city-reviews.302531/) · [Source 3](https://web.archive.org/web/20071007071921/http://www.futureentertainment.com.au/Events/armin_van_buuren_2007/home_page/armin_van_buuren_perth.html) · [Source 4](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11885/Armin_Van_Buuren.html)
+- **Links:** [Source 1](https://ra.co/events/23828) · [Source 2](https://www.bluelight.org/community/threads/perth-armin-van-buuren-fri-8th-june-metro-city-reviews.302531/) · [Source 3](https://web.archive.org/web/20071007071921/http://www.futureentertainment.com.au/Events/armin_van_buuren_2007/home_page/armin_van_buuren_perth.html) · [Source 4](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11885/Armin_Van_Buuren.html) · [Source 5](https://web.archive.org/web/20070506204846/http://www.mellenevents.com/current1.php?EventID=112)
 
 ## Event Details
 

@@ -11,6 +11,8 @@ data_verified: false
 
 # Perfecto Australian Tour
 
+![Perfecto Australian Tour](../../assets/events/13900.jpg)
+
 - **Date:** Friday July 20th 2001
 - **Venue:** The Church Nightclub (69 Lake Street, Northbridge, WA 6003)
 - **Age Restriction:** 18+

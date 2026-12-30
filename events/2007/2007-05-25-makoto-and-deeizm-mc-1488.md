@@ -12,6 +12,8 @@ data_verified: false
 
 # Makoto and Deeizm MC
 
+![Makoto and Deeizm MC](../../assets/events/1488.jpg)
+
 - **Date:** Friday May 25th 2007 • 22:00 — 06:00 (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Type:** Club Night

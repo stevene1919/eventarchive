@@ -10,6 +10,8 @@ data_verified: false
 
 # The Ultimate Aural Orgasm Tour 2007
 
+![The Ultimate Aural Orgasm Tour 2007](../../assets/events/13061.jpg)
+
 - **Date:** Friday November 23rd 2007 • 22:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12158/The_Ultimate_Aural_Orgasm_Tour_2007.html)

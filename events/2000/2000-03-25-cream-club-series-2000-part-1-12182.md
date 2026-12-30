@@ -14,6 +14,8 @@ data_verified: false
 
 # Cream Club Series 2000 Part 1
 
+![Cream Club Series 2000 Part 1](../../assets/events/12182.jpg)
+
 - **Date:** Saturday March 25th 2000
 - **Venue:** Fuel Bar & Cafe (51 James Street, Northbridge, WA 6003)
 - **Promoters:** Delirium

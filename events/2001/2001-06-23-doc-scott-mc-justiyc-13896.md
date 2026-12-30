@@ -19,7 +19,7 @@ data_verified: false
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Loaded Dice
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20100405232347/http://www.teknoscape.com.au/events/past01.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100405232347/http://www.teknoscape.com.au/events/past01.html) · [Source 2](http://www.teknoscape.com.au/forums/archive/index.php/t-707.html)
 
 ## Event Details
 

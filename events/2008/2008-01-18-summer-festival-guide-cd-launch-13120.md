@@ -10,6 +10,8 @@ data_verified: false
 
 # Summer Festival Guide CD Launch
 
+![Summer Festival Guide CD Launch](../../assets/events/13120.jpg)
+
 - **Date:** Friday January 18th 2008
 - **Venue:** Metropolis Fremantle (58 South Terrace, Fremantle, WA 6160)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12246/Summer_Festival_Guide_CD_Launch.html)

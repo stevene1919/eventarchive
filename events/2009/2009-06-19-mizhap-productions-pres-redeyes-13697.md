@@ -15,8 +15,7 @@ data_verified: false
 - **Date:** Friday June 19th 2009
 - **Venue:** Bar Open (234 William Street, Northbridge WA 6003)
 - **Promoters:** Mizhap Productions
-- **Links:** [Source](https://web.archive.org/web/20090612083021/http://www.teknoscape.com.au/eventguide/12849/Mizhap_Productions_pres._Redeyes.html
-https://web.archive.org/web/20090612083021/http://www.teknoscape.com.au/eventguide/12916/Mizhap_Productions_Pres._Redeyes.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090612083021/http://www.teknoscape.com.au/eventguide/12849/Mizhap_Productions_pres._Redeyes.html) · [Source 2](https://web.archive.org/web/20090612083021/http://www.teknoscape.com.au/eventguide/12916/Mizhap_Productions_Pres._Redeyes.html)
 
 ## Event Details
 

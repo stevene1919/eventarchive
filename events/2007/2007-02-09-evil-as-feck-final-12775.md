@@ -3,6 +3,8 @@ id: 12775
 name: "Evil as Feck Final"
 year: 2007
 date: "2007-02-09"
+venues:
+  - "The Oxford Hotel"
 promoters:
   - "Inhibit"
 data_verified: false
@@ -13,6 +15,7 @@ data_verified: false
 ![Evil as Feck Final](../../assets/events/12775.jpg)
 
 - **Date:** Friday February 9th 2007 • 19:00 — 00:00 (+1)
+- **Venue:** The Oxford Hotel (368 Oxford Street, Leederville, WA 6007)
 - **Promoters:** Inhibit
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11786/Evil_as_Feck_Final.html)
 

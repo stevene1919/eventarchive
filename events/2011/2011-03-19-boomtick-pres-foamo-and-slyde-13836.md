@@ -12,8 +12,7 @@ data_verified: false
 
 - **Date:** Saturday March 19th 2011 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13734/Boomtick_pres._Foamo_and_Slyde.html
-https://web.archive.org/web/20110228030525/http://www.teknoscape.com.au/forums/archive/index.php/t-51845.html)
+- **Links:** [Source 1](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13734/Boomtick_pres._Foamo_and_Slyde.html) · [Source 2](https://web.archive.org/web/20110228030525/http://www.teknoscape.com.au/forums/archive/index.php/t-51845.html)
 
 ## Event Details
 

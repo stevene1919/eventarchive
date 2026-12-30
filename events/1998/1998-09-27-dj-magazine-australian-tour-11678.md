@@ -6,6 +6,10 @@ date: "1998-09-27"
 event_type: "Tour"
 venues:
   - "The Globe Nightclub"
+promoters:
+  - "Delirium"
+  - "Spiral Promotions"
+  - "XLR8"
 age_restriction: "18+"
 data_verified: true
 ---
@@ -16,10 +20,10 @@ data_verified: true
 
 - **Date:** Sunday September 27th 1998 • 21:00 — 07:00 (+1)
 - **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000)
+- **Promoters:** Delirium, Spiral Promotions, XLR8
 - **Type:** Tour
 - **Age Restriction:** 18+
-- **Links:** [Source](http://hutchosravepage.com/review98.htm
-https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
+- **Links:** [Source 1](http://hutchosravepage.com/review98.htm) · [Source 2](https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 
@@ -43,8 +47,16 @@ Venue: Globe Nightclub.
 ## Lineup
 
 - **Andy Morris**
+- **Chad D**
 - **Chris Coco**
+- **Dave Jackson**
+- **Flex**
+- **Jase From Outta Space**
+- **Kriece**
 - **Luke Slater**
+- **Mr. Whippy**
+- **Puff**
+- **Troy**
 
 <details>
 <summary><strong>Legacy Lineup Text</strong></summary>

@@ -10,6 +10,8 @@ data_verified: false
 
 # Habitat presents Goodfella (KINK)
 
+![Habitat presents Goodfella (KINK)](../../assets/events/13093.jpg)
+
 - **Date:** Friday December 14th 2007
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12212/Habitat_presents_Goodfella_(KINK).html)

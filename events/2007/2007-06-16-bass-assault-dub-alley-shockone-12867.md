@@ -20,3 +20,12 @@ Featuring: Dub Alley, ShockOne, Mystique, Morry, alba, Fusion
 Venue: Maxx nightclub
 
 - Source: Teknoscape eventguide #11936
+
+## Lineup
+
+- **Alba**
+- **Dub Alley**
+- **Fusion**
+- **Morry**
+- **Mystique**
+- **ShockOne**

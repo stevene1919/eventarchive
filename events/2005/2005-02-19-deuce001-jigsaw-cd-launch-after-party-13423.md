@@ -3,14 +3,16 @@ id: 13423
 name: "deuce001 jigsaw CD launch & after party"
 year: 2005
 date: "2005-02-19"
+venues:
+  - "Luxe Bar"
 data_verified: false
 ---
 
 # deuce001 jigsaw CD launch & after party
 
 - **Date:** Saturday February 19th 2005 • 19:00 — 23:00
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11188/deuce001_jigsaw_CD_launch__and__after_party__-_19_Feb.html
-https://web.archive.org/web/20050722022722/http://www.teknoscape.com.au/forums/archive/index.php/t-18230.html)
+- **Venue:** Luxe Bar (446 Beaufort Street, Highgate, WA 6003)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11188/deuce001_jigsaw_CD_launch__and__after_party__-_19_Feb.html) · [Source 2](https://web.archive.org/web/20050722022722/http://www.teknoscape.com.au/forums/archive/index.php/t-18230.html)
 
 ## Event Details
 

@@ -10,6 +10,8 @@ data_verified: false
 
 # DJ Wag aka Yakooza
 
+![DJ Wag aka Yakooza](../../assets/events/12823.jpg)
+
 - **Date:** Friday May 11th 2007 • 22:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11864/DJ_Wag_aka_Yakooza.html)

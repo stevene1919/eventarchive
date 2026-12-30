@@ -5,6 +5,8 @@ year: 2005
 date: "2005-06-17"
 venues:
   - "Ambar"
+promoters:
+  - "Ambar"
 data_verified: false
 ---
 
@@ -14,6 +16,7 @@ data_verified: false
 
 - **Date:** Friday June 17th 2005 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
+- **Promoters:** Ambar
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11265/The_Punters_Choice_-_17_Jun.html)
 
 ## Event Details

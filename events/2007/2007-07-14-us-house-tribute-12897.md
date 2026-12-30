@@ -20,3 +20,11 @@ Featuring: djs terry waites, ralphski, james a, flex & big ben mac
 Venue: geisha bar
 
 - Source: Teknoscape eventguide #11976
+
+## Lineup
+
+- **Ben Mac**
+- **Flex**
+- **James A**
+- **Ralphski**
+- **Terry Waites**

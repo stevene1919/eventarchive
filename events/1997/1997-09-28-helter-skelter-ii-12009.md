@@ -16,8 +16,7 @@ data_verified: true
 - **Date:** Sunday September 28th 1997
 - **Venue:** The Embassy Ballroom (240 Adelaide Terrace, Perth, WA 6000)
 - **Type:** Festival
-- **Links:** [Source](http://hutchosravepage.com/review97.htm
-https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/past97.html)
+- **Links:** [Source 1](http://hutchosravepage.com/review97.htm) · [Source 2](https://web.archive.org/web/20100609175444/http://www.teknoscape.com.au/events/past97.html)
 
 ## Event Details
 

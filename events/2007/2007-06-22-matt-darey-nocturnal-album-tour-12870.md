@@ -20,3 +20,8 @@ Featuring: Matt Darey (UK) & Ahmet (Melbourne)
 Venue: Rise
 
 - Source: Teknoscape eventguide #11899
+
+## Lineup
+
+- **Ahmet**
+- **Matt Darey**

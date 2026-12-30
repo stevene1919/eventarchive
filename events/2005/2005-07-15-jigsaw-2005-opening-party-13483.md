@@ -17,8 +17,7 @@ data_verified: false
 - **Date:** Friday July 15th 2005 • 19:30
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Promoters:** Deuce
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11296/jigsaw_2005_opening_party_-_15_Jul.html
-https://web.archive.org/web/20050723083921/http://www.teknoscape.com.au/forums/archive/index.php/t-20796.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11296/jigsaw_2005_opening_party_-_15_Jul.html) · [Source 2](https://web.archive.org/web/20050723083921/http://www.teknoscape.com.au/forums/archive/index.php/t-20796.html)
 
 ## Event Details
 

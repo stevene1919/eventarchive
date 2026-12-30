@@ -11,6 +11,8 @@ data_verified: false
 
 # Revival @ Elysium
 
+![Revival @ Elysium](../../assets/events/13918.jpg)
+
 - **Date:** Friday October 5th 2001
 - **Venue:** Elysium (Mountain Tce) (Mountain Terrace, Northbridge, WA 6003)
 - **Age Restriction:** 18+

@@ -3,12 +3,15 @@ id: 14183
 name: "Hierarchy pres. Prins Thomas (NOR) @ FRINGE WORLD Festival 2012"
 year: 2012
 date: "2012-01-25"
+venues:
+  - "The Spiegeltent"
 data_verified: false
 ---
 
 # Hierarchy pres. Prins Thomas (NOR) @ FRINGE WORLD Festival 2012
 
 - **Date:** Wednesday January 25th 2012
+- **Venue:** The Spiegeltent (Perth Cultural Centre, Northbridge, WA 6003)
 - **Links:** [Source 1](https://web.archive.org/web/20120426011809/http://www.teknoscape.com.au/event/hierarchy-pres-prins-thomas-nor-fringe-world-festival-2012/) · [Source 2](https://web.archive.org/web/20120405091338/http://www.teknoscape.com.au/forums/archive/index.php/t-54686.html)
 
 ## Event Details

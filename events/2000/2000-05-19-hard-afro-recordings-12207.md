@@ -18,7 +18,7 @@ data_verified: false
 ![Hard Afro Recordings](../../assets/events/12207.jpg)
 
 - **Date:** Friday May 19th 2000 • 21:00 — 05:00 (+1)
-- **Venue:** The Drum Club
+- **Venue:** The Drum Club (Mountain Terrace, Northbridge, WA 6003)
 - **Promoters:** Bass Agenda, Resin Crew
 - **Type:** Club Night
 - **Age Restriction:** 18+

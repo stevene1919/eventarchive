@@ -6,6 +6,8 @@ date: "1998-07-18"
 event_type: "Club Night"
 venues:
   - "Gravity Nightclub"
+promoters:
+  - "Gravity"
 age_restriction: "18+"
 data_verified: true
 ---
@@ -16,10 +18,10 @@ data_verified: true
 
 - **Date:** Saturday July 18th 1998
 - **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)
+- **Promoters:** Gravity
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source](http://hutchosravepage.com/review98.htm
-https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
+- **Links:** [Source 1](http://hutchosravepage.com/review98.htm) · [Source 2](https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 

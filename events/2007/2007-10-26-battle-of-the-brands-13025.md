@@ -10,6 +10,8 @@ data_verified: false
 
 # Battle of the Brands
 
+![Battle of the Brands](../../assets/events/13025.jpg)
+
 - **Date:** Friday October 26th 2007 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12118/Battle_of_the_Brands.html)
@@ -33,3 +35,8 @@ Doors Open: 10pm
 www.myspace.com/ambarniteclub
 
 - Source: Teknoscape eventguide #12118
+
+## Lineup
+
+- **Bourgeois Bogan DJs**
+- **Nyquist Freqs**

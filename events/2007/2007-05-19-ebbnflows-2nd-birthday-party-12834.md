@@ -10,6 +10,8 @@ data_verified: false
 
 # EbbnFlows 2nd Birthday Party
 
+![EbbnFlows 2nd Birthday Party](../../assets/events/12834.jpg)
+
 - **Date:** Saturday May 19th 2007 • 19:30 — 02:00 (+1)
 - **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11875/EbbnFlows_2nd_Birthday_Party.html)

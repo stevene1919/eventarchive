@@ -15,6 +15,8 @@ data_verified: false
 
 # Ministry of Sound 'Club Nation'
 
+![Ministry of Sound 'Club Nation'](../../assets/events/13969.jpg)
+
 - **Date:** Saturday July 6th 2002
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003); The Globe Nightclub (393 Murray Street, Perth WA 6000); Old Berlin (Corner of Roe Street & Milligan Street, Northbridge WA 6003)
 - **Promoters:** Delirium

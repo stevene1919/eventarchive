@@ -14,8 +14,7 @@ data_verified: false
 
 - **Date:** Friday July 15th 2005 • 21:00
 - **Venue:** The Church Nightclub (69 Lake Street, Northbridge, WA 6003)
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11291/Plastic_Surgery_-_15_Jul.html
-https://web.archive.org/web/20050723083655/http://www.teknoscape.com.au/forums/archive/index.php/t-20681.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11291/Plastic_Surgery_-_15_Jul.html) · [Source 2](https://web.archive.org/web/20050723083655/http://www.teknoscape.com.au/forums/archive/index.php/t-20681.html)
 
 ## Event Details
 

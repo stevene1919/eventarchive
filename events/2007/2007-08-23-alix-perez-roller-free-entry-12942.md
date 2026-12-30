@@ -20,3 +20,7 @@ Featuring: Alix Perez (UK) - Shogun Audio / Liquid V
 Venue: Rosemount Hotel - 459 Fitzgerald St, North Perth
 
 - Source: Teknoscape eventguide #12040
+
+## Lineup
+
+- **Alix Perez**

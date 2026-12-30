@@ -20,3 +20,7 @@ Featuring: Smash & Grab
 Venue: Heat
 
 - Source: Teknoscape eventguide #12054
+
+## Lineup
+
+- **Smash & Grab**

@@ -13,7 +13,7 @@ Total events: **89**
 | Fri 26 Feb 2010 | [Hixxy & MC Storm](./2010-02-26-hixxy-mc-storm-13742.md) | Rise Nightclub |  |
 | Fri 26 Feb 2010 | [LOKALS OF LIQUID FUNK](./2010-02-26-lokals-of-liquid-funk-13744.md) | Bar 138 |  |
 | Fri 26 Feb 2010 | [Open Decks Sessions! 2010 Ver 2.3](./2010-02-26-open-decks-sessions-2010-ver-2-3-13740.md) | Velvet Lounge |  |
-| Fri 26 Feb 2010 | [ReGrooved: Launch Party](./2010-02-26-regrooved-launch-party-13743.md) |  |  |
+| Fri 26 Feb 2010 | [ReGrooved: Launch Party](./2010-02-26-regrooved-launch-party-13743.md) | Leederville Hotel |  |
 | Sat 27 Feb 2010 | [FILYGORGEOUS- PRE PARTY](./2010-02-27-filygorgeous-pre-party-13746.md) | The Sapphire Bar |  |
 | Sat 27 Feb 2010 | [Revolution](./2010-02-27-revolution-13745.md) | Rise Nightclub |  |
 | Sun 28 Feb 2010 | [fork.](./2010-02-28-fork-13748.md) | Geisha Nightclub |  |
@@ -74,7 +74,7 @@ Total events: **89**
 | Fri 17 Sep 2010 | [Habitat presents THE CLASSICS](./2010-09-17-habitat-presents-the-classics-13799.md) | Geisha Nightclub |  |
 | Fri 17 Sep 2010 | [OnTheFloor w/Martyn/Samiyam/Illumsphere/TokiMonsta](./2010-09-17-onthefloor-w-martyn-samiyam-illumsphere-tokimonsta-13798.md) | Villa Nightclub |  |
 | Fri 24 Sep 2010 | [Boomtick presents Lee Burridge](./2010-09-24-boomtick-presents-lee-burridge-13800.md) | Ambar |  |
-| Sat 25 Sep 2010 | [DJ Relief 3 - REACTIVATE](./2010-09-25-dj-relief-3-reactivate-13801.md) |  |  |
+| Sat 25 Sep 2010 | [DJ Relief 3 - REACTIVATE](./2010-09-25-dj-relief-3-reactivate-13801.md) | The Claremont Hotel |  |
 | Sun 26 Sep 2010 | [Parklife 2010](./2010-09-26-parklife-2010-1533.md) | Wellington Square | Festival |
 | Fri 8 Oct 2010 | [Godskitchen White Party](./2010-10-08-godskitchen-white-party-185.md) | Metro City | Tour |
 | Wed 27 Oct 2010 | [Concord Dawn at Shape Bar](./2010-10-27-concord-dawn-at-shape-bar-11395.md) | Shape Bar | Club Night |
@@ -88,7 +88,7 @@ Total events: **89**
 | Sun 26 Dec 2010 | [Breakfest 2010 (10th Anniversary)](./2010-12-26-breakfest-2010-10th-anniversary-183.md) | Belvoir Amphitheatre | Festival |
 | Sun 26 Dec 2010 | [Resonate Boxing Day](./2010-12-26-resonate-boxing-day-13806.md) | Rise Nightclub |  |
 | Wed 29 Dec 2010 | [4 Strings](./2010-12-29-4-strings-13807.md) | Rise Nightclub |  |
-| Fri 31 Dec 2010 | [Armin Only - Melbourne NYE](./2010-12-31-armin-only-melbourne-nye-13808.md) |  |  |
+| Fri 31 Dec 2010 | [Armin Only - Melbourne NYE](./2010-12-31-armin-only-melbourne-nye-13808.md) | Etihad Stadium |  |
 | Fri 31 Dec 2010 | [Boomtick pres. Challenger Ready? NYE at Ambar](./2010-12-31-boomtick-pres-challenger-ready-nye-at-ambar-13811.md) | Ambar |  |
 | Fri 31 Dec 2010 | [New Years Eve @ Rise](./2010-12-31-new-years-eve-rise-13812.md) | Rise Nightclub |  |
 | Fri 31 Dec 2010 | [NYExcuse feat. Kele (Bloc Party) DJ set](./2010-12-31-nyexcuse-feat-kele-bloc-party-dj-set-13810.md) | Villa Nightclub |  |

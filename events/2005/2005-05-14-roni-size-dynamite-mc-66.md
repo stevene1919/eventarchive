@@ -22,8 +22,7 @@ data_verified: true
 - **Promoters:** Base 101, Loaded Dice
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20060914150447/http://www.teknoscape.com.au/eventguide/11229/Roni_Size_+_MC_Dynamite_-_14_May.html
-https://web.archive.org/web/20050722022526/http://www.teknoscape.com.au/forums/archive/index.php/t-19150.html)
+- **Links:** [Source 1](https://web.archive.org/web/20060914150447/http://www.teknoscape.com.au/eventguide/11229/Roni_Size_+_MC_Dynamite_-_14_May.html) · [Source 2](https://web.archive.org/web/20050722022526/http://www.teknoscape.com.au/forums/archive/index.php/t-19150.html)
 
 ## Event Details
 

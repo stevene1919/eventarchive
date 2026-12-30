@@ -5,6 +5,8 @@ year: 2009
 date: "2009-07-24"
 venues:
   - "Rise Nightclub"
+promoters:
+  - "Rise Niteclub"
 data_verified: false
 ---
 
@@ -14,6 +16,7 @@ data_verified: false
 
 - **Date:** Friday July 24th 2009 • 22:00 — 06:00 (+1)
 - **Venue:** Rise Nightclub (139 James Street, Northbridge WA 6003)
+- **Promoters:** Rise Niteclub
 - **Links:** [Source](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12960/Ernesto_vs_Bastian_(NL).html)
 
 ## Event Details

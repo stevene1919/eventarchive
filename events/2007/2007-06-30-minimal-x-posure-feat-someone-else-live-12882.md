@@ -10,6 +10,8 @@ data_verified: false
 
 # Minimal X-Posure feat. Someone Else Live
 
+![Minimal X-Posure feat. Someone Else Live](../../assets/events/12882.jpg)
+
 - **Date:** Saturday June 30th 2007 • 21:00 — 02:00 (+1)
 - **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11943/Minimal_X-Posure_feat._Someone_Else_Live.html)

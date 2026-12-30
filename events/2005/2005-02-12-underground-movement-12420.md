@@ -4,6 +4,8 @@ name: "Underground Movement"
 year: 2005
 date: "2005-02-12"
 event_type: "All Ages (AA)"
+promoters:
+  - "MaD"
 age_restriction: "All Ages"
 data_verified: false
 ---
@@ -13,6 +15,7 @@ data_verified: false
 ![Underground Movement](../../assets/events/12420.jpg)
 
 - **Date:** Saturday February 12th 2005 • 20:00 —  (+1)
+- **Promoters:** MaD
 - **Type:** All Ages (AA)
 - **Age Restriction:** All Ages
 - **Links:** [Source 1](https://web.archive.org/web/20050426133816/http://www.influencez.net/past_events.php?year=05) · [Source 2](https://hutchosravepage.com/review2005.htm) · [Source 3](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11168/Underground_Movement__All_ages_-_12_Feb.html) · [Source 4](https://web.archive.org/web/20050722023216/http://www.teknoscape.com.au/forums/archive/index.php/t-17886.html)
@@ -52,6 +55,8 @@ R.O.A.R. Doors open 8pm  Late
 This is a charity event proceeds go to Tsunami Aid Organizations
 
 - Source: Teknoscape eventguide archive
+
+[Flyer] Presented by MaD Productions & Xstatic Events.
 
 ## Lineup
 

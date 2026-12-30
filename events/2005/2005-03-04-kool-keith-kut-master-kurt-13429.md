@@ -12,8 +12,7 @@ data_verified: false
 
 - **Date:** Friday March 4th 2005
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11201/Kool_Keith__and__Kut_Master_Kurt_-_4_Mar.html
-https://web.archive.org/web/20050722022809/http://www.teknoscape.com.au/forums/archive/index.php/t-18282.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11201/Kool_Keith__and__Kut_Master_Kurt_-_4_Mar.html) · [Source 2](https://web.archive.org/web/20050722022809/http://www.teknoscape.com.au/forums/archive/index.php/t-18282.html)
 
 ## Event Details
 

@@ -10,6 +10,8 @@ data_verified: false
 
 # M.O.S. Electro House Sessions
 
+![M.O.S. Electro House Sessions](../../assets/events/13209.jpg)
+
 - **Date:** Friday March 28th 2008
 - **Venue:** Capitol (393 Murray Street, Perth WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12339/M.O.S._Electro_House_Sessions.html)

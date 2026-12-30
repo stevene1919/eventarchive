@@ -10,6 +10,8 @@ data_verified: false
 
 # One A.M. Battle of the sexes
 
+![One A.M. Battle of the sexes](../../assets/events/12819.jpg)
+
 - **Date:** Friday April 27th 2007
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11834/One_A.M._Battle_of_the_sexes.html)

@@ -12,6 +12,8 @@ data_verified: false
 
 # Industry Sunday Sessions
 
+![Industry Sunday Sessions](../../assets/events/12791.jpg)
+
 - **Date:** Sunday February 25th 2007 • 14:00 — 22:00
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Promoters:** Inhibit

@@ -10,6 +10,8 @@ data_verified: false
 
 # Chris Fraser, Elroy & Tom Piper
 
+![Chris Fraser, Elroy & Tom Piper](../../assets/events/13042.jpg)
+
 - **Date:** Friday November 9th 2007
 - **Venue:** Metropolis Fremantle (58 South Terrace, Fremantle, WA 6160)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12113/Chris_Fraser,_Elroy__and__Tom_Piper.html)

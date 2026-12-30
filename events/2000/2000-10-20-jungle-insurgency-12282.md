@@ -14,10 +14,10 @@ data_verified: false
 
 # Jungle Insurgency
 
-![Jungle Insurgency](../../assets/events/12282.gif)
+![Jungle Insurgency](../../assets/events/12282.jpg)
 
 - **Date:** Friday October 20th 2000
-- **Venue:** The Drum Club
+- **Venue:** The Drum Club (Mountain Terrace, Northbridge, WA 6003)
 - **Promoters:** The Drum Club
 - **Type:** Club Night
 - **Age Restriction:** 18+

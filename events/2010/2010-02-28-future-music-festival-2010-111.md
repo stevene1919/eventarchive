@@ -22,7 +22,7 @@ data_verified: true
 - **Promoters:** Future Entertainment, Mellen Events
 - **Type:** Festival
 - **Age Restriction:** 18+
-- **Links:** [Source 1](https://web.archive.org/web/20091221083507/http://www.mellenevents.com/event/future_music_festival_2010) · [Source 2](thatfestivalsite.com/festival/Future%20Music%20Festival?year=2010) · [Source 3](https://web.archive.org/web/20100227053624/http://www.teknoscape.com.au/eventguide/13135/Future_Music_Festival.html)
+- **Links:** [Source 1](https://web.archive.org/web/20091221083507/http://www.mellenevents.com/event/future_music_festival_2010) · [Source 2](https://web.archive.org/web/20100227053624/http://www.teknoscape.com.au/eventguide/13135/Future_Music_Festival.html)
 
 ## Event Details
 

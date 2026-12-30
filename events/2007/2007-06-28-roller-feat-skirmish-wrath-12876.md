@@ -20,3 +20,11 @@ Featuring: kent / SKIRMISH / blend / WRATH / dart
 Venue: The Rosemount Hotel, 459 Fitzgerald St, North Perth
 
 - Source: Teknoscape eventguide #11960
+
+## Lineup
+
+- **Blend**
+- **Dart**
+- **Kent**
+- **Skirmish**
+- **Wrath**

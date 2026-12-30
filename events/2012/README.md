@@ -1,6 +1,6 @@
 # Events — 2012
 
-Total events: **88**
+Total events: **91**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -8,7 +8,7 @@ Total events: **88**
 | Fri 13 Jan 2012 | [Habitat presents Darren Emerson (UNDERWORLD)](./2012-01-13-habitat-presents-darren-emerson-underworld-14181.md) | Geisha Nightclub |  |
 | Fri 13 Jan 2012 | [Infexious - Black Friday Edition](./2012-01-13-infexious-black-friday-edition-232.md) | Club Bayview | Club Night |
 | Fri 20 Jan 2012 | [FORK – Friday 20th January](./2012-01-20-fork-friday-20th-january-14175.md) | Geisha Nightclub |  |
-| Wed 25 Jan 2012 | [Hierarchy pres. Prins Thomas (NOR) @ FRINGE WORLD Festival 2012](./2012-01-25-hierarchy-pres-prins-thomas-nor-fringe-world-festival-2012-14183.md) |  |  |
+| Wed 25 Jan 2012 | [Hierarchy pres. Prins Thomas (NOR) @ FRINGE WORLD Festival 2012](./2012-01-25-hierarchy-pres-prins-thomas-nor-fringe-world-festival-2012-14183.md) | The Spiegeltent |  |
 | Fri 27 Jan 2012 | [Boomtick pres Bass Kleph](./2012-01-27-boomtick-pres-bass-kleph-14249.md) | Ambar |  |
 | Sat 28 Jan 2012 | [Big Ape ft DEATHFACE](./2012-01-28-big-ape-ft-deathface-14157.md) | Shape Bar |  |
 | Sat 28 Jan 2012 | [DJ yoda pres The Wonderful World of DJ Yoda](./2012-01-28-dj-yoda-pres-the-wonderful-world-of-dj-yoda-14250.md) | Villa Nightclub |  |
@@ -22,7 +22,7 @@ Total events: **88**
 | Fri 17 Feb 2012 | [fork. friday 17th feb](./2012-02-17-fork-friday-17th-feb-14174.md) | Geisha Nightclub |  |
 | Sat 18 Feb 2012 | [AC Slater : Guest List Only Show!](./2012-02-18-ac-slater-guest-list-only-show-14151.md) | Villa Nightclub |  |
 | Sat 25 Feb 2012 | [Big Ape](./2012-02-25-big-ape-14155.md) | Shape Bar |  |
-| Sat 25 Feb 2012 | [Boomtick pres The Cuban Brothers : The Bakery :](./2012-02-25-boomtick-pres-the-cuban-brothers-the-bakery-14168.md) | The Bakery |  |
+| Sat 25 Feb 2012 | [Boomtick pres The Cuban Brothers : The Bakery](./2012-02-25-boomtick-pres-the-cuban-brothers-the-bakery-14168.md) | The Bakery |  |
 | Sun 26 Feb 2012 | [BassNotion presents AraabMUZIK](./2012-02-26-bassnotion-presents-araabmuzik-14154.md) | The Bakery |  |
 | Fri 2 Mar 2012 | [Fresh Produce](./2012-03-02-fresh-produce-14177.md) | Ambar |  |
 | Sat 3 Mar 2012 | [HUDSON MOHAWKE & RUSTIE (WARP/LUCKY ME) @ THE BAKERY](./2012-03-03-hudson-mohawke-rustie-warp-lucky-me-the-bakery-14185.md) | The Bakery |  |
@@ -47,7 +47,7 @@ Total events: **88**
 | Thu 5 Apr 2012 | [M.A.N.D.Y.](./2012-04-05-m-a-n-d-y-14153.md) | Shape Bar |  |
 | Thu 5 Apr 2012 | [Villa’s 3rd Birthday feat THE FREESTYLERS & MARTEN HØRGER](./2012-04-05-villa-s-3rd-birthday-feat-the-freestylers-marten-h-rger-14198.md) | Villa Nightclub |  |
 | Sat 7 Apr 2012 | [Japan 4 feat Bitrok](./2012-04-07-japan-4-feat-bitrok-14186.md) | Ambar |  |
-| Sat 7 Apr 2012 | [Van She Tech – Rooftop Party](./2012-04-07-van-she-tech-rooftop-party-14197.md) |  |  |
+| Sat 7 Apr 2012 | [Van She Tech – Rooftop Party](./2012-04-07-van-she-tech-rooftop-party-14197.md) | The Aviary |  |
 | Sun 8 Apr 2012 | [Grizzled 004 feat TC, SKISM, ZOMBOY, INSPECTOR DUBPLATE, BEATAUCUE](./2012-04-08-grizzled-004-feat-tc-skism-zomboy-inspector-dubplate-beataucue-14178.md) | Capitol |  |
 | Fri 13 Apr 2012 | [Force Majeure : Friday 13th Party feat Doctor Werewolf : Ambar : Friday 13 March](./2012-04-13-force-majeure-friday-13th-party-feat-doctor-werewolf-ambar-friday-13-mar-14172.md) | Ambar |  |
 | Sat 14 Apr 2012 | [Big Ape](./2012-04-14-big-ape-14251.md) |  |  |
@@ -84,6 +84,8 @@ Total events: **88**
 | Fri 19 Oct 2012 | [Boomtick pres Micky Slim \| Fri 19 October \| Ambar](./2012-10-19-boomtick-pres-micky-slim-fri-19-october-ambar-14269.md) | Ambar |  |
 | Fri 26 Oct 2012 | [Boomtick pres Douster : Fri 26 October : Ambar](./2012-10-26-boomtick-pres-douster-fri-26-october-ambar-14270.md) | Ambar |  |
 | Fri 2 Nov 2012 | [London Elektricity & Dynamite MC](./2012-11-02-london-elektricity-dynamite-mc-234.md) | Metro City | Club Night |
+| Sat 3 Nov 2012 | [10 YEARS OF PHD TOUR](./2012-11-03-10-years-of-phd-tour-14349.md) |  |  |
+| Sun 4 Nov 2012 | [Amon Vision pres. Gareth Emery](./2012-11-04-amon-vision-pres-gareth-emery-14348.md) |  |  |
 | Sat 17 Nov 2012 | [Electrified - Xmas Edition](./2012-11-17-electrified-xmas-edition-222.md) | Gilkisons Dance Studio | Club Night |
 | Sun 25 Nov 2012 | [Stereosonic 2012](./2012-11-25-stereosonic-2012-1534.md) | Claremont Showgrounds | Festival |
 | Sun 2 Dec 2012 | [Perth Dance Music Awards 2012](./2012-12-02-perth-dance-music-awards-2012-223.md) | The Court Hotel | Other |
@@ -92,3 +94,4 @@ Total events: **88**
 | Mon 17 Dec 2012 | [Force & Technology Corps Secret Warehouse Party](./2012-12-17-force-technology-corps-secret-warehouse-party-219.md) |  | Warehouse Party |
 | Wed 26 Dec 2012 | [Breakfest 2012](./2012-12-26-breakfest-2012-218.md) | Belvoir Amphitheatre | Festival |
 | 30–31 Dec 2012 | [Origin NYE 2012/13](./2012-12-30-origin-nye-2012-13-1520.md) | Fairbridge Village | Festival |
+| Mon 31 Dec 2012 | [Sunrise NYE](./2012-12-31-sunrise-nye-14352.md) |  | All Ages (AA) |

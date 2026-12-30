@@ -12,6 +12,8 @@ data_verified: false
 
 # Virus - Infected Mushroom
 
+![Virus - Infected Mushroom](../../assets/events/11372.jpg)
+
 - **Date:** Sunday March 2nd 2008 • 21:00 — 05:00 (+1)
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Type:** Club Show

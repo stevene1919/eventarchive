@@ -11,6 +11,8 @@ data_verified: false
 
 # Perth Dance Music Awards party
 
+![Perth Dance Music Awards party](../../assets/events/14057.jpg)
+
 - **Date:** Sunday October 26th 2003
 - **Venue:** Leederville Hotel (742 Newcastle Street, Leederville, WA 6007)
 - **Age Restriction:** 18+

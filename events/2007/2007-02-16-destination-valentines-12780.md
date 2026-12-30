@@ -10,6 +10,8 @@ data_verified: false
 
 # Destination? Valentines
 
+![Destination? Valentines](../../assets/events/12780.jpg)
+
 - **Date:** Friday February 16th 2007
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11792/Destination?_Valentines.html)

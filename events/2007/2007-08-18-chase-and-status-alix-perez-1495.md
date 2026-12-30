@@ -15,6 +15,8 @@ data_verified: true
 
 # Chase and Status + Alix Perez
 
+![Chase and Status + Alix Perez](../../assets/events/1495.jpg)
+
 - **Date:** Saturday August 18th 2007 • 22:00 — 06:00 (+1)
 - **Venue:** Gilkisons Dance Studio (45 Murray Street, Perth, WA 6000); Talk of the Town Ballroom (4 Carson Road, Malaga, WA 6090)
 - **Promoters:** Naras Entertainment

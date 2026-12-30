@@ -13,6 +13,8 @@ data_verified: false
 
 # Plan B - Digital After Party
 
+![Plan B - Digital After Party](../../assets/events/13917.jpg)
+
 - **Date:** Monday October 1st 2001
 - **Venue:** Grosvenor Performance Arena (Corner of Hill Street & Hay Street, Perth WA 6000)
 - **Promoters:** Blend Productions

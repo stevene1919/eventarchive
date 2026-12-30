@@ -8,6 +8,8 @@ data_verified: false
 
 # Fat Freddys Drop
 
+![Fat Freddys Drop](../../assets/events/13521.jpg)
+
 - **Date:** Saturday October 29th 2005 • 20:00 — 00:00 (+1)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11358/Fat_Freddys_Drop_.html)
 

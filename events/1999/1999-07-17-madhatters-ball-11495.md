@@ -12,7 +12,7 @@ data_verified: false
 
 # MadHatters Ball
 
-![MadHatters Ball](../../assets/events/11495.gif)
+![MadHatters Ball](../../assets/events/11495.jpg)
 
 - **Date:** Saturday July 17th 1999 • 21:00 — 06:00 (+1)
 - **Venue:** Gravity Nightclub (105 Francis Street, Northbridge, WA 6003)

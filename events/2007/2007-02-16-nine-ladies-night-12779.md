@@ -10,6 +10,8 @@ data_verified: false
 
 # Nine: Ladies Night
 
+![Nine: Ladies Night](../../assets/events/12779.jpg)
+
 - **Date:** Friday February 16th 2007 • 22:00
 - **Venue:** The Nine (234 William Street, Northbridge, WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11782/Nine-_Ladies_Night.html)

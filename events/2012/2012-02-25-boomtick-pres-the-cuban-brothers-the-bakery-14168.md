@@ -1,6 +1,6 @@
 ---
 id: 14168
-name: "Boomtick pres The Cuban Brothers : The Bakery :"
+name: "Boomtick pres The Cuban Brothers : The Bakery"
 year: 2012
 date: "2012-02-25"
 venues:
@@ -10,7 +10,7 @@ promoters:
 data_verified: false
 ---
 
-# Boomtick pres The Cuban Brothers : The Bakery :
+# Boomtick pres The Cuban Brothers : The Bakery
 
 - **Date:** Saturday February 25th 2012 • 21:00
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)

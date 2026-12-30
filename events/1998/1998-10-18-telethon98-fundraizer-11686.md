@@ -18,8 +18,7 @@ data_verified: true
 - **Venue:** Hellenic Club of WA (75 Stirling Street, Perth, WA 6000)
 - **Type:** Club Night
 - **Age Restriction:** All Ages
-- **Links:** [Source](http://hutchosravepage.com/review98.htm
-https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
+- **Links:** [Source 1](http://hutchosravepage.com/review98.htm) · [Source 2](https://web.archive.org/web/20100609175949/http://www.teknoscape.com.au/events/past98.html)
 
 ## Event Details
 

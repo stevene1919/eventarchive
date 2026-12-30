@@ -9,6 +9,8 @@ data_verified: false
 
 # Rush Exhibition
 
+![Rush Exhibition](../../assets/events/14087.jpg)
+
 - **Date:** Saturday May 15th 2004
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100519124642/http://www.teknoscape.com.au/events/past.html)

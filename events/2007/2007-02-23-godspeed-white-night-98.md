@@ -17,6 +17,8 @@ data_verified: true
 
 # Godspeed : White Night
 
+![Godspeed : White Night](../../assets/events/98.jpg)
+
 - **Date:** Friday February 23rd 2007 • 21:00 — 06:00 (+1)
 - **Venue:** Skate International (202 Winton Road, Joondalup, WA 6027); Maxx Nightclub (49 Boas Avenue, Joondalup, WA 6027)
 - **Promoters:** Drum Media, F.O.R.C.E, The DJ Factory

@@ -14,6 +14,8 @@ data_verified: false
 
 # DJ Friction & The Upbeats
 
+![DJ Friction & The Upbeats](../../assets/events/121.jpg)
+
 - **Date:** Sunday April 8th 2007 • 18:00 — 02:00 (+1)
 - **Venue:** The Deen (90 Aberdeen Street, Northbridge, WA 6003)
 - **Promoters:** Loaded Dice

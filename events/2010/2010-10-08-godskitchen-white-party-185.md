@@ -21,7 +21,7 @@ data_verified: true
 - **Promoters:** Mellen Events
 - **Type:** Tour
 - **Age Restriction:** 18+
-- **Links:** [Facebook](https://www.facebook.com/events/1112505162098203/)
+- **Links:** [Facebook](https://www.facebook.com/events/1112505162098203/) · [Source](https://web.archive.org/web/20110217124652/http://www.mellenevents.com/event/godskitchen__2010_white_party)
 
 ## Event Details
 

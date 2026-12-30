@@ -12,8 +12,7 @@ data_verified: false
 
 - **Date:** Saturday April 23rd 2005 • 21:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11227/Synthetic_Beats_CD_Launch_Party_-_23_Apr.html
-https://web.archive.org/web/20050722021018/http://www.teknoscape.com.au/forums/archive/index.php/t-19128.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11227/Synthetic_Beats_CD_Launch_Party_-_23_Apr.html) · [Source 2](https://web.archive.org/web/20050722021018/http://www.teknoscape.com.au/forums/archive/index.php/t-19128.html)
 
 ## Event Details
 

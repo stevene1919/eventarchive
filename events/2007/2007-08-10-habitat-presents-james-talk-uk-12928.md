@@ -20,3 +20,7 @@ Featuring: James Talk
 Venue: Ambar
 
 - Source: Teknoscape eventguide #12017
+
+## Lineup
+
+- **James Talk**

@@ -20,3 +20,12 @@ Featuring: DiiSTORTiiON, Kenny L, Sketchisim, NVS, Hydrogen, Jezahh
 Venue: The Maxx
 
 - Source: Teknoscape eventguide #12048
+
+## Lineup
+
+- **Diistortion**
+- **Hydrogen**
+- **Jezahh**
+- **Kenny L**
+- **NVS**
+- **Sketchism**

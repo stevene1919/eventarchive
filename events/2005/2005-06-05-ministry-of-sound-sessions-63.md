@@ -22,10 +22,7 @@ data_verified: true
 - **Promoters:** Ministry of Sound
 - **Type:** Club Show
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20060914142506/http://www.teknoscape.com.au/eventguide/11248/Ministry_of_Sound_%C2%91Sessions%C2%92_-_5_Jun.html
-https://web.archive.org/web/20050722022818/http://www.teknoscape.com.au/forums/archive/index.php/t-19507.html
-https://web.archive.org/web/20050722021513/http://www.teknoscape.com.au/forums/archive/index.php/t-19525.html
-https://web.archive.org/web/20050723083342/http://www.teknoscape.com.au/forums/archive/index.php/t-19586.html)
+- **Links:** [Source 1](https://web.archive.org/web/20060914142506/http://www.teknoscape.com.au/eventguide/11248/Ministry_of_Sound_%C2%91Sessions%C2%92_-_5_Jun.html) · [Source 2](https://web.archive.org/web/20050722022818/http://www.teknoscape.com.au/forums/archive/index.php/t-19507.html) · [Source 3](https://web.archive.org/web/20050722021513/http://www.teknoscape.com.au/forums/archive/index.php/t-19525.html) · [Source 4](https://web.archive.org/web/20050723083342/http://www.teknoscape.com.au/forums/archive/index.php/t-19586.html)
 
 ## Event Details
 

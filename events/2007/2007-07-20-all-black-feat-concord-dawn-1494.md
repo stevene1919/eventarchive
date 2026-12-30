@@ -14,6 +14,8 @@ data_verified: false
 
 # All Black feat. Concord Dawn
 
+![All Black feat. Concord Dawn](../../assets/events/1494.jpg)
+
 - **Date:** Friday July 20th 2007 • 22:00 — 06:00 (+1)
 - **Venue:** Rosemount Hotel (459 Fitzgerald Street, North Perth, WA 6006)
 - **Promoters:** Loaded Dice

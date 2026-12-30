@@ -20,3 +20,8 @@ Featuring: Sublow, Habitat, BAA, Signal Drivers, NyQuist FreQs
 Venue: Ambar Niteclub
 
 - Source: Teknoscape eventguide #12030
+
+## Lineup
+
+- **Nyquist Freqs**
+- **Signal Drivers**

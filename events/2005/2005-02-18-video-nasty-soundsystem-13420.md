@@ -12,8 +12,7 @@ data_verified: false
 
 - **Date:** Friday February 18th 2005 • 22:00 —  (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11161/Video_Nasty_Soundsystem_-_18_Feb.html
-https://web.archive.org/web/20050722022321/http://www.teknoscape.com.au/forums/archive/index.php/t-17988.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11161/Video_Nasty_Soundsystem_-_18_Feb.html) · [Source 2](https://web.archive.org/web/20050722022321/http://www.teknoscape.com.au/forums/archive/index.php/t-17988.html)
 
 ## Event Details
 

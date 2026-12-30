@@ -12,8 +12,7 @@ data_verified: false
 
 - **Date:** Saturday February 19th 2011
 - **Venue:** Velvet Lounge (639 Beaufort Street, Mount Lawley, WA 6050)
-- **Links:** [Source](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13724/Pineapple_Lounge_turns_1_.html
-https://web.archive.org/web/20110228031431/http://www.teknoscape.com.au/forums/archive/index.php/t-51738.html)
+- **Links:** [Source 1](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13724/Pineapple_Lounge_turns_1_.html) · [Source 2](https://web.archive.org/web/20110228031431/http://www.teknoscape.com.au/forums/archive/index.php/t-51738.html)
 
 ## Event Details
 

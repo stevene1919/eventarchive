@@ -13,6 +13,8 @@ data_verified: false
 
 # Trancemit 10: Fragments from 5 Years
 
+![Trancemit 10: Fragments from 5 Years](../../assets/events/13892.jpg)
+
 - **Date:** Friday May 4th 2001
 - **Venue:** Geisha Nightclub (135A James Street, Northbridge, WA 6003)
 - **Promoters:** Nexus

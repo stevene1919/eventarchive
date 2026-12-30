@@ -4,7 +4,7 @@ Total events: **105**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
-| Sat 1 Jan 2011 | [Southbound 2011](./2011-01-01-southbound-2011-13813.md) |  |  |
+| Sat 1 Jan 2011 | [Southbound 2011](./2011-01-01-southbound-2011-13813.md) | Sir Stewart Bovell Park |  |
 | Sun 2 Jan 2011 | [Habitat 6th Birthday featuring SLAM](./2011-01-02-habitat-6th-birthday-featuring-slam-13814.md) | Geisha Nightclub |  |
 | Sat 8 Jan 2011 | [Summadayze 2011](./2011-01-08-summadayze-2011-54.md) | Supreme Court Gardens | Festival |
 | Sat 22 Jan 2011 | [Dim Sum Presents Hawaii 5.0 Boat Party](./2011-01-22-dim-sum-presents-hawaii-5-0-boat-party-13815.md) |  |  |
@@ -21,10 +21,10 @@ Total events: **105**
 | Fri 25 Feb 2011 | [BoomBox Old Skool Boat Parties](./2011-02-25-boombox-old-skool-boat-parties-13823.md) | Barrack Street Jetty (Swan River Cruise) |  |
 | Fri 25 Feb 2011 | [Challenger Ready? Fresh Produce Edition](./2011-02-25-challenger-ready-fresh-produce-edition-13825.md) | Ambar |  |
 | Fri 25 Feb 2011 | [Phetsta](./2011-02-25-phetsta-13826.md) | Shape Bar |  |
-| Fri 25 Feb 2011 | [RHYTHMATISM9 :: LORN [Brainfeeder]](./2011-02-25-rhythmatism9-lorn-brainfeeder-13824.md) |  |  |
+| Fri 25 Feb 2011 | [RHYTHMATISM9 :: LORN [Brainfeeder]](./2011-02-25-rhythmatism9-lorn-brainfeeder-13824.md) | The Bird |  |
 | Wed 2 Mar 2011 | [BROKEN NOTE (UK)](./2011-03-02-broken-note-uk-13827.md) | Bar Open |  |
 | Fri 4 Mar 2011 | [Destination? Launch Party @ Ambar](./2011-03-04-destination-launch-party-ambar-13829.md) | Ambar |  |
-| Fri 4 Mar 2011 | [Shorty Lounge](./2011-03-04-shorty-lounge-13828.md) |  |  |
+| Fri 4 Mar 2011 | [Shorty Lounge](./2011-03-04-shorty-lounge-13828.md) | Gold Bar |  |
 | Sat 5 Mar 2011 | [DOMINATE 1st Birthday](./2011-03-05-dominate-1st-birthday-214.md) | Gilkisons Dance Studio | Club Night |
 | Sat 5 Mar 2011 | [Dubstep Invasion Tour feat. Kid Kenobi](./2011-03-05-dubstep-invasion-tour-feat-kid-kenobi-13830.md) | Ambar |  |
 | Sun 6 Mar 2011 | [Future Music Festival 2011](./2011-03-06-future-music-festival-2011-1540.md) | Arena Joondalup | Festival |

@@ -16,6 +16,8 @@ data_verified: false
 
 # Ministry of Sound Annual
 
+![Ministry of Sound Annual](../../assets/events/13996.jpg)
+
 - **Date:** Saturday October 26th 2002
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003); The Globe Nightclub (393 Murray Street, Perth WA 6000); Old Berlin (Corner of Roe Street & Milligan Street, Northbridge WA 6003)
 - **Promoters:** Bootnox, Delirium

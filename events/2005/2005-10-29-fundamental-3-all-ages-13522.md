@@ -4,13 +4,18 @@ name: "Fundamental 3 *All ages"
 year: 2005
 date: "2005-10-29"
 event_type: "All Ages (AA)"
+promoters:
+  - "Gravity"
 age_restriction: "All Ages"
 data_verified: false
 ---
 
 # Fundamental 3 *All ages
 
+![Fundamental 3 *All ages](../../assets/events/13522.jpg)
+
 - **Date:** Saturday October 29th 2005 • 20:00 — 06:00 (+1)
+- **Promoters:** Gravity
 - **Type:** All Ages (AA)
 - **Age Restriction:** All Ages
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11367/Fundamental_3_All_ages.html)

@@ -14,6 +14,8 @@ data_verified: false
 
 # Renaissance Summer Ball
 
+![Renaissance Summer Ball](../../assets/events/13877.jpg)
+
 - **Date:** Sunday March 4th 2001
 - **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000); Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Delirium

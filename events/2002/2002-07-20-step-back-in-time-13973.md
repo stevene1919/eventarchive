@@ -11,6 +11,8 @@ data_verified: false
 
 # Step Back in Time
 
+![Step Back in Time](../../assets/events/13973.jpg)
+
 - **Date:** Saturday July 20th 2002
 - **Venue:** Fire & Ice Nightclub (234 William Street, Northbridge, WA 6003)
 - **Age Restriction:** 18+

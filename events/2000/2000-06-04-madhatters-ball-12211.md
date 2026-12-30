@@ -14,6 +14,8 @@ data_verified: false
 
 # Madhatters Ball
 
+![Madhatters Ball](../../assets/events/12211.jpg)
+
 - **Date:** Sunday June 4th 2000 • 20:00 — 07:00 (+1)
 - **Venue:** DC's Nightclub (105 Francis Street, Northbridge, WA 6003)
 - **Promoters:** RaggaBone

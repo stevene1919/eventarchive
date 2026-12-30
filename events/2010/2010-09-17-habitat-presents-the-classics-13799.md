@@ -12,8 +12,7 @@ data_verified: false
 
 - **Date:** Friday September 17th 2010
 - **Venue:** Geisha Nightclub (135A James Street, Northbridge, WA 6003)
-- **Links:** [Source](https://web.archive.org/web/20100826030755/http://www.teknoscape.com.au/eventguide/13569/Habitat_presents_THE_CLASSICS.html
-https://web.archive.org/web/20100826030755/http://www.teknoscape.com.au/eventguide/13570/Habitat_presents_THE_CLASSICS.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100826030755/http://www.teknoscape.com.au/eventguide/13569/Habitat_presents_THE_CLASSICS.html) · [Source 2](https://web.archive.org/web/20100826030755/http://www.teknoscape.com.au/eventguide/13570/Habitat_presents_THE_CLASSICS.html)
 
 ## Event Details
 

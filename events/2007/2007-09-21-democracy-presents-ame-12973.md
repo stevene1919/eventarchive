@@ -12,6 +12,8 @@ data_verified: false
 
 # Democracy Presents Âme
 
+![Democracy Presents Âme](../../assets/events/12973.jpg)
+
 - **Date:** Friday September 21st 2007
 - **Venue:** Bar Open (234 William Street, Northbridge WA 6003)
 - **Promoters:** Democracy

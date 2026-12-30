@@ -11,6 +11,8 @@ data_verified: false
 
 # Nine Residents Night
 
+![Nine Residents Night](../../assets/events/13019.jpg)
+
 - **Date:** Friday October 19th 2007
 - **Venue:** Club 234 (234 William Street, Northbridge WA 6003); Bar Open (234 William Street, Northbridge WA 6003)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/12119/Nine_Residents_Night.html)

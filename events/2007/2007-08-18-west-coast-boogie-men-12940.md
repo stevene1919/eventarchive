@@ -20,3 +20,12 @@ Featuring: lara h , ralphski, warren 10, puff, shaun c , troy
 Venue: geisha bar
 
 - Source: Teknoscape eventguide #12019
+
+## Lineup
+
+- **Lara H**
+- **Puff**
+- **Ralphski**
+- **Shaun C**
+- **Troy**
+- **Warren 10**

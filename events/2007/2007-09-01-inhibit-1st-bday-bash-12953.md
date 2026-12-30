@@ -20,3 +20,7 @@ Featuring: Dub Alley
 Venue: The Maxx
 
 - Source: Teknoscape eventguide #12037
+
+## Lineup
+
+- **Dub Alley**

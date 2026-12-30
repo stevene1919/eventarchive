@@ -20,3 +20,10 @@ Featuring: Mark Doyle, MINd Electric, Strffan Gooch, Rob Sharp
 Venue: Bar Open
 
 - Source: Teknoscape eventguide #12080
+
+## Lineup
+
+- **Mark Doyle**
+- **Mind Electric**
+- **Rob Sharp**
+- **Steffan Gooch**

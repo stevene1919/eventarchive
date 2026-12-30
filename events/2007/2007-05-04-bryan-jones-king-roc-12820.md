@@ -10,6 +10,8 @@ data_verified: false
 
 # Bryan Jones + King Roc
 
+![Bryan Jones + King Roc](../../assets/events/12820.jpg)
+
 - **Date:** Friday May 4th 2007
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11867/Bryan_Jones_+_King_Roc.html)

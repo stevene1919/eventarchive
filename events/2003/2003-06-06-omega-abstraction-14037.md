@@ -13,6 +13,8 @@ data_verified: false
 
 # Omega: Abstraction
 
+![Omega: Abstraction](../../assets/events/14037.jpg)
+
 - **Date:** Friday June 6th 2003
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Omega

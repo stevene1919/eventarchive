@@ -13,6 +13,8 @@ data_verified: false
 
 # WAMi weekender live electronics
 
+![WAMi weekender live electronics](../../assets/events/14092.jpg)
+
 - **Date:** Friday June 4th 2004
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Promoters:** Deuce

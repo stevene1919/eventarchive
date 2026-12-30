@@ -12,6 +12,8 @@ data_verified: false
 
 # The Body Snatchers
 
+![The Body Snatchers](../../assets/events/12831.jpg)
+
 - **Date:** Friday May 18th 2007
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Foreshadows

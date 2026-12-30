@@ -11,6 +11,8 @@ data_verified: false
 
 # Paul Mac Live/Endorphin Live
 
+![Paul Mac Live/Endorphin Live](../../assets/events/13975.jpg)
+
 - **Date:** Friday July 26th 2002
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Age Restriction:** 18+

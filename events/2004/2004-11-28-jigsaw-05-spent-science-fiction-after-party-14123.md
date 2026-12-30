@@ -13,6 +13,8 @@ data_verified: false
 
 # jigsaw 05 :: spent :: science fiction after party
 
+![jigsaw 05 :: spent :: science fiction after party](../../assets/events/14123.jpg)
+
 - **Date:** Sunday November 28th 2004
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Promoters:** Deuce

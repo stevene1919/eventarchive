@@ -13,7 +13,7 @@ data_verified: false
 
 # Stimulant DJ’s – DJ Brisk
 
-![Stimulant DJ’s – DJ Brisk](../../assets/events/14033.gif)
+![Stimulant DJ’s – DJ Brisk](../../assets/events/14033.jpg)
 
 - **Date:** Friday May 9th 2003
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)

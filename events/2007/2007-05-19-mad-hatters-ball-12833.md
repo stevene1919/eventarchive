@@ -10,6 +10,8 @@ data_verified: false
 
 # Mad Hatters Ball
 
+![Mad Hatters Ball](../../assets/events/12833.jpg)
+
 - **Date:** Saturday May 19th 2007
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11859/Mad_Hatters_Ball.html)

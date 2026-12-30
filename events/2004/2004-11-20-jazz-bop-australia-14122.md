@@ -13,6 +13,8 @@ data_verified: false
 
 # Jazz Bop Australia
 
+![Jazz Bop Australia](../../assets/events/14122.jpg)
+
 - **Date:** Saturday November 20th 2004
 - **Venue:** Monkey Bar (383 Murray Street, Perth WA 6000)
 - **Promoters:** Triple J
