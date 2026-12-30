@@ -32,6 +32,7 @@ Jungle and jump-up event relocated from Gravity to the Hellenic Centre, featurin
 
 ## Lineup
 
+- **Aphrodite**
 - **DJ Zig-Zag**
 - **Greg Packer**
 - **Internatty**
