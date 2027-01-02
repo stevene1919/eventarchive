@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday April 17th 2009
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090412065004/http://www.teknoscape.com.au/eventguide/12796/Boomtick_pres._The_Klub_Kids_Tour_2009.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090412065004/http://www.teknoscape.com.au/eventguide/12796/Boomtick_pres._The_Klub_Kids_Tour_2009.html) · [Source 2](https://web.archive.org/web/20120321205706/http://www.boomtick.com.au/20090417312/events/boomtick-pres.-klub-kids-tour-2009/)
 
 ## Event Details
 

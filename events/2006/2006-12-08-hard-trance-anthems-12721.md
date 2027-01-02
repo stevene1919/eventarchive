@@ -20,3 +20,8 @@ Featuring: Mark Sherry & Steve Hill
 Venue: Rise
 
 - Source: Teknoscape eventguide #11700
+
+## Lineup
+
+- **Mark Sherry**
+- **Steve Hill**

@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Saturday January 22nd 2011 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
-- **Links:** [Source 1](https://web.archive.org/web/20101225234757/http://www.teknoscape.com.au/eventguide/13689/Kaskade_pres._The_Dynasty_Tour.html) · [Source 2](http://www.teknoscape.com.au/forums/archive/index.php/t-51228.html)
+- **Links:** [Source 1](https://web.archive.org/web/20101225234757/http://www.teknoscape.com.au/eventguide/13689/Kaskade_pres._The_Dynasty_Tour.html) · [Source 2](http://www.teknoscape.com.au/forums/archive/index.php/t-51228.html) · [Source 3](https://web.archive.org/web/20120321195032/http://www.boomtick.com.au/20110122902/events/kaskade-pres.-the-dynasty-tour/)
 
 ## Event Details
 

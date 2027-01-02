@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday July 6th 2012
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20120721145244/http://www.teknoscape.com.au/events/month/)
+- **Links:** [Source 1](https://web.archive.org/web/20120721145244/http://www.teknoscape.com.au/events/month/) · [Source 2](https://web.archive.org/web/20130519011712/http://www.boomtick.com.au/201207061372/events/district/)
 
 ## Event Details
 

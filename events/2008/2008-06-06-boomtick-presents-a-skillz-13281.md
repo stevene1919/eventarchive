@@ -12,10 +12,12 @@ data_verified: false
 
 # Boomtick presents A-Skillz
 
+![Boomtick presents A-Skillz](../../assets/events/13281.jpg)
+
 - **Date:** Friday June 6th 2008 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12395/Boomtick_presents_A-Skillz.html)
+- **Links:** [Source 1](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12395/Boomtick_presents_A-Skillz.html) · [Source 2](https://web.archive.org/web/20120321191058/http://www.boomtick.com.au/2008060665/events/boomtick-pres.-a-skillz/)
 
 ## Event Details
 

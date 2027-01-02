@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Saturday August 4th 2012
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20120721145925/http://www.teknoscape.com.au/events/upcoming/)
+- **Links:** [Source 1](https://web.archive.org/web/20120721145925/http://www.teknoscape.com.au/events/upcoming/) · [Source 2](https://web.archive.org/web/20130518201304/http://www.boomtick.com.au/201208041395/events/japan-4-ft-vengeance/)
 
 ## Event Details
 

@@ -10,9 +10,11 @@ data_verified: false
 
 # Destination? Cosmic
 
+![Destination? Cosmic](../../assets/events/13292.jpg)
+
 - **Date:** Friday June 13th 2008
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12438/Destination?_Cosmic.html)
+- **Links:** [Source 1](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12438/Destination?_Cosmic.html) · [Source 2](https://web.archive.org/web/20120321191042/http://www.boomtick.com.au/2008061395/events/destination-cosmic/)
 
 ## Event Details
 

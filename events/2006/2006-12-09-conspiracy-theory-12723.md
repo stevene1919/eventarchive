@@ -20,3 +20,7 @@ Featuring: Sensient Live
 Venue: Leederville Hotel
 
 - Source: Teknoscape eventguide #11693
+
+## Lineup
+
+- **Sensient**

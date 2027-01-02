@@ -15,6 +15,7 @@ data_verified: false
 - **Date:** Saturday March 24th 2012 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
+- **Links:** [Source 1](http://www.teknoscape.com.au/forums/archive/index.php/t-54932.html) · [Source 2](https://web.archive.org/web/20120320113834/http://www.boomtick.com.au/201203241272/events/japan-4-feat-vengeance/)
 
 ## Event Details
 

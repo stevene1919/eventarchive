@@ -20,3 +20,15 @@ Featuring: Buda, Cody, Prizzy-Tone-Flex, Ben Mac-Micah-Marty, Mono Lisa
 Venue: Ambar
 
 - Source: Teknoscape eventguide #12278
+
+## Lineup
+
+- **Ben Mac**
+- **Buda**
+- **Cody**
+- **Flex**
+- **Marty McFly**
+- **Micah**
+- **Mono Lisa**
+- **Prizzy**
+- **Tone**

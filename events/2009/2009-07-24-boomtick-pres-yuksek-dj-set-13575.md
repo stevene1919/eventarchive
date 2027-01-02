@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday July 24th 2009
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12941/Boomtick_pres._Yuksek_(DJ_Set).html)
+- **Links:** [Source 1](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12941/Boomtick_pres._Yuksek_(DJ_Set).html) · [Source 2](https://web.archive.org/web/20130510223655/http://www.boomtick.com.au/20090724399/events/boomtick-pres.-yuksek/)
 
 ## Event Details
 

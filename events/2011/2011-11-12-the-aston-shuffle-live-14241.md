@@ -16,7 +16,7 @@ data_verified: false
 - **Date:** Saturday November 12th 2011
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** InTheMix, Triple J
-- **Links:** [Source 1](https://web.archive.org/web/20111111040112/http://www.teknoscape.com.au/events/month/) · [Source 2](https://web.archive.org/web/20120405094131/http://www.teknoscape.com.au/forums/archive/index.php/t-54015.html)
+- **Links:** [Source 1](https://web.archive.org/web/20111111040112/http://www.teknoscape.com.au/events/month/) · [Source 2](https://web.archive.org/web/20120405094131/http://www.teknoscape.com.au/forums/archive/index.php/t-54015.html) · [Source 3](https://web.archive.org/web/20120321123855/http://www.boomtick.com.au/201110041172/events/the-aston-shuffle-live/)
 
 ## Event Details
 

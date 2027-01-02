@@ -15,12 +15,14 @@ data_verified: true
 
 # London Elektricity & Dynamite MC
 
+![London Elektricity & Dynamite MC](../../assets/events/234.jpg)
+
 - **Date:** Friday November 2nd 2012 • 21:00 — 05:00 (+1)
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Heavyweight Soundz, Loaded Dice
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Facebook](https://www.facebook.com/events/269447806504347/)
+- **Links:** [Facebook](https://www.facebook.com/events/269447806504347/) · [Source](https://web.archive.org/web/20140125123542/http://loadeddice.com.au/event/999919/london-elektricity-dynamite-mc)
 
 ## Event Details
 

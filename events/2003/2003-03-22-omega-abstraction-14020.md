@@ -15,7 +15,7 @@ data_verified: false
 
 ![Omega: Abstraction](../../assets/events/14020.jpg)
 
-- **Date:** Saturday March 22nd 2003
+- **Date:** Saturday March 22nd 2003 • 20:00 —  (+1)
 - **Venue:** Leederville Hotel (742 Newcastle Street, Leederville, WA 6007)
 - **Promoters:** Omega
 - **Age Restriction:** 18+

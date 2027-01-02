@@ -20,3 +20,8 @@ Featuring: Goldie & MC LowQui
 Venue: Rise
 
 - Source: Teknoscape eventguide #11670
+
+## Lineup
+
+- **Goldie**
+- **MC Lowqui**

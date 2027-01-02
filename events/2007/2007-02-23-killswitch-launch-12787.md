@@ -14,7 +14,7 @@ data_verified: false
 
 ![KillSwitch Launch](../../assets/events/12787.jpg)
 
-- **Date:** Friday February 23rd 2007
+- **Date:** Friday February 23rd 2007 • 20:00 —  (+1)
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Promoters:** Inhibit
 - **Links:** [Source](https://web.archive.org/web/20090711122822/http://www.teknoscape.com.au/eventguide/11787/KillSwitch_Launch_.html)

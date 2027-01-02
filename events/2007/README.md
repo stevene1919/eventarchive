@@ -11,7 +11,7 @@ Total events: **395**
 | Fri 12 Jan 2007 | [Out Of Order (Bunbury)](./2007-01-12-out-of-order-bunbury-12754.md) | Odyssey Superclub |  |
 | Sat 13 Jan 2007 | [A Sides (UK)](./2007-01-13-a-sides-uk-12756.md) | Rise Nightclub |  |
 | Sat 13 Jan 2007 | [Out of Order (Perth)](./2007-01-13-out-of-order-perth-12757.md) | The Bakery |  |
-| Sat 13 Jan 2007 | [Plump Djs](./2007-01-13-plump-djs-12755.md) |  |  |
+| Sat 13 Jan 2007 | [Plump Djs](./2007-01-13-plump-djs-12755.md) | The Overflow |  |
 | Fri 19 Jan 2007 | [4 Strings](./2007-01-19-4-strings-12758.md) | Rise Nightclub |  |
 | Fri 19 Jan 2007 | [Backbeat](./2007-01-19-backbeat-12761.md) | Geisha Nightclub |  |
 | Fri 19 Jan 2007 | [Ewan Pearson](./2007-01-19-ewan-pearson-12760.md) | Ambar |  |
@@ -110,7 +110,7 @@ Total events: **395**
 | Sat 26 May 2007 | [Cut Copy - Hearts on Fire tour (2nd Show)](./2007-05-26-cut-copy-hearts-on-fire-tour-2nd-show-12839.md) | Capitol |  |
 | Sat 26 May 2007 | [TKO](./2007-05-26-tko-12841.md) | Bar Open |  |
 | Wed 30 May 2007 | [Breaking Point](./2007-05-30-breaking-point-12842.md) | Heat Nightclub |  |
-| Fri 1 Jun 2007 | [Astronomy Class (Dunsborough)](./2007-06-01-astronomy-class-dunsborough-12846.md) |  |  |
+| Fri 1 Jun 2007 | [Astronomy Class (Dunsborough)](./2007-06-01-astronomy-class-dunsborough-12846.md) | Three Bears Bar |  |
 | Fri 1 Jun 2007 | [Dirty Laundry](./2007-06-01-dirty-laundry-12845.md) | Metropolis Fremantle |  |
 | Fri 1 Jun 2007 | [Greg Packer Showcase](./2007-06-01-greg-packer-showcase-12844.md) | The Nine |  |
 | Fri 1 Jun 2007 | [Skitz Rocks Launch](./2007-06-01-skitz-rocks-launch-12843.md) | Rise Nightclub |  |
@@ -356,7 +356,7 @@ Total events: **395**
 | Fri 30 Nov 2007 | [Onelove 7 Album Launch](./2007-11-30-onelove-7-album-launch-13071.md) | Metropolis Fremantle |  |
 | Fri 30 Nov 2007 | [open house night](./2007-11-30-open-house-night-13074.md) | Geisha Nightclub |  |
 | Fri 30 Nov 2007 | [Shape Launch](./2007-11-30-shape-launch-13077.md) | Shape Bar |  |
-| Fri 30 Nov 2007 | [Spring in Sao Paulo](./2007-11-30-spring-in-sao-paulo-13075.md) |  |  |
+| Fri 30 Nov 2007 | [Spring in Sao Paulo](./2007-11-30-spring-in-sao-paulo-13075.md) | SoCo Cargo |  |
 | Fri 30 Nov 2007 | [Transmission Eco Anthems](./2007-11-30-transmission-eco-anthems-13073.md) | Rise Nightclub |  |
 | Sat 1 Dec 2007 | [Dj SS & Temper D](./2007-12-01-dj-ss-temper-d-13080.md) | Maxx Nightclub |  |
 | Sat 1 Dec 2007 | [Japan 4](./2007-12-01-japan-4-13079.md) | Ambar |  |

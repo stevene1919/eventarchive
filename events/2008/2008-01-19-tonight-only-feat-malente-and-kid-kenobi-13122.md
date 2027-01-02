@@ -45,3 +45,8 @@ Tickets available from Live Clothing Planet Video, Mills, 78s,
 moshtix.com.au (1300 GET TIX) and inthemix.com.au
 
 - Source: Teknoscape eventguide archive
+
+## Lineup
+
+- **Kid Kenobi**
+- **Malente**

@@ -14,7 +14,7 @@ data_verified: false
 
 - **Date:** Friday August 19th 2005
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11288/Re-Rewind-_UK_Garage_Reunion__-_19_Aug.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11288/Re-Rewind-_UK_Garage_Reunion__-_19_Aug.html) · [Source 2](https://web.archive.org/web/20050723082540/http://www.teknoscape.com.au/forums/archive/index.php/t-20616.html)
 
 ## Event Details
 

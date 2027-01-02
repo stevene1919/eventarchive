@@ -22,3 +22,7 @@ Featuring: John Ferris (Plastic, Ministry of Sound Hard NRG, Sydney)
 Venue: Rise
 
 - Source: Teknoscape eventguide #12204
+
+## Lineup
+
+- **John Ferris**

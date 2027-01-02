@@ -1,6 +1,6 @@
 # Events — 2012
 
-Total events: **91**
+Total events: **95**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -18,6 +18,7 @@ Total events: **91**
 | Sat 4 Feb 2012 | [USA House Tribute \| february session](./2012-02-04-usa-house-tribute-february-session-14196.md) | Geisha Nightclub |  |
 | Fri 10 Feb 2012 | [Ambar 11th Birthday feat Too Fresh](./2012-02-10-ambar-11th-birthday-feat-too-fresh-14152.md) | Ambar |  |
 | Sat 11 Feb 2012 | [Big Ape ft DEM SLACKERS](./2012-02-11-big-ape-ft-dem-slackers-14158.md) | Shape Bar |  |
+| Thu 16 Feb 2012 | [The Bass Bizarre World Tour: DJ Qbert & Reeps One](./2012-02-16-the-bass-bizarre-world-tour-dj-qbert-reeps-one-14421.md) | Rosemount Hotel |  |
 | Fri 17 Feb 2012 | [Boomtick pres Ado + Modek](./2012-02-17-boomtick-pres-ado-modek-14161.md) | Ambar |  |
 | Fri 17 Feb 2012 | [fork. friday 17th feb](./2012-02-17-fork-friday-17th-feb-14174.md) | Geisha Nightclub |  |
 | Sat 18 Feb 2012 | [AC Slater : Guest List Only Show!](./2012-02-18-ac-slater-guest-list-only-show-14151.md) | Villa Nightclub |  |
@@ -41,6 +42,7 @@ Total events: **91**
 | Tue 27 Mar 2012 | [Niche Productions & Live Nation present YELAWOLF (SHADY RECORDS) March 27th @Capitol](./2012-03-27-niche-productions-live-nation-present-yelawolf-shady-records-march-27th-14192.md) | Capitol |  |
 | Fri 30 Mar 2012 | [Boomtick pres Peo de Pitte](./2012-03-30-boomtick-pres-peo-de-pitte-14165.md) | Ambar |  |
 | Fri 30 Mar 2012 | [Hierarchy pres. M A N I K (NYC)](./2012-03-30-hierarchy-pres-m-a-n-i-k-nyc-14182.md) | Velvet Lounge |  |
+| Fri 30 Mar 2012 | [Loaded Dice presents DJ Fresh & Messy MC](./2012-03-30-loaded-dice-presents-dj-fresh-messy-mc-14422.md) | Metro City |  |
 | Sat 31 Mar 2012 | [MoS Clubbers Guide to 2012 feat Denzal Park and Danny T](./2012-03-31-mos-clubbers-guide-to-2012-feat-denzal-park-and-danny-t-14191.md) | Villa Nightclub |  |
 | Thu 5 Apr 2012 | [fork. like bunnies – Thursday 5th April Easter long weekend](./2012-04-05-fork-like-bunnies-thursday-5th-april-easter-long-weekend-14176.md) | Geisha Nightclub |  |
 | Thu 5 Apr 2012 | [Hot Cross Buns – Easter Thursday](./2012-04-05-hot-cross-buns-easter-thursday-14184.md) | Capitol |  |
@@ -61,14 +63,16 @@ Total events: **91**
 | Fri 11 May 2012 | [Boomtick pres Mord Fustang](./2012-05-11-boomtick-pres-mord-fustang-14163.md) | Ambar |  |
 | Sat 12 May 2012 | [Boomtick pres Krafty Kuts](./2012-05-12-boomtick-pres-krafty-kuts-228.md) | Villa Nightclub | Club Night |
 | Fri 18 May 2012 | [Boomtick pres Digitalism and Adrian Lux](./2012-05-18-boomtick-pres-digitalism-and-adrian-lux-14162.md) | Villa Nightclub |  |
+| Fri 22 Jun 2012 | [Rated X](./2012-06-22-rated-x-14415.md) | Ambar |  |
 | Sat 30 Jun 2012 | [Electrified - Launch Night](./2012-06-30-electrified-launch-night-227.md) | Gilkisons Dance Studio | Launch |
+| Thu 5 Jul 2012 | [Dirtyphonics](./2012-07-05-dirtyphonics-14416.md) | Rosemount Hotel |  |
 | Fri 6 Jul 2012 | [District : 6 July : Ambar](./2012-07-06-district-6-july-ambar-14253.md) | Ambar |  |
 | Fri 13 Jul 2012 | [Boomtick pres Ajax : Fri 13 July : Ambar](./2012-07-13-boomtick-pres-ajax-fri-13-july-ambar-14254.md) | Ambar |  |
 | Fri 20 Jul 2012 | [Bootleg : Fri 20 July : Ambar](./2012-07-20-bootleg-fri-20-july-ambar-14255.md) | Ambar |  |
 | Sat 21 Jul 2012 | [ELECTRIFIED – July Edition](./2012-07-21-electrified-july-edition-14257.md) |  |  |
-| Sat 21 Jul 2012 | [MAJOR BASS](./2012-07-21-major-bass-14256.md) |  |  |
+| Sat 21 Jul 2012 | [MAJOR BASS](./2012-07-21-major-bass-14256.md) | Villa Nightclub |  |
 | Sun 22 Jul 2012 | [Big Ape Birthday feat Skream, Joker, Plastician + SGT Pokes](./2012-07-22-big-ape-birthday-feat-skream-joker-plastician-sgt-pokes-14258.md) |  |  |
-| Fri 27 Jul 2012 | [Boomtick & Speakeasy pres YUKSEK [LIVE]](./2012-07-27-boomtick-speakeasy-pres-yuksek-live-14260.md) |  |  |
+| Fri 27 Jul 2012 | [Boomtick & Speakeasy pres YUKSEK [LIVE]](./2012-07-27-boomtick-speakeasy-pres-yuksek-live-14260.md) | Villa Nightclub |  |
 | Fri 27 Jul 2012 | [Boomtick pres Lee Coombs : Fri 27 July : AMbar](./2012-07-27-boomtick-pres-lee-coombs-fri-27-july-ambar-14259.md) | Ambar |  |
 | Fri 27 Jul 2012 | [The Lick 27/07](./2012-07-27-the-lick-27-07-14261.md) |  |  |
 | Fri 3 Aug 2012 | [Jungle Shakedown \| Fri 3 August \| Ambar](./2012-08-03-jungle-shakedown-fri-3-august-ambar-14262.md) | Ambar |  |
@@ -76,7 +80,7 @@ Total events: **91**
 | Wed 8 Aug 2012 | [Shape bar & Horizons touring present KASRA & SABRE (CRITICAL RECORDS)](./2012-08-08-shape-bar-horizons-touring-present-kasra-sabre-critical-records-14264.md) | Shape Bar |  |
 | Sat 11 Aug 2012 | [JUNGLE FEVER feat. KENNY KEN, DJ SS & MC SKIBADEE](./2012-08-11-jungle-fever-feat-kenny-ken-dj-ss-mc-skibadee-226.md) | Villa Nightclub | Club Night |
 | Sat 11 Aug 2012 | [Niche Productions & Horizons Touring presents Z-TRIP (LIVE A/V SHOW)](./2012-08-11-niche-productions-horizons-touring-presents-z-trip-live-a-v-show-14265.md) |  |  |
-| Sat 25 Aug 2012 | [Ministry of Sound Session 9 ft Tom Piper and Timmy Trumpet](./2012-08-25-ministry-of-sound-session-9-ft-tom-piper-and-timmy-trumpet-14266.md) |  |  |
+| Sat 25 Aug 2012 | [Ministry of Sound Session 9 ft Tom Piper and Timmy Trumpet](./2012-08-25-ministry-of-sound-session-9-ft-tom-piper-and-timmy-trumpet-14266.md) | Villa Nightclub |  |
 | Mon 1 Oct 2012 | [Afterlife: The Official PArklife After Party : Villa : Mon 1 October](./2012-10-01-afterlife-the-official-parklife-after-party-villa-mon-1-october-14267.md) | Villa Nightclub |  |
 | Mon 1 Oct 2012 | [Parklife 2012](./2012-10-01-parklife-2012-1519.md) | Wellington Square | Festival |
 | Sat 6 Oct 2012 | [Boomtick pres Paul Oakenfold \| Sat 6 Oct \| VILLA](./2012-10-06-boomtick-pres-paul-oakenfold-sat-6-oct-villa-14164.md) | Villa Nightclub |  |
@@ -85,7 +89,7 @@ Total events: **91**
 | Fri 26 Oct 2012 | [Boomtick pres Douster : Fri 26 October : Ambar](./2012-10-26-boomtick-pres-douster-fri-26-october-ambar-14270.md) | Ambar |  |
 | Fri 2 Nov 2012 | [London Elektricity & Dynamite MC](./2012-11-02-london-elektricity-dynamite-mc-234.md) | Metro City | Club Night |
 | Sat 3 Nov 2012 | [10 YEARS OF PHD TOUR](./2012-11-03-10-years-of-phd-tour-14349.md) |  |  |
-| Sun 4 Nov 2012 | [Amon Vision pres. Gareth Emery](./2012-11-04-amon-vision-pres-gareth-emery-14348.md) |  |  |
+| Sun 4 Nov 2012 | [Amon Vision pres. Gareth Emery](./2012-11-04-amon-vision-pres-gareth-emery-14348.md) | The Court Hotel |  |
 | Sat 17 Nov 2012 | [Electrified - Xmas Edition](./2012-11-17-electrified-xmas-edition-222.md) | Gilkisons Dance Studio | Club Night |
 | Sun 25 Nov 2012 | [Stereosonic 2012](./2012-11-25-stereosonic-2012-1534.md) | Claremont Showgrounds | Festival |
 | Sun 2 Dec 2012 | [Perth Dance Music Awards 2012](./2012-12-02-perth-dance-music-awards-2012-223.md) | The Court Hotel | Other |
@@ -94,4 +98,4 @@ Total events: **91**
 | Mon 17 Dec 2012 | [Force & Technology Corps Secret Warehouse Party](./2012-12-17-force-technology-corps-secret-warehouse-party-219.md) |  | Warehouse Party |
 | Wed 26 Dec 2012 | [Breakfest 2012](./2012-12-26-breakfest-2012-218.md) | Belvoir Amphitheatre | Festival |
 | 30–31 Dec 2012 | [Origin NYE 2012/13](./2012-12-30-origin-nye-2012-13-1520.md) | Fairbridge Village | Festival |
-| Mon 31 Dec 2012 | [Sunrise NYE](./2012-12-31-sunrise-nye-14352.md) |  | All Ages (AA) |
+| Mon 31 Dec 2012 | [Sunrise NYE](./2012-12-31-sunrise-nye-14352.md) | Ambar | All Ages (AA) |

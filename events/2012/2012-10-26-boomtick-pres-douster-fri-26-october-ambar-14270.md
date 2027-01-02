@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday October 26th 2012
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20121008032041/http://www.teknoscape.com.au/events/)
+- **Links:** [Source 1](https://web.archive.org/web/20121008032041/http://www.teknoscape.com.au/events/) · [Source 2](https://web.archive.org/web/20130509121450/http://www.boomtick.com.au/201210261462/events/boomtick-pres-douster/)
 
 ## Event Details
 

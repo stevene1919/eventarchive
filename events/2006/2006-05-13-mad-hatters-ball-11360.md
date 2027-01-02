@@ -12,8 +12,6 @@ data_verified: false
 
 # Mad Hatters Ball
 
-![Mad Hatters Ball](../../assets/events/11360.jpg)
-
 - **Date:** Saturday May 13th 2006 • 22:00 — 06:00 (+1)
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Type:** Club Night

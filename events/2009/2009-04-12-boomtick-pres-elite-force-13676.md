@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Sunday April 12th 2009
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090221191714/http://www.teknoscape.com.au/eventguide/12746/Boomtick_pres._Elite_Force.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090221191714/http://www.teknoscape.com.au/eventguide/12746/Boomtick_pres._Elite_Force.html) · [Source 2](https://web.archive.org/web/20120321204342/http://www.boomtick.com.au/20090412282/events/boomtick-pres.-elite-force/)
 
 ## Event Details
 

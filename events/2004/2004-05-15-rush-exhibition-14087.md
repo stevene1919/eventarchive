@@ -3,6 +3,8 @@ id: 14087
 name: "Rush Exhibition"
 year: 2004
 date: "2004-05-15"
+venues:
+  - "Hudson Gallery"
 age_restriction: "18+"
 data_verified: false
 ---
@@ -11,7 +13,8 @@ data_verified: false
 
 ![Rush Exhibition](../../assets/events/14087.jpg)
 
-- **Date:** Saturday May 15th 2004
+- **Date:** Saturday May 15th 2004 • 19:30 —  (+1)
+- **Venue:** Hudson Gallery (Perth, WA)
 - **Age Restriction:** 18+
 - **Links:** [Source](https://web.archive.org/web/20100519124642/http://www.teknoscape.com.au/events/past.html)
 

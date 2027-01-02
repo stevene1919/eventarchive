@@ -22,7 +22,7 @@ data_verified: true
 - **Promoters:** Delirium, Loaded Dice
 - **Type:** Festival
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20060914000128/http://www.teknoscape.com.au/eventguide/10572/Science_Fiction_NYE.html)
+- **Links:** [Source 1](https://web.archive.org/web/20060914000128/http://www.teknoscape.com.au/eventguide/10572/Science_Fiction_NYE.html) · [Source 2](https://web.archive.org/web/20011224143315/http://delirium.com.au:80/scifi.jpg)
 
 ## Event Details
 

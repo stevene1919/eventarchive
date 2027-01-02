@@ -20,3 +20,11 @@ Featuring: manda power vs kytka, adam kelly, damian john, kenny l
 Venue: geisha bar 135a james st northbridge
 
 - Source: Teknoscape eventguide #12166
+
+## Lineup
+
+- **Adam Kelly**
+- **Damian John**
+- **Kenny L**
+- **Kytka**
+- **Manda**

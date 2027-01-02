@@ -51,7 +51,7 @@ Total events: **133**
 | Sat 15 May 2004 | [Definition](./2004-05-15-definition-14084.md) | The Kitchen (Leederville) |  |
 | Sat 15 May 2004 | [Fresh](./2004-05-15-fresh-14085.md) | WTDS Complex |  |
 | Sat 15 May 2004 | [Party on the Crystal Swan](./2004-05-15-party-on-the-crystal-swan-14086.md) | Crystal Swan |  |
-| Sat 15 May 2004 | [Rush Exhibition](./2004-05-15-rush-exhibition-14087.md) |  |  |
+| Sat 15 May 2004 | [Rush Exhibition](./2004-05-15-rush-exhibition-14087.md) | Hudson Gallery |  |
 | Fri 21 May 2004 | [Bass Session vs 33 1/3](./2004-05-21-bass-session-vs-33-1-3-24.md) | Monkey Bar, Amplifier Bar | Club Night |
 | Fri 21 May 2004 | [Tracid Traxxx 2004](./2004-05-21-tracid-traxxx-2004-12456.md) | Rise Nightclub | Club Night |
 | Sat 22 May 2004 | [Resurrection](./2004-05-22-resurrection-14088.md) | The Kitchen (Leederville) |  |

@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday March 25th 2011
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13745/Make_Some_Noise!_feat_Tim_Healey_(UK).html)
+- **Links:** [Source 1](https://web.archive.org/web/20110224165947/http://www.teknoscape.com.au/eventguide/13745/Make_Some_Noise!_feat_Tim_Healey_(UK).html) · [Source 2](https://web.archive.org/web/20120321134444/http://www.boomtick.com.au/20110325961/events/make-some-noise-feat.-tim-healey/)
 
 ## Event Details
 

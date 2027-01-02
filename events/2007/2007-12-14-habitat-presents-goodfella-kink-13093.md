@@ -22,3 +22,7 @@ Featuring: Goodfella (KINK)
 Venue: Ambar Niteclub
 
 - Source: Teknoscape eventguide #12212
+
+## Lineup
+
+- **Goodfella**

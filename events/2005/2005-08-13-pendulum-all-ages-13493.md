@@ -4,6 +4,8 @@ name: "Pendulum *All ages*"
 year: 2005
 date: "2005-08-13"
 event_type: "All Ages (AA)"
+venues:
+  - "Ruffraid Ballroom"
 age_restriction: "All Ages"
 data_verified: false
 ---
@@ -11,6 +13,7 @@ data_verified: false
 # Pendulum *All ages*
 
 - **Date:** Saturday August 13th 2005 • 21:00
+- **Venue:** Ruffraid Ballroom (375 Marshall Road, Beechboro, WA 6063)
 - **Type:** All Ages (AA)
 - **Age Restriction:** All Ages
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11317/Pendulum_All_ages_-_13_Aug.html)

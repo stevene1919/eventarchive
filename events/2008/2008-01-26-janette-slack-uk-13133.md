@@ -20,3 +20,9 @@ Featuring: Janette Slack (UK), Gully, Mono Lisa
 Venue: Bar Open, William Street, Northbridge
 
 - Source: Teknoscape eventguide #12238
+
+## Lineup
+
+- **Gully**
+- **Janette Slack**
+- **Mono Lisa**

@@ -20,3 +20,10 @@ Featuring: Mind Electric, Steffan Gooch, Rob Sharp, Carlos
 Venue: Capitol 393 Murry St. Perth
 
 - Source: Teknoscape eventguide #12268
+
+## Lineup
+
+- **Carlos**
+- **Mind Electric**
+- **Rob Sharp**
+- **Steffan Gooch**

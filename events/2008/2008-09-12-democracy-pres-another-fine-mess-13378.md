@@ -17,7 +17,7 @@ data_verified: false
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Democracy
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12519/Democracy_pres._Another_Fine_Mess.html)
+- **Links:** [Source 1](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12519/Democracy_pres._Another_Fine_Mess.html) · [Source 2](https://web.archive.org/web/20120322001025/http://www.boomtick.com.au/20080912146/events/democracy-pres.-another-fine-mess-feat.-oliver-koletzki/)
 
 ## Event Details
 

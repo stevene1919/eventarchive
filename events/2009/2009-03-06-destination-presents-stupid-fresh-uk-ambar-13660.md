@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday March 6th 2009
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090221191714/http://www.teknoscape.com.au/eventguide/12761/Destination?_Presents_Stupid_Fresh_(UK)_at_Ambar.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090221191714/http://www.teknoscape.com.au/eventguide/12761/Destination?_Presents_Stupid_Fresh_(UK)_at_Ambar.html) · [Source 2](https://web.archive.org/web/20120321164818/http://www.boomtick.com.au/20090306296/events/destination-pres.-stupid-fresh-uk/)
 
 ## Event Details
 

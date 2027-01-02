@@ -1,6 +1,6 @@
 # Events — 2001
 
-Total events: **144**
+Total events: **197**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -100,51 +100,104 @@ Total events: **144**
 | Thu 21 Jun 2001 | [Thursdays @ Bennys](./2001-06-21-thursdays-bennys-14346.md) | Benny's | Free |
 | Sat 23 Jun 2001 | [Doc Scott & MC Justiyc](./2001-06-23-doc-scott-mc-justiyc-13896.md) | Ambar |  |
 | Sat 23 Jun 2001 | [F L U I D](./2001-06-23-f-l-u-i-d-14347.md) | Club Atlantis | Club Night |
+| Fri 29 Jun 2001 | [Membership Launch](./2001-06-29-membership-launch-14358.md) | The Drum Club | Club Night |
+| Sat 30 Jun 2001 | [Metaphase](./2001-06-30-metaphase-14362.md) | Grosvenor Performance Arena | Club Night |
+| Sat 30 Jun 2001 | [Resin Special](./2001-06-30-resin-special-14360.md) | The Beach Tavern | Club Night |
+| Sat 30 Jun 2001 | [Resistance](./2001-06-30-resistance-14359.md) | Rosemount Hotel | Club Night |
 | Sat 30 Jun 2001 | [Velocity](./2001-06-30-velocity-12355.md) | Talk of the Town Ballroom | All Ages (AA) |
+| Sat 30 Jun 2001 | [Winter Breaks](./2001-06-30-winter-breaks-14361.md) | The Globe Nightclub | Club Night |
 | Wed 4 Jul 2001 | [Independance](./2001-07-04-independance-12434.md) | Rise Nightclub | Club Night |
 | Fri 6 Jul 2001 | [DJ Bailey](./2001-07-06-dj-bailey-13897.md) | Zanadu Nightclub |  |
+| Sat 7 Jul 2001 | [Resistance](./2001-07-07-resistance-14363.md) | Rosemount Hotel | Club Night |
 | Sat 14 Jul 2001 | [Graeme Park](./2001-07-14-graeme-park-13898.md) | The Globe Nightclub |  |
+| Sat 14 Jul 2001 | [Resistance](./2001-07-14-resistance-14364.md) | Rosemount Hotel | Club Night |
 | Wed 18 Jul 2001 | [Experiments v1.0](./2001-07-18-experiments-v1-0-13899.md) | Ambar |  |
 | Fri 20 Jul 2001 | [Perfecto Australian Tour](./2001-07-20-perfecto-australian-tour-13900.md) | The Church Nightclub |  |
+| Sat 21 Jul 2001 | [Doc Martin](./2001-07-21-doc-martin-14365.md) | Spirit Sound Bar | Club Night |
 | Sat 21 Jul 2001 | [Genesis](./2001-07-21-genesis-12354.md) | Old Berlin | All Ages (AA) |
+| Sat 21 Jul 2001 | [Miles Holloway](./2001-07-21-miles-holloway-14366.md) | Geisha Nightclub | Club Night |
+| Fri 27 Jul 2001 | [Residents](./2001-07-27-residents-14367.md) | The Drum Club | Club Night |
 | Sat 28 Jul 2001 | [MoS Club Nation](./2001-07-28-mos-club-nation-13901.md) | Metro City, The Globe Nightclub |  |
+| Sat 28 Jul 2001 | [Resistance](./2001-07-28-resistance-14368.md) | Rosemount Hotel | Club Night |
 | Sun 29 Jul 2001 | [Sunday Skool](./2001-07-29-sunday-skool-13902.md) | Grosvenor Performance Arena |  |
+| Fri 3 Aug 2001 | [Elysium](./2001-08-03-elysium-14369.md) | The Drum Club | Club Night |
 | Fri 3 Aug 2001 | [Trancemit vs Theory](./2001-08-03-trancemit-vs-theory-13903.md) | Ambar |  |
 | Sat 4 Aug 2001 | [Gatecrasher](./2001-08-04-gatecrasher-13904.md) | The Globe Nightclub |  |
+| Sat 4 Aug 2001 | [Resistance](./2001-08-04-resistance-14371.md) | Rosemount Hotel | Club Night |
+| Sun 5 Aug 2001 | [Resin Countdown](./2001-08-05-resin-countdown-14370.md) | The Beach Tavern | Club Night |
+| Sat 11 Aug 2001 | [Resistance](./2001-08-11-resistance-14372.md) | Rosemount Hotel | Club Night |
+| Wed 15 Aug 2001 | [Groove Asylum](./2001-08-15-groove-asylum-14373.md) | Geisha Nightclub | Club Night |
+| Fri 17 Aug 2001 | [Breaking Point](./2001-08-17-breaking-point-14374.md) | The Drum Club | Club Night |
 | Sat 18 Aug 2001 | [Elektrick 004](./2001-08-18-elektrick-004-13905.md) | The Globe Nightclub |  |
 | Wed 22 Aug 2001 | [Love Parade](./2001-08-22-love-parade-12435.md) | Rise Nightclub | Club Night |
 | Sat 25 Aug 2001 | [Databass](./2001-08-25-databass-12353.md) | Mounts Bay Sailing Club | All Ages (AA) |
 | Fri 31 Aug 2001 | [The Rhythm Method](./2001-08-31-the-rhythm-method-13906.md) | Ghost |  |
 | Sat 1 Sep 2001 | [Bass Agenda](./2001-09-01-bass-agenda-13907.md) | Club Atlantis |  |
+| Sat 1 Sep 2001 | [Resistance](./2001-09-01-resistance-14375.md) | Rosemount Hotel | Club Night |
+| Fri 7 Sep 2001 | [Elysium](./2001-09-07-elysium-14376.md) | The Drum Club | Club Night |
 | Sat 8 Sep 2001 | [Botchit & Scarper Tour](./2001-09-08-botchit-scarper-tour-13908.md) | Ambar |  |
+| Sat 8 Sep 2001 | [Celebrating the WAMIs](./2001-09-08-celebrating-the-wamis-14378.md) | The Globe Nightclub | Club Night |
+| Sat 8 Sep 2001 | [Resistance](./2001-09-08-resistance-14377.md) | Rosemount Hotel | Club Night |
 | Sat 8 Sep 2001 | [The Madhatters Ball 2001](./2001-09-08-the-madhatters-ball-2001-13909.md) | The Embassy Ballroom |  |
+| Fri 14 Sep 2001 | [Fight Club](./2001-09-14-fight-club-14379.md) | The Drum Club | Club Night |
 | Fri 14 Sep 2001 | [tech.nology : kiss.my.wami v1.0](./2001-09-14-tech-nology-kiss-my-wami-v1-0-13910.md) | Geisha Nightclub |  |
+| Sat 15 Sep 2001 | [Resistance](./2001-09-15-resistance-14380.md) | Rosemount Hotel | Club Night |
 | Sat 15 Sep 2001 | [System 6](./2001-09-15-system-6-13911.md) | WA Italian Club |  |
 | Sat 15 Sep 2001 | [Technique feat. Nick Warren](./2001-09-15-technique-feat-nick-warren-13912.md) | The Globe Nightclub |  |
 | Sat 22 Sep 2001 | [Koncrete Jungle](./2001-09-22-koncrete-jungle-13913.md) | Zanadu Nightclub |  |
+| Tue 25 Sep 2001 | [Tonic Special](./2001-09-25-tonic-special-14381.md) | Hyde Park Hotel | Club Night |
+| Wed 26 Sep 2001 | [Rewind 96-98](./2001-09-26-rewind-96-98-14382.md) | Geisha Nightclub | Club Night |
 | Wed 26 Sep 2001 | [Slinky](./2001-09-26-slinky-12436.md) | Rise Nightclub | Club Night |
 | Fri 28 Sep 2001 | [John B](./2001-09-28-john-b-13914.md) | Fire & Ice Nightclub |  |
+| Sat 29 Sep 2001 | [Resistance](./2001-09-29-resistance-14383.md) | Rosemount Hotel | Club Night |
 | Sun 30 Sep 2001 | [Compost Records Tour](./2001-09-30-compost-records-tour-13915.md) | Ambar |  |
 | Sun 30 Sep 2001 | [Digital 2001](./2001-09-30-digital-2001-13916.md) | Perth Entertainment Centre |  |
 | Mon 1 Oct 2001 | [Plan B - Digital After Party](./2001-10-01-plan-b-digital-after-party-13917.md) | Grosvenor Performance Arena |  |
 | Fri 5 Oct 2001 | [Revival @ Elysium](./2001-10-05-revival-elysium-13918.md) | Elysium (Mountain Tce) |  |
+| Sat 6 Oct 2001 | [Phatt Bass](./2001-10-06-phatt-bass-14385.md) | Rise Nightclub | Club Night |
+| Sat 6 Oct 2001 | [Resistance](./2001-10-06-resistance-14384.md) | Rosemount Hotel | Club Night |
 | Sat 6 Oct 2001 | [Skunted IV](./2001-10-06-skunted-iv-12352.md) | Maxx Nightclub | Club Night |
+| Fri 12 Oct 2001 | [Reprazent 3](./2001-10-12-reprazent-3-14386.md) | The Drum Club | Club Night |
+| Sat 13 Oct 2001 | [Resistance](./2001-10-13-resistance-14387.md) | Rosemount Hotel | Club Night |
 | Sat 13 Oct 2001 | [Spring Break](./2001-10-13-spring-break-13919.md) | The Globe Nightclub |  |
 | Sat 20 Oct 2001 | [After Forever](./2001-10-20-after-forever-12351.md) | Swan Barracks | All Ages (AA) |
+| Sat 20 Oct 2001 | [Resistance](./2001-10-20-resistance-14388.md) | Rosemount Hotel | Club Night |
+| Wed 24 Oct 2001 | [Rewind 93-95](./2001-10-24-rewind-93-95-14389.md) | Geisha Nightclub | Club Night |
 | Fri 26 Oct 2001 | [Drum 'n' Bass vs Hip Hop](./2001-10-26-drum-n-bass-vs-hip-hop-13920.md) | Fire & Ice Nightclub |  |
 | Sat 27 Oct 2001 | [M.O.S Annual Tour](./2001-10-27-m-o-s-annual-tour-13921.md) | Belmont Park Racecourse |  |
+| Sat 27 Oct 2001 | [Surprise Birthday](./2001-10-27-surprise-birthday-14390.md) | Rosemount Hotel | Club Night |
+| Sat 3 Nov 2001 | [33 1/3](./2001-11-03-33-1-3-14391.md) | The Globe Nightclub | Club Night |
 | Sat 3 Nov 2001 | [Ravenstein](./2001-11-03-ravenstein-12350.md) |  | All Ages (AA) |
+| Fri 9 Nov 2001 | [Interphase Label Special](./2001-11-09-interphase-label-special-14392.md) | The Drum Club | Club Night |
+| Sat 10 Nov 2001 | [Line:Out](./2001-11-10-line-out-14393.md) | Rosemount Hotel | Club Night |
 | Sat 10 Nov 2001 | [Technet 3D](./2001-11-10-technet-3d-13922.md) | Monkey Bar |  |
+| Fri 16 Nov 2001 | [Goldie CD launch](./2001-11-16-goldie-cd-launch-14394.md) | The Drum Club | Club Night |
+| Sat 17 Nov 2001 | [Resistance](./2001-11-17-resistance-14395.md) | Rosemount Hotel |  |
 | Sat 17 Nov 2001 | [The Next Level](./2001-11-17-the-next-level-12349.md) | The Bridge Theatre | All Ages (AA) |
+| Sat 17 Nov 2001 | [Urban](./2001-11-17-urban-14396.md) | The Globe Nightclub |  |
+| Thu 22 Nov 2001 | [Roller 2K+01](./2001-11-22-roller-2k-01-14397.md) | Rosemount Hotel |  |
 | Fri 23 Nov 2001 | [Elysium](./2001-11-23-elysium-13923.md) | Elysium (Mountain Tce) |  |
 | Sat 24 Nov 2001 | [Into The Void](./2001-11-24-into-the-void-12348.md) |  | Club Night |
 | Fri 30 Nov 2001 | [Lashed](./2001-11-30-lashed-13924.md) | Ghost |  |
 | Sun 2 Dec 2001 | [GATECRASHER SUMMER SOUND SYSTEM](./2001-12-02-gatecrasher-summer-sound-system-11403.md) | Belvoir Amphitheatre | Festival |
 | Fri 7 Dec 2001 | [Rise second birthday & CD 5 Launch](./2001-12-07-rise-second-birthday-cd-5-launch-12437.md) | Rise Nightclub | Club Night |
+| Fri 7 Dec 2001 | [Trilogy Pt.1](./2001-12-07-trilogy-pt-1-14398.md) | The Drum Club |  |
+| Sat 8 Dec 2001 | [Cross-Section](./2001-12-08-cross-section-14399.md) | Rosemount Hotel |  |
+| Tue 11 Dec 2001 | [Tonic@The Hydey](./2001-12-11-tonic-the-hydey-14400.md) | Hyde Park Hotel |  |
 | Fri 14 Dec 2001 | [Elysium](./2001-12-14-elysium-13925.md) | Elysium (Mountain Tce) |  |
 | Sat 15 Dec 2001 | [Blackout 2001](./2001-12-15-blackout-2001-12347.md) | Swan Barracks | All Ages (AA) |
+| Sat 15 Dec 2001 | [Cosmic XTC II - 10yr Reunion](./2001-12-15-cosmic-xtc-ii-10yr-reunion-14401.md) | Rosemount Hotel |  |
+| Sat 15 Dec 2001 | [Meltdown 2001](./2001-12-15-meltdown-2001-14403.md) | Swanbourne Bowling Club |  |
+| Sat 15 Dec 2001 | [Technet : Liquid Tao](./2001-12-15-technet-liquid-tao-14402.md) | Monkey Bar |  |
 | Sat 22 Dec 2001 | [Extreme Dance](./2001-12-22-extreme-dance-13926.md) | WA Italian Club |  |
 | Sat 22 Dec 2001 | [Stanton Warriors](./2001-12-22-stanton-warriors-13927.md) | The Globe Nightclub |  |
+| Sat 22 Dec 2001 | [Underground Systems 2.0](./2001-12-22-underground-systems-2-0-14404.md) | Rosemount Hotel |  |
+| Mon 24 Dec 2001 | [Ho Ho Xmas Eve 2001](./2001-12-24-ho-ho-xmas-eve-2001-14405.md) | Inglewood Hotel |  |
 | Wed 26 Dec 2001 | [Breakfest 2001](./2001-12-26-breakfest-2001-11921.md) | Belvoir Amphitheatre | Festival |
+| Wed 26 Dec 2001 | [Divinity](./2001-12-26-divinity-14407.md) | The Embassy Ballroom |  |
+| Wed 26 Dec 2001 | [Frenetic vs Resistance](./2001-12-26-frenetic-vs-resistance-14406.md) | Rosemount Hotel |  |
+| Sat 29 Dec 2001 | [FutureShock](./2001-12-29-futureshock-14408.md) | Grosvenor Performance Arena |  |
+| Sat 29 Dec 2001 | [Resistance](./2001-12-29-resistance-14409.md) | Rosemount Hotel |  |
+| Mon 31 Dec 2001 | [eFusion VIP NYE Party](./2001-12-31-efusion-vip-nye-party-14410.md) | GlassHouse |  |
 | Mon 31 Dec 2001 | [Intensity 2001](./2001-12-31-intensity-2001-12346.md) | Swan Barracks | All Ages (AA) |
 | Mon 31 Dec 2001 | [Science Fiction NYE 2001](./2001-12-31-science-fiction-nye-2001-1352.md) | Belmont Park Racecourse | Festival |

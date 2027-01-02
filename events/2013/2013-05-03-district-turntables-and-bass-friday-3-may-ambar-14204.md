@@ -17,7 +17,7 @@ data_verified: false
 - **Date:** Friday May 3rd 2013
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20130514111622/http://www.teknoscape.com.au/event/district-turntables-and-bass-friday-3-may-ambar/)
+- **Links:** [Source 1](https://web.archive.org/web/20130514111622/http://www.teknoscape.com.au/event/district-turntables-and-bass-friday-3-may-ambar/) · [Source 2](https://web.archive.org/web/20130502154515/http://www.boomtick.com.au/201305031631/events/district-turntables-and-bass/)
 
 ## Event Details
 

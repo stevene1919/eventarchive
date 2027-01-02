@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Thursday October 27th 2011
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20111111040656/http://www.teknoscape.com.au/event/boomtick-pres-sinden/)
+- **Links:** [Source 1](https://web.archive.org/web/20111111040656/http://www.teknoscape.com.au/event/boomtick-pres-sinden/) · [Source 2](https://web.archive.org/web/20120321122354/http://www.boomtick.com.au/201110271127/events/boomtick-and-inthemix-pres-sinden/)
 
 ## Event Details
 

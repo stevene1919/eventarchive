@@ -17,7 +17,7 @@ data_verified: false
 - **Date:** Friday August 7th 2009 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12965/Boomtick_pres._Hybrid_[DJ_Set].html)
+- **Links:** [Source 1](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12965/Boomtick_pres._Hybrid_[DJ_Set].html) · [Source 2](https://web.archive.org/web/20120321193706/http://www.boomtick.com.au/20090807414/events/boomtick-pres.-hybrid-dj-set/)
 
 ## Event Details
 

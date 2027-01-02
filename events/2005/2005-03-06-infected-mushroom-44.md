@@ -22,7 +22,7 @@ data_verified: true
 - **Promoters:** Earthcore, Namaska
 - **Type:** Club Show
 - **Age Restriction:** 18+
-- **Links:** [Source 1](https://web.archive.org/web/20060914133421/http://www.teknoscape.com.au/eventguide/11196/Infected_Mushroom_-_6_Mar.html) · [Source 2](https://web.archive.org/web/20050511153806/http://www.influencez.net/past_events.php?year=05) · [Source 3](https://web.archive.org/web/20050511153806/http://www.influencez.net/past_events.php?year=05) · [Source 4](https://web.archive.org/web/20050505224549/http://www.inthemix.com.au/whatson/show/19359/) · [Source 5](https://web.archive.org/web/20050722021607/http://www.teknoscape.com.au/forums/archive/index.php/t-17940.html) · [Source 6](https://web.archive.org/web/20050310081639/http://earthcore.greentix.com.au/evinfo.php?eventid=7256&sid=)
+- **Links:** [Source 1](https://web.archive.org/web/20060914133421/http://www.teknoscape.com.au/eventguide/11196/Infected_Mushroom_-_6_Mar.html) · [Source 2](https://web.archive.org/web/20050511153806/http://www.influencez.net/past_events.php?year=05) · [Source 3](https://web.archive.org/web/20050511153806/http://www.influencez.net/past_events.php?year=05) · [Source 4](https://web.archive.org/web/20050505224549/http://www.inthemix.com.au/whatson/show/19359/) · [Source 5](https://web.archive.org/web/20050722021607/http://www.teknoscape.com.au/forums/archive/index.php/t-17940.html) · [Source 6](https://web.archive.org/web/20050310081639/http://earthcore.greentix.com.au/evinfo.php?eventid=7256&sid=) · [Source 7](https://web.archive.org/web/20050722021558/http://www.teknoscape.com.au/forums/archive/index.php/t-17760.html)
 
 ## Event Details
 

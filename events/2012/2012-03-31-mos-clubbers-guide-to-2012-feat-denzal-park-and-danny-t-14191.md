@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Saturday March 31st 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source 1](https://web.archive.org/web/20120404043737/http://www.teknoscape.com.au/event/mos-clubbers-guide-to-2012-feat-denzal-park-and-danny-t/) · [Source 2](https://web.archive.org/web/20120405075212/http://www.teknoscape.com.au/forums/archive/index.php/t-54940.html)
+- **Links:** [Source 1](https://web.archive.org/web/20120404043737/http://www.teknoscape.com.au/event/mos-clubbers-guide-to-2012-feat-denzal-park-and-danny-t/) · [Source 2](https://web.archive.org/web/20120405075212/http://www.teknoscape.com.au/forums/archive/index.php/t-54940.html) · [Source 3](https://web.archive.org/web/20130509183003/http://www.boomtick.com.au/201203311278/events/ministry-of-sound-clubbers-guide-to-2012/)
 
 ## Event Details
 

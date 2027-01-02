@@ -20,3 +20,7 @@ Featuring: Special Dave Clark sendoff
 Venue: Velvet Lounge
 
 - Source: Teknoscape eventguide #11538
+
+## Lineup
+
+- **Dave Clark**

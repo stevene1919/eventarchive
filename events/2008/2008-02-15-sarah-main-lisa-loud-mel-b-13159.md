@@ -20,3 +20,9 @@ Featuring: SARAH MAIN (PACHA) LISA LOUD( UK) MEL B
 Venue: Metropolis Fremantle
 
 - Source: Teknoscape eventguide #12288
+
+## Lineup
+
+- **Lisa Loud**
+- **Mel Bee**
+- **Sarah Main**

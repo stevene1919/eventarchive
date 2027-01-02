@@ -15,6 +15,7 @@ data_verified: false
 - **Date:** Saturday April 7th 2012 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
+- **Links:** [Source 1](http://www.teknoscape.com.au/forums/archive/index.php/t-54979.html) · [Source 2](https://web.archive.org/web/20130509182939/http://www.boomtick.com.au/201204071286/events/japan-4-feat-bitrok/)
 
 ## Event Details
 

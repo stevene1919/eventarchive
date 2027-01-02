@@ -17,7 +17,7 @@ data_verified: false
 - **Date:** Friday July 10th 2009
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12938/Boomtick_pres._DJ_Perplex.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12938/Boomtick_pres._DJ_Perplex.html) · [Source 2](https://web.archive.org/web/20120321142933/http://www.boomtick.com.au/20090710403/events/boomtick-pres.-dj-perplex/)
 
 ## Event Details
 

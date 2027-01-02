@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday May 20th 2011
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20110502073134/http://www.teknoscape.com.au/event/destination-presents-danny-t-qld/)
+- **Links:** [Source 1](https://web.archive.org/web/20110502073134/http://www.teknoscape.com.au/event/destination-presents-danny-t-qld/) · [Source 2](https://web.archive.org/web/20120321212513/http://www.boomtick.com.au/201105031041/events/destination-pres.-danny-t/)
 
 ## Event Details
 

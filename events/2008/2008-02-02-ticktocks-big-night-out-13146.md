@@ -20,3 +20,10 @@ Featuring: James Murphy+ Pat Mahoney, Juggernaut DJS, DJ Cho Yo
 Venue: Shape
 
 - Source: Teknoscape eventguide #12271
+
+## Lineup
+
+- **DJ Cho Yo**
+- **James Murphy**
+- **Midnight Juggernauts**
+- **Pat Mahoney**

@@ -17,7 +17,7 @@ data_verified: false
 - **Date:** Wednesday April 24th 2013
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20130419072050/http://www.teknoscape.com.au/event/the-aston-shuffle-dj-set/)
+- **Links:** [Source 1](https://web.archive.org/web/20130419072050/http://www.teknoscape.com.au/event/the-aston-shuffle-dj-set/) · [Source 2](https://web.archive.org/web/20130503153404/http://www.boomtick.com.au/201304241622/events/the-aston-shuffle-dj-set/)
 
 ## Event Details
 

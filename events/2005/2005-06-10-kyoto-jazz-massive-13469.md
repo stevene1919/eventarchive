@@ -3,6 +3,8 @@ id: 13469
 name: "Kyoto Jazz Massive"
 year: 2005
 date: "2005-06-10"
+venues:
+  - "Ambar"
 promoters:
   - "Boomtick Events"
   - "RTRFM"
@@ -14,6 +16,7 @@ data_verified: false
 ![Kyoto Jazz Massive](../../assets/events/13469.jpg)
 
 - **Date:** Friday June 10th 2005
+- **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events, RTRFM
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11234/Kyoto_Jazz_Massive_-_10_Jun.html)
 

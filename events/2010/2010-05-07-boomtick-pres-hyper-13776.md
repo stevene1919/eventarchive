@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday May 7th 2010
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20100426182319/http://www.teknoscape.com.au/eventguide/13417/Boomtick_pres._Hyper.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100426182319/http://www.teknoscape.com.au/eventguide/13417/Boomtick_pres._Hyper.html) · [Source 2](https://web.archive.org/web/20120321131250/http://www.boomtick.com.au/20100507668/events/boomtick-pres.-hyper/)
 
 ## Event Details
 

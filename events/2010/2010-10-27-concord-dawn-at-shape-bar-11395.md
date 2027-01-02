@@ -18,6 +18,7 @@ data_verified: false
 - **Venue:** Shape Bar (237 Hay Street, East Perth WA 6004)
 - **Type:** Club Night
 - **Age Restriction:** 18+
+- **Links:** [Source](https://web.archive.org/web/20110228045935/http://www.teknoscape.com.au/forums/archive/index.php/t-50494.html)
 
 ## Event Details
 

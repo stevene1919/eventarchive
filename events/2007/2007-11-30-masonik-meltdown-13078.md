@@ -22,3 +22,8 @@ Featuring: Masonik Vs Kens Park
 Venue: PICA Bar Perth's Cultural Centre, James Street,
 
 - Source: Teknoscape eventguide #12199
+
+## Lineup
+
+- **Kens Park**
+- **Masonik**

@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday October 7th 2011
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20111111043846/http://www.teknoscape.com.au/event/force-majeure-3rd-birthday-feat-karton-and-kraymon/)
+- **Links:** [Source 1](https://web.archive.org/web/20111111043846/http://www.teknoscape.com.au/event/force-majeure-3rd-birthday-feat-karton-and-kraymon/) · [Source 2](https://web.archive.org/web/20130510011104/http://www.boomtick.com.au/201110071155/events/force-majeure-3rd-birthday/)
 
 ## Event Details
 

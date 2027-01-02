@@ -38,6 +38,7 @@ Club Night at Gravity Nightclub featuring Kenny Ken (UK), B-Jam, Jay, Greg Packe
 - **DJ Falcon**
 - **Echoic**
 - **Greg Packer**
+- **Kenny Ken**
 - **Miss Chief**
 
 <details>

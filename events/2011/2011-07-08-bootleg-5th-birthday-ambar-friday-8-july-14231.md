@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday July 8th 2011
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20110706112815/http://www.teknoscape.com.au/events/)
+- **Links:** [Source 1](https://web.archive.org/web/20110706112815/http://www.teknoscape.com.au/events/) · [Source 2](https://web.archive.org/web/20130510011518/http://www.boomtick.com.au/201107081074/events/bootleg-5th-birthday/)
 
 ## Event Details
 

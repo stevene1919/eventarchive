@@ -16,7 +16,7 @@ data_verified: false
 
 ![Wet Musik vs Trancemit](../../assets/events/12208.jpg)
 
-- **Date:** Saturday May 20th 2000
+- **Date:** Saturday May 20th 2000 • 21:00 —  (+1)
 - **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
 - **Promoters:** Delirium
 - **Type:** Club Night

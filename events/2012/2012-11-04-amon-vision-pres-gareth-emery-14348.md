@@ -3,12 +3,15 @@ id: 14348
 name: "Amon Vision pres. Gareth Emery"
 year: 2012
 date: "2012-11-04"
+venues:
+  - "The Court Hotel"
 data_verified: false
 ---
 
 # Amon Vision pres. Gareth Emery
 
 - **Date:** Sunday November 4th 2012 • 14:00 — 20:00
+- **Venue:** The Court Hotel (50 Beaufort Street, Northbridge WA 6003)
 - **Links:** [Facebook](https://www.facebook.com/events/369025856518410)
 
 ## Event Details

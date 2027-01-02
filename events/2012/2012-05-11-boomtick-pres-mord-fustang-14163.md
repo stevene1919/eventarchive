@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday May 11th 2012
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20120426013714/http://www.teknoscape.com.au/event/boomtick-pres-mord-fustang/)
+- **Links:** [Source 1](https://web.archive.org/web/20120426013714/http://www.teknoscape.com.au/event/boomtick-pres-mord-fustang/) · [Source 2](https://web.archive.org/web/20120410065659/http://www.boomtick.com.au/201205111314/events/boomtick-pres-mord-fustang/)
 
 ## Event Details
 

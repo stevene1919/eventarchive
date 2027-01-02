@@ -19,7 +19,7 @@ data_verified: true
 - **Promoters:** Boomtick Events
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Facebook](https://www.facebook.com/events/128201187350564/)
+- **Links:** [Facebook](https://www.facebook.com/events/128201187350564/) · [Source](https://web.archive.org/web/20131228233252/http://www.boomtick.com.au/201312261845/events/breakfest-afterparty-2013/)
 
 ## Event Details
 

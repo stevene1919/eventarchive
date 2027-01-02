@@ -3,6 +3,8 @@ id: 12706
 name: "Destination? Balcony Records"
 year: 2006
 date: "2006-11-18"
+venues:
+  - "Odessey, Lord Forrest Hotel"
 data_verified: false
 ---
 
@@ -11,6 +13,7 @@ data_verified: false
 ![Destination? Balcony Records](../../assets/events/12706.jpg)
 
 - **Date:** Saturday November 18th 2006
+- **Venue:** Odessey, Lord Forrest Hotel (20 Symmons Street, Bunbury, WA 6230)
 - **Links:** [Source](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11686/Destination?_Balcony_Records.html)
 
 ## Event Details

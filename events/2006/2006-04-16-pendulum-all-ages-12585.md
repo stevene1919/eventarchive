@@ -24,3 +24,9 @@ Featuring: Pendulum, Shy Fx and Skibadee
 Venue: Heat
 
 - Source: Teknoscape eventguide #11486
+
+## Lineup
+
+- **MC Skibadee**
+- **Pendulum**
+- **Shy FX**

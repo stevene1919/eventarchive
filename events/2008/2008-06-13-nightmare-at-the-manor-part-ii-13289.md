@@ -10,7 +10,7 @@ data_verified: false
 
 # Nightmare at The Manor Part II
 
-- **Date:** Friday June 13th 2008
+- **Date:** Friday June 13th 2008 • 21:30 —  (+1)
 - **Venue:** The Manor (Leederville) (742 Newcastle Street, Leederville, WA 6007)
 - **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12422/Nightmare_at_The_Manor_Part_II.html)
 

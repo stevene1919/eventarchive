@@ -1,6 +1,6 @@
 # Events — 2002
 
-Total events: **126**
+Total events: **128**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -25,7 +25,7 @@ Total events: **126**
 | Sat 9 Mar 2002 | [Insomnia](./2002-03-09-insomnia-13938.md) | The Globe Nightclub |  |
 | Sat 16 Mar 2002 | [Summer Breeze](./2002-03-16-summer-breeze-12383.md) | Swan Barracks | All Ages (AA) |
 | Fri 22 Mar 2002 | [MFI 3rd Birthday](./2002-03-22-mfi-3rd-birthday-13939.md) | Metro City |  |
-| Sat 23 Mar 2002 | [System 6](./2002-03-23-system-6-13940.md) |  |  |
+| Sat 23 Mar 2002 | [System 6](./2002-03-23-system-6-13940.md) | Club Justice |  |
 | Sun 24 Mar 2002 | [Atmosphere](./2002-03-24-atmosphere-13941.md) | Rise Nightclub |  |
 | Thu 28 Mar 2002 | [Ressurection](./2002-03-28-ressurection-12438.md) | Rise Nightclub | Club Night |
 | Sun 31 Mar 2002 | [Delirious Summer Festival](./2002-03-31-delirious-summer-festival-13942.md) | Belvoir Amphitheatre |  |
@@ -75,12 +75,13 @@ Total events: **126**
 | Sat 13 Jul 2002 | [Perth Dance Awards](./2002-07-13-perth-dance-awards-13971.md) | Marble Bar Nightclub |  |
 | Sat 20 Jul 2002 | [33 and 1/3](./2002-07-20-33-and-1-3-13972.md) | Marble Bar Nightclub |  |
 | Sat 20 Jul 2002 | [Step Back in Time](./2002-07-20-step-back-in-time-13973.md) | Fire & Ice Nightclub |  |
-| Fri 26 Jul 2002 | [Busted Beatz](./2002-07-26-busted-beatz-13974.md) |  |  |
+| Fri 26 Jul 2002 | [Busted Beatz](./2002-07-26-busted-beatz-13974.md) | Chyna White |  |
 | Fri 26 Jul 2002 | [Paul Mac Live/Endorphin Live](./2002-07-26-paul-mac-live-endorphin-live-13975.md) | Metro City |  |
 | Sat 27 Jul 2002 | [Insite](./2002-07-27-insite-12375.md) | Cleaver Tce Warehouse | All Ages (AA) |
 | Fri 2 Aug 2002 | [Blood Sugar](./2002-08-02-blood-sugar-13976.md) | Geisha Nightclub |  |
 | Fri 2 Aug 2002 | [Stakka & Skynet](./2002-08-02-stakka-skynet-13977.md) | Fire & Ice Nightclub |  |
 | Sat 3 Aug 2002 | [Reworked](./2002-08-03-reworked-12374.md) |  | Club Night |
+| Mon 5 Aug 2002 | [Bass Session 004](./2002-08-05-bass-session-004-14412.md) | The Globe Nightclub |  |
 | Fri 9 Aug 2002 | [Elysium](./2002-08-09-elysium-13978.md) | Fire & Ice Nightclub |  |
 | Sat 10 Aug 2002 | [Integrate](./2002-08-10-integrate-12373.md) | HQ SkatePark | All Ages (AA) |
 | Sat 17 Aug 2002 | [Auxilliary 2](./2002-08-17-auxilliary-2-12372.md) | Talk of the Town Ballroom | All Ages (AA) |
@@ -99,9 +100,10 @@ Total events: **126**
 | Fri 27 Sep 2002 | [Empire](./2002-09-27-empire-13988.md) | Fremantle Town Hall |  |
 | Sat 28 Sep 2002 | [Tryptic II](./2002-09-28-tryptic-ii-13989.md) | Rosemount Hotel |  |
 | Sun 29 Sep 2002 | [ATM All Star Tour](./2002-09-29-atm-all-star-tour-12369.md) | HQ SkatePark | All Ages (AA) |
+| Sun 29 Sep 2002 | [Digital 2002](./2002-09-29-digital-2002-14411.md) | The Globe Nightclub |  |
 | Fri 4 Oct 2002 | [Hard Boiled 007](./2002-10-04-hard-boiled-007-13990.md) | Fire & Ice Nightclub |  |
 | Sat 5 Oct 2002 | [Bass Session 004](./2002-10-05-bass-session-004-13991.md) | The Globe Nightclub |  |
-| Sat 5 Oct 2002 | [Storm](./2002-10-05-storm-13992.md) |  |  |
+| Sat 5 Oct 2002 | [Storm](./2002-10-05-storm-13992.md) | Upstairs @ Pallas |  |
 | Fri 11 Oct 2002 | [Gods Kitchen](./2002-10-11-gods-kitchen-13993.md) | Metro City |  |
 | Sat 12 Oct 2002 | [Night Breed](./2002-10-12-night-breed-12368.md) | Cleaver Tce Warehouse | All Ages (AA) |
 | Fri 18 Oct 2002 | [Ultrasonic](./2002-10-18-ultrasonic-12446.md) | Rise Nightclub | Club Night |

@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Saturday May 29th 2010
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20100426182319/http://www.teknoscape.com.au/eventguide/13438/Destroy_feat._The_Aston_Shuffle.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100426182319/http://www.teknoscape.com.au/eventguide/13438/Destroy_feat._The_Aston_Shuffle.html) · [Source 2](https://web.archive.org/web/20130510152140/http://www.boomtick.com.au/20100529676/events/boomtick-pres.-destroy-tour-feat.-the-aston-shuffle/)
 
 ## Event Details
 

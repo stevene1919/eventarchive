@@ -16,7 +16,7 @@ data_verified: false
 - **Date:** Friday July 17th 2009 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events, Raw Funk Crew
-- **Links:** [Source](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12952/Gold_-_Return_of_the_Raw_Funk.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090710045053/http://www.teknoscape.com.au/eventguide/12952/Gold_-_Return_of_the_Raw_Funk.html) · [Source 2](https://web.archive.org/web/20120321151100/http://www.boomtick.com.au/20090617407/events/boomtick-pres.-gold-return-of-the-raw-funk/)
 
 ## Event Details
 

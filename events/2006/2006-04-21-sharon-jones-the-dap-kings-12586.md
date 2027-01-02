@@ -20,3 +20,7 @@ Featuring: Sharon Jones & The Dap-Kings
 Venue: Belvoir Grand Ballroom
 
 - Source: Teknoscape eventguide #11475
+
+## Lineup
+
+- **Sharon Jones & The Dap-Kings**

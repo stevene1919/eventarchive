@@ -17,6 +17,7 @@ Total events: **129**
 | Wed 18 Feb 1998 | [Blue Peter](./1998-02-18-blue-peter-11601.md) |  | Club Night |
 | Sat 21 Feb 1998 | [Loaded Dice 2](./1998-02-21-loaded-dice-2-11602.md) | Players Nightclub | Club Night |
 | Sat 28 Feb 1998 | [Fat Fluid 11](./1998-02-28-fat-fluid-11-11603.md) | Players Nightclub | Club Night |
+| Fri 6 Mar 1998 | [Plastik](./1998-03-06-plastik-11604.md) | The Jackal Nightclub | Club Night |
 | Fri 6 Mar 1998 | [Plastik](./1998-03-06-plastik-13858.md) | The Jackal Nightclub |  |
 | Fri 13 Mar 1998 | [Jon Of The Pleased Wimmin](./1998-03-13-jon-of-the-pleased-wimmin-11605.md) |  | Club Night |
 | Sat 14 Mar 1998 | [Phantasy](./1998-03-14-phantasy-11606.md) | Gravity Nightclub | Club Night |
@@ -26,12 +27,11 @@ Total events: **129**
 | Sat 4 Apr 1998 | [Laundromat](./1998-04-04-laundromat-11610.md) | Players Nightclub | Club Night |
 | Wed 8 Apr 1998 | [EMAS](./1998-04-08-emas-11611.md) | Club 418 | Club Night |
 | Thu 9 Apr 1998 | [DC's Members Party](./1998-04-09-dc-s-members-party-11612.md) | Gravity Nightclub | Club Night |
-| Fri 10 Apr 1998 | [Elemental](./1998-04-10-elemental-11613.md) |  | Club Night |
+| Fri 10 Apr 1998 | [Elemental](./1998-04-10-elemental-11613.md) | 275 Stirling Street | Club Night |
 | Sat 11 Apr 1998 | [Grooverider](./1998-04-11-grooverider-11614.md) | Gravity Nightclub | Club Night |
 | Sat 11 Apr 1998 | [International](./1998-04-11-international-11615.md) | Players Nightclub | Club Night |
 | Sun 12 Apr 1998 | [Jack Rabbit](./1998-04-12-jack-rabbit-12082.md) | International Players Nightclub | Club Night |
 | Sat 18 Apr 1998 | [Dream Room II](./1998-04-18-dream-room-ii-11617.md) |  | Club Night |
-| Sat 18 Apr 1998 | [Plastik](./1998-04-18-plastik-11604.md) | The Jackal Nightclub | Club Night |
 | Sat 18 Apr 1998 | [PLASTIK](./1998-04-18-plastik-11616.md) | Players Nightclub | Club Night |
 | Fri 24 Apr 1998 | [Aquatic](./1998-04-24-aquatic-11618.md) |  | Boat Party |
 | Sat 25 Apr 1998 | [Progressive](./1998-04-25-progressive-11619.md) | Players Nightclub | Club Night |
@@ -129,7 +129,7 @@ Total events: **129**
 | Fri 25 Dec 1998 | [Christmas Special Event](./1998-12-25-christmas-special-event-11706.md) |  | Doof |
 | Sat 26 Dec 1998 | [International Beatographic](./1998-12-26-international-beatographic-11708.md) | Players Nightclub | Club Night |
 | Sat 26 Dec 1998 | [Science Fiction](./1998-12-26-science-fiction-11707.md) | PICA | Club Night |
-| Sat 26 Dec 1998 | [Tsuyoshi Suzuki](./1998-12-26-tsuyoshi-suzuki-11709.md) | Players Nightclub | Club Night |
+| Sat 26 Dec 1998 | [Tsuyoshi Suzuki](./1998-12-26-tsuyoshi-suzuki-11709.md) | The Globe Nightclub | Club Night |
 | Sun 27 Dec 1998 | [Sundaze](./1998-12-27-sundaze-11710.md) | The Globe Nightclub | Club Night |
 | Thu 31 Dec 1998 | [Alice in DC's Land / Stingin The Tail 6](./1998-12-31-alice-in-dc-s-land-stingin-the-tail-6-11711.md) | Gravity Nightclub | Club Night |
 | Thu 31 Dec 1998 | [Tasty 98](./1998-12-31-tasty-98-11712.md) | The Globe Nightclub | Club Night |

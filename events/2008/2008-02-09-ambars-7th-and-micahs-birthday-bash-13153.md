@@ -20,3 +20,14 @@ Featuring: Philly, Marty, Ben Mac, Tone, Micah, Flex, Wish, Prizzy
 Venue: Ambar
 
 - Source: Teknoscape eventguide #12265
+
+## Lineup
+
+- **Ben Mac**
+- **Flex**
+- **Marty McFly**
+- **Micah**
+- **Philly**
+- **Prizzy**
+- **Tone**
+- **Wish**

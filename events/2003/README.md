@@ -1,6 +1,6 @@
 # Events — 2003
 
-Total events: **120**
+Total events: **121**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
@@ -19,6 +19,7 @@ Total events: **120**
 | Fri 14 Feb 2003 | [COCOON feat. Sven Vath](./2003-02-14-cocoon-feat-sven-vath-14010.md) | The Globe Nightclub |  |
 | Sat 15 Feb 2003 | [Ministry of Sound Hard NRG](./2003-02-15-ministry-of-sound-hard-nrg-14011.md) | DC's Nightclub |  |
 | Fri 21 Feb 2003 | [Transmission - Anthem Evolution](./2003-02-21-transmission-anthem-evolution-12537.md) | Rise Nightclub | Club Night |
+| Sat 22 Feb 2003 | [Bad Company & High Contrast](./2003-02-22-bad-company-high-contrast-14413.md) | The Globe Nightclub |  |
 | Sat 22 Feb 2003 | [Jungle Warfare](./2003-02-22-jungle-warfare-12404.md) | Talk of the Town Ballroom | All Ages (AA) |
 | Fri 28 Feb 2003 | [Darren Jay & L Double](./2003-02-28-darren-jay-l-double-14012.md) | Ambar |  |
 | Sat 1 Mar 2003 | [Ministry of Sound : The Chillout Sessions](./2003-03-01-ministry-of-sound-the-chillout-sessions-14013.md) | Mounts Bay Sailing Club |  |

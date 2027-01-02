@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Saturday January 10th 2009 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090121185255/http://www.teknoscape.com.au/eventguide/12680/The_Return_of_Flying_Lotus..html)
+- **Links:** [Source 1](https://web.archive.org/web/20090121185255/http://www.teknoscape.com.au/eventguide/12680/The_Return_of_Flying_Lotus..html) · [Source 2](https://web.archive.org/web/20120321192430/http://www.boomtick.com.au/20090110222/events/move-and-planet-music-pres.-the-return-of-flying-lotus/)
 
 ## Event Details
 

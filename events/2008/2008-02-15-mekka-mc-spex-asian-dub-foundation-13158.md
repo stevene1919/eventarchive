@@ -21,3 +21,12 @@ Featuring: MC Spex (UK) / Greg Packer / Mesh / Sardi / Qbik / Rumour
 Venue: Club 234 / Bar Open - 234 William St Northbridge
 
 - Source: Teknoscape eventguide #12287
+
+## Lineup
+
+- **Greg Packer**
+- **MC Spex**
+- **Mesh**
+- **Q-Bik**
+- **Rumour**
+- **Sardi**

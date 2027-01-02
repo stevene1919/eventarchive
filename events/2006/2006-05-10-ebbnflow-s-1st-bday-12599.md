@@ -20,3 +20,8 @@ Featuring: Skyver & Bad Robot
 Venue: HydePark Hotel
 
 - Source: Teknoscape eventguide #11501
+
+## Lineup
+
+- **Bad Robot**
+- **Skyver**

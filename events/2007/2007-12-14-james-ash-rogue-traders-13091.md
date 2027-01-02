@@ -22,3 +22,7 @@ Featuring: James Ash...(Rogue Traders)
 Venue: Capitol 393 Murray St Perth
 
 - Source: Teknoscape eventguide #12177
+
+## Lineup
+
+- **James Ash**

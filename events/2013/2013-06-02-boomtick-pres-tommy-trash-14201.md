@@ -17,7 +17,7 @@ data_verified: false
 - **Date:** Sunday June 2nd 2013
 - **Venue:** Parker Nightclub (133 Aberdeen Street, Northbridge, WA 6003)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20130419072041/http://www.teknoscape.com.au/event/boomtick-pres-tommy-trash/)
+- **Links:** [Source 1](https://web.archive.org/web/20130419072041/http://www.teknoscape.com.au/event/boomtick-pres-tommy-trash/) · [Source 2](https://web.archive.org/web/20130502154648/http://www.boomtick.com.au/201304111643/events/boomtick-pres-tommy-trash/)
 
 ## Event Details
 

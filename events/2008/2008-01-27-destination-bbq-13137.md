@@ -20,3 +20,7 @@ Featuring: Groove Diggerz (UK) and a rather large local lineup!
 Venue: The Leederville Hotel
 
 - Source: Teknoscape eventguide #12251
+
+## Lineup
+
+- **Groove Diggerz**

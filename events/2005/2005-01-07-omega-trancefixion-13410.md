@@ -12,7 +12,7 @@ data_verified: false
 
 # Omega: Trancefixion
 
-- **Date:** Friday January 7th 2005
+- **Date:** Friday January 7th 2005 • 22:00 —  (+1)
 - **Venue:** Heat Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** OeP
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11149/Omega-_Trancefixion_-_7_Jan_2005.html)

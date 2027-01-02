@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday February 6th 2009 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20090121185255/http://www.teknoscape.com.au/eventguide/12698/Boomtick_pres._Ashley_Beedle.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090121185255/http://www.teknoscape.com.au/eventguide/12698/Boomtick_pres._Ashley_Beedle.html) · [Source 2](https://web.archive.org/web/20120321154047/http://www.boomtick.com.au/20090206249/events/boomtick-pres.-ashley-beedle-and-tom-middleton/)
 
 ## Event Details
 

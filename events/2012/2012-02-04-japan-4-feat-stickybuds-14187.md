@@ -15,6 +15,7 @@ data_verified: false
 - **Date:** Saturday February 4th 2012 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
+- **Links:** [Source 1](http://www.teknoscape.com.au/forums/archive/index.php/t-54687.html) · [Source 2](https://web.archive.org/web/20120321120923/http://www.boomtick.com.au/201202041240/events/japan-4-feat-stickybuds/)
 
 ## Event Details
 

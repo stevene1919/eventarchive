@@ -20,3 +20,12 @@ Featuring: Syda, Herb, Menis, Mono Lisa, Dvo, Q Bik
 Venue: Uber Bar - 774 Albany Hwy, East Vic Park
 
 - Source: Teknoscape eventguide #12261
+
+## Lineup
+
+- **DJ Herb**
+- **Devo**
+- **Menis**
+- **Mono Lisa**
+- **Q-Bik**
+- **Syda**

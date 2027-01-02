@@ -20,3 +20,7 @@ Featuring: Bad Robot Showcase
 Venue: The Nine
 
 - Source: Teknoscape eventguide #11628
+
+## Lineup
+
+- **Bad Robot**

@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Saturday February 25th 2012 • 21:00
 - **Venue:** The Bakery (233 James Street, Northbridge, WA 6003)
 - **Promoters:** Boomtick Events
-- **Links:** [Source 1](https://web.archive.org/web/20120426012444/http://www.teknoscape.com.au/event/boomtick-pres-the-cuban-brothers-the-bakery/) · [Source 2](https://web.archive.org/web/20120405082053/http://www.teknoscape.com.au/forums/archive/index.php/t-54640.html)
+- **Links:** [Source 1](https://web.archive.org/web/20120426012444/http://www.teknoscape.com.au/event/boomtick-pres-the-cuban-brothers-the-bakery/) · [Source 2](https://web.archive.org/web/20120405082053/http://www.teknoscape.com.au/forums/archive/index.php/t-54640.html) · [Source 3](https://web.archive.org/web/20130509183204/http://www.boomtick.com.au/201202251233/events/boomtick-pres.-the-cuban-brothers/)
 
 ## Event Details
 

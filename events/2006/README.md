@@ -23,7 +23,7 @@ Total events: **265**
 | Fri 10 Feb 2006 | [Joyride](./2006-02-10-joyride-12512.md) | Rise Nightclub | Club Night |
 | Fri 10 Feb 2006 | [Milkbar Stars Tour](./2006-02-10-milkbar-stars-tour-12558.md) | Rosemount Hotel |  |
 | Sat 11 Feb 2006 | [12 Tribes](./2006-02-11-12-tribes-12559.md) | iVinyl |  |
-| Sat 11 Feb 2006 | [Destination? Summer Series](./2006-02-11-destination-summer-series-12560.md) |  |  |
+| Sat 11 Feb 2006 | [Destination? Summer Series](./2006-02-11-destination-summer-series-12560.md) | Wesley Church |  |
 | Sun 12 Feb 2006 | [Milkbar Stars Tour #2](./2006-02-12-milkbar-stars-tour-2-12561.md) | Norfolk Basement |  |
 | Fri 17 Feb 2006 | [4 Strings](./2006-02-17-4-strings-12466.md) | Rise Nightclub | Club Night |
 | Sun 19 Feb 2006 | [Good Vibrations Festival 2006](./2006-02-19-good-vibrations-festival-2006-85.md) | Belvoir Amphitheatre | Festival |
@@ -102,7 +102,7 @@ Total events: **265**
 | Fri 26 May 2006 | [Soulsides](./2006-05-26-soulsides-12606.md) | Leederville Hotel |  |
 | Sat 27 May 2006 | [Minimal X-Posure](./2006-05-27-minimal-x-posure-12609.md) | Velvet Lounge |  |
 | Fri 2 Jun 2006 | [Dubwize](./2006-06-02-dubwize-12610.md) | Ambar |  |
-| Fri 2 Jun 2006 | [Jigsaw Closing Party](./2006-06-02-jigsaw-closing-party-12612.md) |  |  |
+| Fri 2 Jun 2006 | [Jigsaw Closing Party](./2006-06-02-jigsaw-closing-party-12612.md) | Central TAFE Gallery |  |
 | Fri 2 Jun 2006 | [Men At Work](./2006-06-02-men-at-work-12613.md) | Geisha Nightclub |  |
 | Fri 2 Jun 2006 | [Nick Skitz](./2006-06-02-nick-skitz-12517.md) | Rise Nightclub | Club Night |
 | Fri 2 Jun 2006 | [Tearout Sessions](./2006-06-02-tearout-sessions-12611.md) | Heat Nightclub |  |
@@ -117,7 +117,7 @@ Total events: **265**
 | Sat 10 Jun 2006 | [Mampi Swift & IC3](./2006-06-10-mampi-swift-ic3-79.md) | Heat Nightclub | Club Night |
 | Fri 16 Jun 2006 | [Benny Benassi](./2006-06-16-benny-benassi-12620.md) |  |  |
 | Fri 16 Jun 2006 | [Destination? The Streets](./2006-06-16-destination-the-streets-12619.md) | Ambar |  |
-| Sat 17 Jun 2006 | [RTRFM's Fremantle Winter Music Festival](./2006-06-17-rtrfm-s-fremantle-winter-music-festival-12621.md) |  |  |
+| Sat 17 Jun 2006 | [RTRFM's Fremantle Winter Music Festival](./2006-06-17-rtrfm-s-fremantle-winter-music-festival-12621.md) | Moores Building |  |
 | Fri 23 Jun 2006 | [(Paranoid) Robot](./2006-06-23-paranoid-robot-12622.md) | Geisha Nightclub |  |
 | Fri 23 Jun 2006 | [Chili Pepper Funk Fest](./2006-06-23-chili-pepper-funk-fest-12623.md) |  |  |
 | Fri 23 Jun 2006 | [FDEL Live](./2006-06-23-fdel-live-12624.md) | Norfolk Basement |  |
@@ -215,7 +215,7 @@ Total events: **265**
 | Fri 17 Nov 2006 | [Chuck Love](./2006-11-17-chuck-love-12701.md) | Ambar |  |
 | Fri 17 Nov 2006 | [Point Break (Dunsborough)](./2006-11-17-point-break-dunsborough-12702.md) |  |  |
 | Sat 18 Nov 2006 | [Breakestra (Live)](./2006-11-18-breakestra-live-92.md) | The Bakery | Gig |
-| Sat 18 Nov 2006 | [Destination? Balcony Records](./2006-11-18-destination-balcony-records-12706.md) |  |  |
+| Sat 18 Nov 2006 | [Destination? Balcony Records](./2006-11-18-destination-balcony-records-12706.md) | Odessey, Lord Forrest Hotel |  |
 | Sat 18 Nov 2006 | [Elite Force](./2006-11-18-elite-force-12705.md) | Ambar |  |
 | Sat 18 Nov 2006 | [Point Break (Margaret River)](./2006-11-18-point-break-margaret-river-12704.md) |  |  |
 | Fri 24 Nov 2006 | [Hardcore Meltdown](./2006-11-24-hardcore-meltdown-12707.md) | Rise Nightclub |  |
@@ -257,7 +257,7 @@ Total events: **265**
 | Tue 26 Dec 2006 | [Breakfest 2006](./2006-12-26-breakfest-2006-11349.md) | Belvoir Amphitheatre | Festival |
 | Wed 27 Dec 2006 | [Nick Skitz](./2006-12-27-nick-skitz-12739.md) | Rise Nightclub |  |
 | Fri 29 Dec 2006 | [Bexta](./2006-12-29-bexta-12741.md) | Rise Nightclub |  |
-| Fri 29 Dec 2006 | [Breakfest Down South](./2006-12-29-breakfest-down-south-12740.md) |  |  |
+| Fri 29 Dec 2006 | [Breakfest Down South](./2006-12-29-breakfest-down-south-12740.md) | Commonage Road |  |
 | Fri 29 Dec 2006 | [Kaskade](./2006-12-29-kaskade-12742.md) | Ambar |  |
 | Fri 29 Dec 2006 | [Sarah Main](./2006-12-29-sarah-main-12743.md) | The Harbourside |  |
 | Sat 30 Dec 2006 | [Roy Davis](./2006-12-30-roy-davis-12744.md) | Cottesloe Beach Hotel |  |

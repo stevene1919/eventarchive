@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday January 27th 2012 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source 1](https://web.archive.org/web/20120426012637/http://www.teknoscape.com.au/events/2012-01/) · [Source 2](https://web.archive.org/web/20120405075225/http://www.teknoscape.com.au/forums/archive/index.php/t-54399.html)
+- **Links:** [Source 1](https://web.archive.org/web/20120426012637/http://www.teknoscape.com.au/events/2012-01/) · [Source 2](https://web.archive.org/web/20120405075225/http://www.teknoscape.com.au/forums/archive/index.php/t-54399.html) · [Source 3](https://web.archive.org/web/20120321173218/http://www.boomtick.com.au/201201271219/events/boomtick-pres-bass-kleph/)
 
 ## Event Details
 

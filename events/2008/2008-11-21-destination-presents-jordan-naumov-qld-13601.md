@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday November 21st 2008 • 21:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20081107071730/http://www.teknoscape.com.au/eventguide/12627/Destination?_Presents_Jordan_Naumov_(QLD).html)
+- **Links:** [Source 1](https://web.archive.org/web/20081107071730/http://www.teknoscape.com.au/eventguide/12627/Destination?_Presents_Jordan_Naumov_(QLD).html) · [Source 2](https://web.archive.org/web/20120321201710/http://www.boomtick.com.au/20081121202/events/destination-feat.-jordan-naumov/)
 
 ## Event Details
 

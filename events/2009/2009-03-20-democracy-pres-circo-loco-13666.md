@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday March 20th 2009
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090221191714/http://www.teknoscape.com.au/eventguide/12747/Democracy_pres_CIRCO_LOCO.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090221191714/http://www.teknoscape.com.au/eventguide/12747/Democracy_pres_CIRCO_LOCO.html) · [Source 2](https://web.archive.org/web/20120321163454/http://www.boomtick.com.au/20090320276/events/democracy-pres.-sorry-we-are-circo-loco-cancelled/)
 
 ## Event Details
 

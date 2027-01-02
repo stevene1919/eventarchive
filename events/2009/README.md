@@ -1,11 +1,11 @@
 # Events — 2009
 
-Total events: **172**
+Total events: **171**
 
 | Date | Event | Venue | Type |
 | :--- | :--- | :--- | :--- |
 | Thu 1 Jan 2009 | [Summdayze 2009 Melbourne](./2009-01-01-summdayze-2009-melbourne-11402.md) | Sidney Myer Music Bowl & Kings Domain | Festival |
-| Thu 1 Jan 2009 | [Tokyo in the Sky](./2009-01-01-tokyo-in-the-sky-13626.md) |  |  |
+| Thu 1 Jan 2009 | [Tokyo in the Sky](./2009-01-01-tokyo-in-the-sky-13626.md) | The C Restaurant |  |
 | Fri 9 Jan 2009 | [Summadayze 2009](./2009-01-09-summadayze-2009-180.md) | Supreme Court Gardens | Festival |
 | Sat 10 Jan 2009 | [The Return of Flying Lotus.](./2009-01-10-the-return-of-flying-lotus-13627.md) | Ambar |  |
 | Fri 23 Jan 2009 | [Boomtick pres. Kaskade](./2009-01-23-boomtick-pres-kaskade-13628.md) | Ambar |  |
@@ -65,7 +65,6 @@ Total events: **172**
 | Thu 9 Apr 2009 | [Roller After Party](./2009-04-09-roller-after-party-13674.md) | Ambar |  |
 | Sat 11 Apr 2009 | [Japan 4](./2009-04-11-japan-4-13675.md) | Ambar |  |
 | Sun 12 Apr 2009 | [Boomtick pres. Elite Force](./2009-04-12-boomtick-pres-elite-force-13676.md) | Ambar |  |
-| Sun 12 Apr 2009 | [BT Live](./2009-04-12-bt-live-173.md) | Belvoir Amphitheatre | Concert |
 | Sun 12 Apr 2009 | [Cyantific, Logistics, Caspa, Eddy Woo and Seven](./2009-04-12-cyantific-logistics-caspa-eddy-woo-and-seven-13677.md) | The Deen |  |
 | Sun 12 Apr 2009 | [Dance Anthems](./2009-04-12-dance-anthems-13678.md) | Rise Nightclub |  |
 | Sun 12 Apr 2009 | [Trance Energy Perth 2009](./2009-04-12-trance-energy-perth-2009-175.md) | Belvoir Amphitheatre | Festival |
@@ -140,7 +139,7 @@ Total events: **172**
 | Fri 14 Aug 2009 | [One AM & Reprazent presents PQM[NYC]](./2009-08-14-one-am-reprazent-presents-pqm-nyc-13714.md) | Bar Open |  |
 | Sat 15 Aug 2009 | [Filthygorgeous- Home alone Party $7 vodkas!](./2009-08-15-filthygorgeous-home-alone-party-7-vodkas-13716.md) | The Sapphire Bar |  |
 | Sat 15 Aug 2009 | [Japan 4](./2009-08-15-japan-4-13715.md) | Ambar |  |
-| Sat 15 Aug 2009 | [NewGen pres. Roll Out](./2009-08-15-newgen-pres-roll-out-13718.md) |  |  |
+| Sat 15 Aug 2009 | [NewGen pres. Roll Out](./2009-08-15-newgen-pres-roll-out-13718.md) | The Dusk Lounge |  |
 | Sat 15 Aug 2009 | [Shape Saturdays Feat. Ben Morris (Kink/Syd)](./2009-08-15-shape-saturdays-feat-ben-morris-kink-syd-13717.md) | Shape Bar |  |
 | Fri 21 Aug 2009 | [Baby Beats](./2009-08-21-baby-beats-13720.md) | Shape Bar |  |
 | Fri 21 Aug 2009 | [Destination? presents The Hump Day Project (SYD)](./2009-08-21-destination-presents-the-hump-day-project-syd-13719.md) | Ambar |  |

@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Monday September 29th 2008 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12566/Parklife_Official_After_Party_feat._Yuksek.html)
+- **Links:** [Source 1](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12566/Parklife_Official_After_Party_feat._Yuksek.html) · [Source 2](https://web.archive.org/web/20120322001007/http://www.boomtick.com.au/20080929176/events/parklife-official-after-party-feat.-yuksek/)
 
 ## Event Details
 

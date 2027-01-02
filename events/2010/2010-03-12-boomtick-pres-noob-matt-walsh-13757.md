@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday March 12th 2010
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20100227053624/http://www.teknoscape.com.au/eventguide/13334/Boomtick_pres._Noob__and__Matt_Walsh.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100227053624/http://www.teknoscape.com.au/eventguide/13334/Boomtick_pres._Noob__and__Matt_Walsh.html) · [Source 2](https://web.archive.org/web/20130510152540/http://www.boomtick.com.au/20100312616/events/boomtick-pres.-noob-matt-walsh/)
 
 ## Event Details
 

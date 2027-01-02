@@ -20,3 +20,12 @@ Featuring: Agent 86, Signal Drivers, Karl Sav, Lyndon, Jusi, Dfuzhion
 Venue: Ambar Nightclub
 
 - Source: Teknoscape eventguide #12242
+
+## Lineup
+
+- **Agent 86**
+- **Dfuzhion**
+- **Jusi**
+- **Karlsav**
+- **Lyndon**
+- **Signal Drivers**

@@ -20,3 +20,7 @@ Featuring: Dj Weavy
 Venue: Gilkisons Dance Studio
 
 - Source: Teknoscape eventguide #11651
+
+## Lineup
+
+- **DJ Weavy**

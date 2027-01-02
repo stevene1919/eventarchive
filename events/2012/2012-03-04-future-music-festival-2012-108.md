@@ -21,7 +21,7 @@ data_verified: true
 - **Promoters:** Future Entertainment
 - **Type:** Festival
 - **Age Restriction:** 18+
-- **Links:** [Official](https://web.archive.org/web/20260000000000*/www.futuremusicfestival.com.au) · [Facebook](https://www.facebook.com/events/807126536045943/) · [Source 1](https://web.archive.org/web/20120321181406/http://mellenevents.com/future-music-festival-2012-263/) · [Source 2](https://www.thatfestivalsite.com/festival/Future%20Music%20Festival?year=2012&location=Arena+Joondalup%2C+Perth+WA)
+- **Links:** [Official](https://web.archive.org/web/20260000000000*/www.futuremusicfestival.com.au) · [Facebook](https://www.facebook.com/events/807126536045943/) · [Source 1](https://web.archive.org/web/20120321181406/http://mellenevents.com/future-music-festival-2012-263/) · [Source 2](https://www.thatfestivalsite.com/festival/Future%20Music%20Festival?year=2012&location=Arena+Joondalup%2C+Perth+WA) · [Source 3](https://web.archive.org/web/20120405083942/http://www.teknoscape.com.au/forums/archive/index.php/t-54053.html)
 
 ## Event Details
 

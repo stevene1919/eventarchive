@@ -20,3 +20,11 @@ Featuring: Kriece, Sean Chee, Steffan Gooch, Travis, Slade
 Venue: SHAPE
 
 - Source: Teknoscape eventguide #12237
+
+## Lineup
+
+- **Kriece**
+- **Sean Chee**
+- **Slade**
+- **Steffan Gooch**
+- **Travis**

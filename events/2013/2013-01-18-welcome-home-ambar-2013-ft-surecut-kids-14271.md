@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday January 18th 2013
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20130130093436/http://www.teknoscape.com.au/events/)
+- **Links:** [Source 1](https://web.archive.org/web/20130130093436/http://www.teknoscape.com.au/events/) · [Source 2](https://web.archive.org/web/20130509121151/http://www.boomtick.com.au/201301181539/events/welcome-home-ambar-2013-ft-surecut-kids/)
 
 ## Event Details
 

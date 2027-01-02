@@ -20,3 +20,7 @@ Featuring: Swedish House Mafia
 Venue: The Harbourside
 
 - Source: Teknoscape eventguide #11668
+
+## Lineup
+
+- **Swedish House Mafia**

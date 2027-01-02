@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday March 13th 2009 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20090221191714/http://www.teknoscape.com.au/eventguide/12737/Boomtick_pres._Phil_Kieran.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090221191714/http://www.teknoscape.com.au/eventguide/12737/Boomtick_pres._Phil_Kieran.html) · [Source 2](https://web.archive.org/web/20120321163504/http://www.boomtick.com.au/20090313273/events/boomtick-pres.-phil-kieran/)
 
 ## Event Details
 

@@ -17,7 +17,7 @@ data_verified: false
 - **Date:** Friday May 10th 2013
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20130514111723/http://www.teknoscape.com.au/event/break-a-holics-anonymous-baa-at-ambar/)
+- **Links:** [Source 1](https://web.archive.org/web/20130514111723/http://www.teknoscape.com.au/event/break-a-holics-anonymous-baa-at-ambar/) · [Source 2](https://web.archive.org/web/20130502154535/http://www.boomtick.com.au/201305101641/events/break-a-holics-anonymous-vinyl-night/)
 
 ## Event Details
 

@@ -14,7 +14,7 @@ data_verified: false
 
 - **Date:** Friday March 9th 2012
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20120404050717/http://www.teknoscape.com.au/event/bonobo-dj-set-official-afterparty/)
+- **Links:** [Source 1](https://web.archive.org/web/20120404050717/http://www.teknoscape.com.au/event/bonobo-dj-set-official-afterparty/) · [Source 2](https://web.archive.org/web/20120321184215/http://www.boomtick.com.au/201203091297/events/bonobo-dj-set/)
 
 ## Event Details
 

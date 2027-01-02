@@ -21,7 +21,7 @@ data_verified: true
 - **Promoters:** Electrified
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Facebook](https://www.facebook.com/events/242638375888524/)
+- **Links:** [Facebook](https://www.facebook.com/events/242638375888524/) · [Source 1](https://web.archive.org/web/20140323024905/http://www.boomtick.com.au/201312311838/events/ambar-new-year-s-eve-w-marten-horger/) · [Source 2](https://web.archive.org/web/20131231004636/http://www.boomtick.com.au/201312311865/events/parker-new-years-eve/)
 
 ## Event Details
 

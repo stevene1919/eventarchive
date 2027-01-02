@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday July 27th 2012
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20120721145244/http://www.teknoscape.com.au/events/month/)
+- **Links:** [Source 1](https://web.archive.org/web/20120721145244/http://www.teknoscape.com.au/events/month/) · [Source 2](https://web.archive.org/web/20130520115456/http://www.boomtick.com.au/201207271374/events/boomtick-pres-lee-coombs/)
 
 ## Event Details
 

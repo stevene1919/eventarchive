@@ -15,6 +15,7 @@ data_verified: false
 - **Date:** Thursday April 5th 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
+- **Links:** [Source 1](http://www.teknoscape.com.au/forums/archive/index.php/t-54910.html) · [Source 2](https://web.archive.org/web/20130509182946/http://www.boomtick.com.au/201204051270/events/villa-s-3rd-birthday-feat-the-freestylers-and-marten-horger/)
 
 ## Event Details
 

@@ -10,7 +10,7 @@ data_verified: false
 
 ![Brains feat. The Avalanches](../../assets/events/13424.jpg)
 
-- **Date:** Saturday February 19th 2005
+- **Date:** Saturday February 19th 2005 • 22:00 —  (+1)
 - **Links:** [Source](https://web.archive.org/web/20090711114905/http://www.teknoscape.com.au/eventguide/11190/Brains_feat._The_Avalanches_-_19_Feb.html)
 
 ## Event Details

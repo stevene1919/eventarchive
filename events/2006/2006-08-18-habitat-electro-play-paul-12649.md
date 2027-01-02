@@ -20,3 +20,7 @@ Featuring: French electro artist Play Paul
 Venue: Ambar
 
 - Source: Teknoscape eventguide #11591
+
+## Lineup
+
+- **Play Paul**

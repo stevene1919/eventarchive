@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday March 30th 2012 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source 1](https://web.archive.org/web/20120404050207/http://www.teknoscape.com.au/event/boomtick-pres-peo-de-pitte/) · [Source 2](https://web.archive.org/web/20120405091804/http://www.teknoscape.com.au/forums/archive/index.php/t-54939.html)
+- **Links:** [Source 1](https://web.archive.org/web/20120404050207/http://www.teknoscape.com.au/event/boomtick-pres-peo-de-pitte/) · [Source 2](https://web.archive.org/web/20120405091804/http://www.teknoscape.com.au/forums/archive/index.php/t-54939.html) · [Source 3](https://web.archive.org/web/20130509183018/http://www.boomtick.com.au/201203301279/events/boomtick-pres-peo-de-pitte/)
 
 ## Event Details
 

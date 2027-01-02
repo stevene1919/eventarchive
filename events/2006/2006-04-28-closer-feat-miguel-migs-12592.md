@@ -20,3 +20,7 @@ Featuring: Miguel Migs
 Venue: Ambar
 
 - Source: Teknoscape eventguide #11484
+
+## Lineup
+
+- **Miguel Migs**

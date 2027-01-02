@@ -20,3 +20,7 @@ Featuring: Mark Dynamix
 Venue: The Cott
 
 - Source: Teknoscape eventguide #11593
+
+## Lineup
+
+- **Mark Dynamix**

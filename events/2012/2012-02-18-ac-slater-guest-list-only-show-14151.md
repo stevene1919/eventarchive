@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Saturday February 18th 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source 1](https://web.archive.org/web/20120426012404/http://www.teknoscape.com.au/event/ac-slater-guest-list-only-show/) · [Source 2](https://web.archive.org/web/20120405080642/http://www.teknoscape.com.au/forums/archive/index.php/t-54760.html)
+- **Links:** [Source 1](https://web.archive.org/web/20120426012404/http://www.teknoscape.com.au/event/ac-slater-guest-list-only-show/) · [Source 2](https://web.archive.org/web/20120405080642/http://www.teknoscape.com.au/forums/archive/index.php/t-54760.html) · [Source 3](https://web.archive.org/web/20120321122350/http://www.boomtick.com.au/201202181249/events/ac-slater-guest-list-only-show/)
 
 ## Event Details
 

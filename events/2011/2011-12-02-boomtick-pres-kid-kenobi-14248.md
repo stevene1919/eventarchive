@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday December 2nd 2011 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source 1](https://web.archive.org/web/20111111041807/http://www.teknoscape.com.au/events/upcoming/) · [Source 2](https://web.archive.org/web/20120405084438/http://www.teknoscape.com.au/forums/archive/index.php/t-54086.html)
+- **Links:** [Source 1](https://web.archive.org/web/20111111041807/http://www.teknoscape.com.au/events/upcoming/) · [Source 2](https://web.archive.org/web/20120405084438/http://www.teknoscape.com.au/forums/archive/index.php/t-54086.html) · [Source 3](https://web.archive.org/web/20120321162143/http://www.boomtick.com.au/201112021187/events/boomtick-pres-kid-kenobi/)
 
 ## Event Details
 

@@ -12,6 +12,7 @@ data_verified: false
 
 - **Date:** Friday October 28th 2011 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
+- **Links:** [Source 1](http://www.teknoscape.com.au/forums/archive/index.php/t-53948.html) · [Source 2](https://web.archive.org/web/20120321122429/http://www.boomtick.com.au/201110281160/events/destination-presents-lee-mortimer/)
 
 ## Event Details
 

@@ -20,3 +20,11 @@ Featuring: Nicko, Special Lucas, Dair, Menis, Leroy
 Venue: Uber Bar - 774 Albany Hwy, East Vic Park
 
 - Source: Teknoscape eventguide #12262
+
+## Lineup
+
+- **Dair**
+- **Leroy**
+- **Menis**
+- **Nicko**
+- **Special Lucas**

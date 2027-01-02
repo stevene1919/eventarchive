@@ -21,7 +21,7 @@ data_verified: true
 - **Promoters:** Heavyweight Soundz
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Facebook](https://www.facebook.com/events/218304931681124/)
+- **Links:** [Facebook](https://www.facebook.com/events/218304931681124/) · [Source](https://web.archive.org/web/20180311110735/http://loadeddice.com.au/event/999921/london-electricity-mc-wrec-memtrix)
 
 ## Event Details
 

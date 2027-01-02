@@ -48,3 +48,7 @@ www.heatseeker.com.au
 + Special guests to be announced
 
 - Source: Teknoscape eventguide archive
+
+## Lineup
+
+- **Andrew Weatherall**

@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday September 24th 2010
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20100826030755/http://www.teknoscape.com.au/eventguide/13553/Boomtick_presents_Lee_Burridge.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100826030755/http://www.teknoscape.com.au/eventguide/13553/Boomtick_presents_Lee_Burridge.html) · [Source 2](https://web.archive.org/web/20120321160825/http://www.boomtick.com.au/20100924780/events/boomtick-presents-lee-burridge/)
 
 ## Event Details
 

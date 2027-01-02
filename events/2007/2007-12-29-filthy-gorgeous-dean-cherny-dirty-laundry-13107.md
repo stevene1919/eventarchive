@@ -20,3 +20,9 @@ Featuring: Dean Cherny(Dirty Laundry- Melb) Damian John, Tony Lopez
 Venue: Sapphire Bar
 
 - Source: Teknoscape eventguide #12226
+
+## Lineup
+
+- **Damian John**
+- **Dean Cherny**
+- **Tony Lopez**

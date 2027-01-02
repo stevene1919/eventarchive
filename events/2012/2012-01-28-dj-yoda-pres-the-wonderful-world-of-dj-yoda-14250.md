@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Saturday January 28th 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
-- **Links:** [Source 1](https://web.archive.org/web/20120426012637/http://www.teknoscape.com.au/events/2012-01/) · [Source 2](https://web.archive.org/web/20120405093257/http://www.teknoscape.com.au/forums/archive/index.php/t-54357.html)
+- **Links:** [Source 1](https://web.archive.org/web/20120426012637/http://www.teknoscape.com.au/events/2012-01/) · [Source 2](https://web.archive.org/web/20120405093257/http://www.teknoscape.com.au/forums/archive/index.php/t-54357.html) · [Source 3](https://web.archive.org/web/20120321173208/http://www.boomtick.com.au/201201281213/events/dj-yoda-pres.-the-wonderful-world-of-dj-yoda/)
 
 ## Event Details
 

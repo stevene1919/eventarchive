@@ -20,3 +20,7 @@ Featuring: Kano
 Venue: Geisha
 
 - Source: Teknoscape eventguide #11495
+
+## Lineup
+
+- **DJ Kano**

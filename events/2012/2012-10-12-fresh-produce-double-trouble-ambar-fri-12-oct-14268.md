@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday October 12th 2012
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20121008032041/http://www.teknoscape.com.au/events/)
+- **Links:** [Source 1](https://web.archive.org/web/20121008032041/http://www.teknoscape.com.au/events/) · [Source 2](https://web.archive.org/web/20130509121534/http://www.boomtick.com.au/201210121443/events/fresh-produce-double-trouble/)
 
 ## Event Details
 

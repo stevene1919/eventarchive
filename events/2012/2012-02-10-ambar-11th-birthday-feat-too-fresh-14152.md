@@ -15,6 +15,7 @@ data_verified: false
 - **Date:** Friday February 10th 2012 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
+- **Links:** [Source 1](http://www.teknoscape.com.au/forums/archive/index.php/t-54713.html) · [Source 2](https://web.archive.org/web/20120320150251/http://www.boomtick.com.au/201202101243/events/ambar-11th-birthday-feat-too-fresh/)
 
 ## Event Details
 

@@ -15,6 +15,7 @@ data_verified: false
 - **Date:** Friday February 3rd 2012 • 22:00 — 04:30 (+1)
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
+- **Links:** [Source 1](http://www.teknoscape.com.au/forums/archive/index.php/t-54677.html) · [Source 2](https://web.archive.org/web/20130509183307/http://www.boomtick.com.au/201202031236/events/district-relaunch/)
 
 ## Event Details
 

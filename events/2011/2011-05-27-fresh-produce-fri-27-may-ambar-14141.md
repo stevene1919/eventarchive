@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday May 27th 2011
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20110502073156/http://www.teknoscape.com.au/event/fresh-produce-fri-27-may-ambar/)
+- **Links:** [Source 1](https://web.archive.org/web/20110502073156/http://www.teknoscape.com.au/event/fresh-produce-fri-27-may-ambar/) · [Source 2](https://web.archive.org/web/20120321213814/http://www.boomtick.com.au/201105271031/events/fresh-produce/)
 
 ## Event Details
 

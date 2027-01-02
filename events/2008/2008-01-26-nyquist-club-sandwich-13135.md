@@ -20,3 +20,10 @@ Featuring: NyQuist FreQs, Lo Key Fu, Buda, G Money
 Venue: Ambar Niteclub
 
 - Source: Teknoscape eventguide #12259
+
+## Lineup
+
+- **Buda**
+- **G Money**
+- **Lo-Key Fu**
+- **Nyquist Freqs**

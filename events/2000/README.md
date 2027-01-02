@@ -138,7 +138,7 @@ Total events: **187**
 | Sat 16 Sep 2000 | [Code Breaker v.001](./2000-09-16-code-breaker-v-001-12269.md) | Zanadu Nightclub | Club Night |
 | Sat 16 Sep 2000 | [Euphoria](./2000-09-16-euphoria-12267.md) | Gilkisons Dance Studio | Club Night |
 | Sat 16 Sep 2000 | [Phantasy](./2000-09-16-phantasy-12268.md) | Asia Australia Building | Club Night |
-| Fri 22 Sep 2000 | [Tyrant](./2000-09-22-tyrant-13860.md) |  |  |
+| Fri 22 Sep 2000 | [Tyrant](./2000-09-22-tyrant-13860.md) | Metropolis Fremantle |  |
 | Sat 23 Sep 2000 | [Bassbin](./2000-09-23-bassbin-12270.md) | Geisha Nightclub | Club Night |
 | Sat 23 Sep 2000 | [Large Special Event](./2000-09-23-large-special-event-12271.md) | The Globe Nightclub | Club Night |
 | Sat 23 Sep 2000 | [Technet II](./2000-09-23-technet-ii-12272.md) | Zanadu Nightclub | Club Night |

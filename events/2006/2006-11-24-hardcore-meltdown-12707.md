@@ -20,3 +20,8 @@ Featuring: Scott Brown & Neophyte
 Venue: Rise
 
 - Source: Teknoscape eventguide #11695
+
+## Lineup
+
+- **Neophyte**
+- **Scott Brown**

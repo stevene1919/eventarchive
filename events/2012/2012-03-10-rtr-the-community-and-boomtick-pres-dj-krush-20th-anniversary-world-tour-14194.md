@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Saturday March 10th 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source 1](https://web.archive.org/web/20120404045233/http://www.teknoscape.com.au/event/rtr-the-community-and-boomtick-pres-dj-krush-20th-anniversary-world-tour/) · [Source 2](https://web.archive.org/web/20120405085831/http://www.teknoscape.com.au/forums/archive/index.php/t-54834.html)
+- **Links:** [Source 1](https://web.archive.org/web/20120404045233/http://www.teknoscape.com.au/event/rtr-the-community-and-boomtick-pres-dj-krush-20th-anniversary-world-tour/) · [Source 2](https://web.archive.org/web/20120405085831/http://www.teknoscape.com.au/forums/archive/index.php/t-54834.html) · [Source 3](https://web.archive.org/web/20120321184235/http://www.boomtick.com.au/201203101258/events/rtr-the-community-and-boomtick-pres.-the-krush-20th-anniversary-world-tour/)
 
 ## Event Details
 

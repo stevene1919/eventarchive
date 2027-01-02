@@ -17,7 +17,7 @@ data_verified: false
 - **Date:** Friday April 19th 2013
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20130419071955/http://www.teknoscape.com.au/event/boomtick-pres-torro-torro/)
+- **Links:** [Source 1](https://web.archive.org/web/20130419071955/http://www.teknoscape.com.au/event/boomtick-pres-torro-torro/) · [Source 2](https://web.archive.org/web/20130506024927/http://www.boomtick.com.au/201304191619/events/boomtick-pres-torro-torro/)
 
 ## Event Details
 

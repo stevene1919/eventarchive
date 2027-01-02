@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Sunday April 26th 2009
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090412065004/http://www.teknoscape.com.au/eventguide/12812/Boomtick_pres._The_Nextmen.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090412065004/http://www.teknoscape.com.au/eventguide/12812/Boomtick_pres._The_Nextmen.html) · [Source 2](https://web.archive.org/web/20120321205728/http://www.boomtick.com.au/20090426324/events/boomtick-pres.-the-nextmen/)
 
 ## Event Details
 

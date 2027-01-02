@@ -20,3 +20,10 @@ Featuring: Menis, Mono Lisa, Jezzah, Tarquin
 Venue: Uber Bar - 774 Albany Hwy, East Vic Park
 
 - Source: Teknoscape eventguide #12228
+
+## Lineup
+
+- **Jezzah**
+- **Menis**
+- **Mono Lisa**
+- **Tarquin**

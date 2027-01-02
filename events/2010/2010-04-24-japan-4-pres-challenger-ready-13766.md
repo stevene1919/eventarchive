@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Saturday April 24th 2010
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20100426182319/http://www.teknoscape.com.au/eventguide/13422/Japan_4_pres._Challenger_Ready.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100426182319/http://www.teknoscape.com.au/eventguide/13422/Japan_4_pres._Challenger_Ready.html) · [Source 2](https://web.archive.org/web/20120321181536/http://www.boomtick.com.au/20100424680/events/japan-4-pres.-challenger-ready/)
 
 ## Event Details
 

@@ -5,7 +5,7 @@ year: 1998
 date: "1998-12-26"
 event_type: "Club Night"
 venues:
-  - "Players Nightclub"
+  - "The Globe Nightclub"
 promoters:
   - "Awarehouse"
   - "Detour"
@@ -18,7 +18,7 @@ data_verified: true
 ![Tsuyoshi Suzuki](../../assets/events/11709.jpg)
 
 - **Date:** Saturday December 26th 1998
-- **Venue:** Players Nightclub (207 Adelaide Terrace, Perth, WA 6000)
+- **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000)
 - **Promoters:** Awarehouse, Detour
 - **Type:** Club Night
 - **Age Restriction:** 18+

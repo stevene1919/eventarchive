@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday April 17th 2009
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090412065004/http://www.teknoscape.com.au/eventguide/12817/Destination?_presents_Steve_Lind_(HumpDayProject).html)
+- **Links:** [Source 1](https://web.archive.org/web/20090412065004/http://www.teknoscape.com.au/eventguide/12817/Destination?_presents_Steve_Lind_(HumpDayProject).html) · [Source 2](https://web.archive.org/web/20120321205711/http://www.boomtick.com.au/20090417320/events/destination-pres.-steve-lind-hump-day-project/)
 
 ## Event Details
 

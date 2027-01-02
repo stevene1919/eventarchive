@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday August 27th 2010
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20100826030755/http://www.teknoscape.com.au/eventguide/13541/Lee_Coombs_-_Light_and_Dark.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100826030755/http://www.teknoscape.com.au/eventguide/13541/Lee_Coombs_-_Light_and_Dark.html) · [Source 2](https://web.archive.org/web/20120321182915/http://www.boomtick.com.au/20100827769/events/lee-coombs-light-and-dark/)
 
 ## Event Details
 

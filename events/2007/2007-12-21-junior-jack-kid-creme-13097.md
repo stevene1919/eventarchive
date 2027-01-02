@@ -22,3 +22,8 @@ Featuring: Junior Jack / Kid Crème
 Venue: Capitol 393 Murray St Perth
 
 - Source: Teknoscape eventguide #12178
+
+## Lineup
+
+- **Junior Jack**
+- **Kid Crème**

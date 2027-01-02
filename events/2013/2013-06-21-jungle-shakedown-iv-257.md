@@ -21,7 +21,7 @@ data_verified: true
 - **Promoters:** Bran & Zimmers
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Facebook](https://www.facebook.com/events/544119175632016/)
+- **Links:** [Facebook](https://www.facebook.com/events/544119175632016/) · [Source](https://web.archive.org/web/20140415003113/http://www.boomtick.com.au/201306211670/events/jungle-shakedown/)
 
 ## Event Details
 

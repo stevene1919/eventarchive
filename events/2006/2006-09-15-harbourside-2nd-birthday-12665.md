@@ -20,3 +20,7 @@ Featuring: DJ Dirty South
 Venue: Harbourside
 
 - Source: Teknoscape eventguide #11616
+
+## Lineup
+
+- **Dirty South**

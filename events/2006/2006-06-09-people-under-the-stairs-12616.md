@@ -20,3 +20,7 @@ Featuring: People Under the Stairs
 Venue: Capitol
 
 - Source: Teknoscape eventguide #11520
+
+## Lineup
+
+- **People Under The Stairs**

@@ -20,3 +20,7 @@ Featuring: Darren "Disco" Giles
 Venue: Geisha
 
 - Source: Teknoscape eventguide #11662
+
+## Lineup
+
+- **Darren "Disco" Giles**

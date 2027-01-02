@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Saturday March 28th 2009 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20090221191714/http://www.teknoscape.com.au/eventguide/12750/Boomtick_pres._Hook_N_Sling.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090221191714/http://www.teknoscape.com.au/eventguide/12750/Boomtick_pres._Hook_N_Sling.html) · [Source 2](https://web.archive.org/web/20120321163458/http://www.boomtick.com.au/20090328288/events/boomtick-pres.-hook-n-sling/)
 
 ## Event Details
 

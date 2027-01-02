@@ -21,3 +21,12 @@ Featuring: Rommel / Bastian / Rintel / Access / Inspekt / J Nitrious
 Venue: Club 234 / Bar Open - 234 William St Northbridge
 
 - Source: Teknoscape eventguide #12286
+
+## Lineup
+
+- **Access**
+- **Bastian**
+- **Inspekt**
+- **Jimmi Nitrious**
+- **Rintel**
+- **Rommel**

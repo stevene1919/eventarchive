@@ -20,3 +20,7 @@ Featuring: Klaus Heavyweight Hill
 Venue: Ambar
 
 - Source: Teknoscape eventguide #11474
+
+## Lineup
+
+- **Klaus ‘Heavyweight’ Hill**

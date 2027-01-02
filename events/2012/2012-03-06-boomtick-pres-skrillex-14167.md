@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Tuesday March 6th 2012
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source 1](https://web.archive.org/web/20120404042256/http://www.teknoscape.com.au/event/boomtick-pres-skrillex/) · [Source 2](https://web.archive.org/web/20120405082516/http://www.teknoscape.com.au/forums/archive/index.php/t-55011.html)
+- **Links:** [Source 1](https://web.archive.org/web/20120404042256/http://www.teknoscape.com.au/event/boomtick-pres-skrillex/) · [Source 2](https://web.archive.org/web/20120405082516/http://www.teknoscape.com.au/forums/archive/index.php/t-55011.html) · [Source 3](https://web.archive.org/web/20120321184255/http://www.boomtick.com.au/201203061291/events/boomtick-pres-skrillex/)
 
 ## Event Details
 

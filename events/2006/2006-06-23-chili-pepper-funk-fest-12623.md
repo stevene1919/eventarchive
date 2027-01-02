@@ -10,7 +10,7 @@ data_verified: false
 
 ![Chili Pepper Funk Fest](../../assets/events/12623.jpg)
 
-- **Date:** Friday June 23rd 2006
+- **Date:** Friday June 23rd 2006 • 20:00 — 01:00 (+1)
 - **Links:** [Source](https://web.archive.org/web/20070629202713/http://www.teknoscape.com.au/eventguide/11546/Chili_Pepper_Funk_Fest.html)
 
 ## Event Details

@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday December 31st 2010 • 22:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source 1](https://web.archive.org/web/20101225234757/http://www.teknoscape.com.au/eventguide/13674/Boomtick_pres._Challenger_Ready?_NYE_at_Ambar.html) · [Source 2](http://www.teknoscape.com.au/forums/archive/index.php/t-51108.html)
+- **Links:** [Source 1](https://web.archive.org/web/20101225234757/http://www.teknoscape.com.au/eventguide/13674/Boomtick_pres._Challenger_Ready?_NYE_at_Ambar.html) · [Source 2](http://www.teknoscape.com.au/forums/archive/index.php/t-51108.html) · [Source 3](https://web.archive.org/web/20120321180040/http://www.boomtick.com.au/20101231891/events/boomtick-pres.-challenger-ready-nye/)
 
 ## Event Details
 

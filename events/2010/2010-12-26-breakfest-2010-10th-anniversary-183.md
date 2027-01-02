@@ -19,7 +19,7 @@ data_verified: true
 - **Promoters:** Boomtick Events
 - **Type:** Festival
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20101225234807/http://www.teknoscape.com.au:80/eventguide/13588/Breakfest_2010.html)
+- **Links:** [Source 1](https://web.archive.org/web/20101225234807/http://www.teknoscape.com.au:80/eventguide/13588/Breakfest_2010.html) · [Source 2](https://web.archive.org/web/20130510082845/http://www.boomtick.com.au/20101226813/events/breakfest-2010/)
 
 ## Event Details
 

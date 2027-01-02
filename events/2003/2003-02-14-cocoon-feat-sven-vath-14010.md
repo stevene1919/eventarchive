@@ -16,7 +16,7 @@ data_verified: false
 - **Date:** Friday February 14th 2003
 - **Venue:** The Globe Nightclub (393 Murray Street, Perth WA 6000)
 - **Age Restriction:** 18+
-- **Links:** [Source](https://web.archive.org/web/20100405232352/http://www.teknoscape.com.au/events/past03.html)
+- **Links:** [Source 1](https://web.archive.org/web/20100405232352/http://www.teknoscape.com.au/events/past03.html) · [Source 2](https://web.archive.org/web/20030814123337/http://www.delirium.com.au:80/sven-vath.htm)
 
 ## Event Details
 

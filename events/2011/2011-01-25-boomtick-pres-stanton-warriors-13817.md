@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Tuesday January 25th 2011
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source](https://web.archive.org/web/20101225234757/http://www.teknoscape.com.au/eventguide/13653/Boomtick_pres._Stanton_Warriors.html)
+- **Links:** [Source 1](https://web.archive.org/web/20101225234757/http://www.teknoscape.com.au/eventguide/13653/Boomtick_pres._Stanton_Warriors.html) · [Source 2](https://web.archive.org/web/20120321195026/http://www.boomtick.com.au/20110125872/events/boomtick-pres.-stanton-warriors/)
 
 ## Event Details
 

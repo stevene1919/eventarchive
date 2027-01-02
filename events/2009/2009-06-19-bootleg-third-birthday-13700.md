@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday June 19th 2009
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20090612083021/http://www.teknoscape.com.au/eventguide/12914/Bootleg_THIRD_Birthday.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090612083021/http://www.teknoscape.com.au/eventguide/12914/Bootleg_THIRD_Birthday.html) · [Source 2](https://web.archive.org/web/20120321151053/http://www.boomtick.com.au/20090619377/events/bootleg-third-birthday/)
 
 ## Event Details
 

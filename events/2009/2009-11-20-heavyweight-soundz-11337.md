@@ -14,12 +14,14 @@ data_verified: true
 
 # HEAVYWEIGHT SOUNDZ
 
+![HEAVYWEIGHT SOUNDZ](../../assets/events/11337.jpg)
+
 - **Date:** Friday November 20th 2009 • 21:00 — 06:00 (+1)
 - **Venue:** Metro City (146 Roe Street, Northbridge WA 6003)
 - **Promoters:** Loaded Dice
 - **Type:** Club Night
 - **Age Restriction:** 18+
-- **Links:** [Source 1](https://web.archive.org/web/20090921223653/http://teknoscape.com.au/forums/showthread.php?t=45450) · [Source 2](https://web.archive.org/web/20091120141049/http://www.teknoscape.com.au:80/eventguide/13172/Heavyweight_Soundz.html)
+- **Links:** [Source 1](https://web.archive.org/web/20090921223653/http://teknoscape.com.au/forums/showthread.php?t=45450) · [Source 2](https://web.archive.org/web/20091120141049/http://www.teknoscape.com.au:80/eventguide/13172/Heavyweight_Soundz.html) · [Source 3](https://web.archive.org/web/20091023012425/http://www.loadeddice.com.au:80/metrotickets.php)
 
 ## Event Details
 

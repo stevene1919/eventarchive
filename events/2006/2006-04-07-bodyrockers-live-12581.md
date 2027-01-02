@@ -20,3 +20,7 @@ Featuring: BodyRockers Live
 Venue: Metro City
 
 - Source: Teknoscape eventguide #11482
+
+## Lineup
+
+- **Bodyrockers**

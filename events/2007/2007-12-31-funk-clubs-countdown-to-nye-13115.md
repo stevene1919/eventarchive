@@ -22,3 +22,7 @@ Featuring: Amp Fiddler (6pce band from USA!)
 Venue: Funk Club - Rosemount Hotel
 
 - Source: Teknoscape eventguide #12223
+
+## Lineup
+
+- **Amp Fiddler**

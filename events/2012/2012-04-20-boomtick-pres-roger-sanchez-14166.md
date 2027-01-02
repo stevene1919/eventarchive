@@ -15,7 +15,7 @@ data_verified: false
 - **Date:** Friday April 20th 2012 • 22:00
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
 - **Promoters:** Boomtick Events
-- **Links:** [Source 1](https://web.archive.org/web/20120426012855/http://www.teknoscape.com.au/event/boomtick-pres-roger-sanchez/) · [Source 2](https://web.archive.org/web/20120405083538/http://www.teknoscape.com.au/forums/archive/index.php/t-54977.html)
+- **Links:** [Source 1](https://web.archive.org/web/20120426012855/http://www.teknoscape.com.au/event/boomtick-pres-roger-sanchez/) · [Source 2](https://web.archive.org/web/20120405083538/http://www.teknoscape.com.au/forums/archive/index.php/t-54977.html) · [Source 3](https://web.archive.org/web/20130509182905/http://www.boomtick.com.au/201204201284/events/boomtick-pres-roger-sanchez/)
 
 ## Event Details
 

@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday September 19th 2008 • 21:00
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12545/Destination?_Crash_Da_Party!.html)
+- **Links:** [Source 1](https://web.archive.org/web/20081012123653/http://www.teknoscape.com.au/eventguide/12545/Destination?_Crash_Da_Party!.html) · [Source 2](https://web.archive.org/web/20120322001039/http://www.boomtick.com.au/20080919161/events/destination-crash-da-party/)
 
 ## Event Details
 

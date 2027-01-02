@@ -20,3 +20,8 @@ Featuring: DJ Muggs and GZA/GENIUS
 Venue: Metro City
 
 - Source: Teknoscape eventguide #11517
+
+## Lineup
+
+- **DJ Muggs**
+- **GZA**

@@ -20,3 +20,7 @@ Featuring: German Hard Trance legend DJ Wag aka Yakooza
 Venue: Rise
 
 - Source: Teknoscape eventguide #12253
+
+## Lineup
+
+- **Wag**

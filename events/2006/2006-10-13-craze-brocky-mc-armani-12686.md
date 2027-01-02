@@ -20,3 +20,9 @@ Featuring: Dj Craze, Brocky & MC Armani
 Venue: Metrocity
 
 - Source: Teknoscape eventguide #11625
+
+## Lineup
+
+- **Brocky**
+- **DJ Craze**
+- **MC Armani**

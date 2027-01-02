@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Friday December 19th 2008
 - **Venue:** Ambar (100-104 Murray Street, Perth, WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20081216103637/http://www.teknoscape.com.au/eventguide/12657/Destination?_5th_Birthday_ft._Miles_Dyson__and__Foamo.html)
+- **Links:** [Source 1](https://web.archive.org/web/20081216103637/http://www.teknoscape.com.au/eventguide/12657/Destination?_5th_Birthday_ft._Miles_Dyson__and__Foamo.html) · [Source 2](https://web.archive.org/web/20120321211048/http://www.boomtick.com.au/20081219219/events/destination-5th-birthday/)
 
 ## Event Details
 

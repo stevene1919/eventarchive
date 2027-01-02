@@ -12,7 +12,7 @@ data_verified: false
 
 - **Date:** Monday October 1st 2012
 - **Venue:** Villa Nightclub (187 Stirling Street, Perth WA 6000)
-- **Links:** [Source](https://web.archive.org/web/20121008032041/http://www.teknoscape.com.au/events/)
+- **Links:** [Source 1](https://web.archive.org/web/20121008032041/http://www.teknoscape.com.au/events/) · [Source 2](https://web.archive.org/web/20130509121615/http://www.boomtick.com.au/201210011457/events/afterlife-official-parklife-after-party/)
 
 ## Event Details
 

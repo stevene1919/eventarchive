@@ -22,3 +22,8 @@ Featuring: Showtek & Walt
 Venue: Rise
 
 - Source: Teknoscape eventguide #12156
+
+## Lineup
+
+- **Showtek**
+- **Walt**
